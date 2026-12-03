@@ -1,0 +1,1232 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Fractal Predictability Threshold for Noisy Chaotic Systems | Tanglaw: Philippine Journal of Student and Teacher Research</title><meta content="Chaotic systems are deterministic yet notoriously difficult to predict in the presence of noise. This study introduces the Fractal Predictability Threshold (PT), an operational noise…" name="description"/>
+<!-- Social sharing metadata -->
+<meta property="og:title" content="Fractal Predictability Threshold for Noisy Chaotic Systems"/>
+<meta property="og:description" content="This study introduces a Fractal Predictability Threshold to investigate how noise affects predictability in chaotic systems."/>
+<meta property="og:type" content="article"/>
+<meta property="og:url" content="https://padadanhs.github.io/tanglaw/articles/volume-1/fractal-predictability-threshold/"/>
+<meta property="og:site_name" content="Tanglaw: Philippine Journal of Student and Teacher Research"/>
+<meta property="og:locale" content="en_PH"/>
+<meta property="og:image" content="https://padadanhs.github.io/tanglaw/assets/img/social/tanglaw-preview.png"/>
+<meta property="og:image:secure_url" content="https://padadanhs.github.io/tanglaw/assets/img/social/tanglaw-preview.png"/>
+<meta property="og:image:type" content="image/png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Tanglaw journal emblem and title, published by Padada National High School."/>
+<meta property="article:published_time" content="2026-12-02"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Fractal Predictability Threshold for Noisy Chaotic Systems"/>
+<meta name="twitter:description" content="This study introduces a Fractal Predictability Threshold to investigate how noise affects predictability in chaotic systems."/>
+<meta name="twitter:image" content="https://padadanhs.github.io/tanglaw/assets/img/social/tanglaw-preview.png"/>
+<meta name="twitter:image:alt" content="Tanglaw journal emblem and title, published by Padada National High School."/>
+<!-- End social sharing metadata -->
+<link href="https://padadanhs.github.io/tanglaw/articles/volume-1/fractal-predictability-threshold/" rel="canonical"/><meta content="index,follow" name="robots"/><link href="/tanglaw/assets/img/logo.png" rel="icon"/><link href="/tanglaw/assets/css/styles.css" rel="stylesheet"/><meta content="Fractal Predictability Threshold for Noisy Chaotic Systems" name="citation_title"/><meta content="Tanglaw: Philippine Journal of Student and Teacher Research" name="citation_journal_title"/><meta content="1" name="citation_volume"/><meta content="en" name="citation_language"/><meta content="https://padadanhs.github.io/tanglaw/articles/volume-1/fractal-predictability-threshold/article.pdf" name="citation_pdf_url"/><meta content="https://padadanhs.github.io/tanglaw/articles/volume-1/fractal-predictability-threshold/" name="citation_abstract_html_url"/><meta content="https://padadanhs.github.io/tanglaw/articles/volume-1/fractal-predictability-threshold/" name="citation_fulltext_html_url"/><meta content="chaotic systems; predictability threshold; correlation dimension; recurrence analysis; additive noise" name="citation_keywords"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Fractal Predictability Threshold for Noisy Chaotic Systems", "author": [{"@type": "Person", "name": "Rhyza Mae S. Relampago", "affiliation": {"@type": "Organization", "name": "Padada National High School, Northern Paligue, Padada, Davao del Sur"}}], "abstract": "Chaotic systems are deterministic yet notoriously difficult to predict in the presence of noise. This study introduces the Fractal Predictability Threshold (PT), an operational noise amplitude at which a chaotic time series becomes statistically indistinguishable from pure noise when viewed through fractal and recurrence-based diagnostics. Using the logistic and Hénon maps as canonical testbeds, we contaminate trajectories with additive Gaussian noise spanning six orders of magnitude and compute two complementary measures: the Grassberger-Procaccia correlation dimension D 2 and the recurrence quantification determinism DET. For each noise level, we compare map statistics to noise-only baselines with matched length and embedding dimension, and define ε PT as the smallest noise amplitude at which both ∣ D 2 ( ε ) − D 2 noise ∣ and ∣ DET ( ε ) − DET noise ∣ fall within pre-specified tolerance bands derived from ensemble variability. Numerical results show a robust plateau-collapse behavior: for ε ≲ 10 − 3 , both maps retain low-dimensional fractal structure and elevated determinism, whereas around ε ≈ 10 − 1 their effective dimension inflates toward the embedding dimension and DET converges to its noise baseline. Remarkably, the estimated PT is of the same order for the one-dimensional logistic and two-dimensional Hénon maps, suggesting that predictability loss in noisy low-dimensional chaos may obey a universal noise scale linked to coarse dynamical properties rather than detailed attractor geometry.", "url": "https://padadanhs.github.io/tanglaw/articles/volume-1/fractal-predictability-threshold/", "inLanguage": "en", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Padada National High School"}, "isPartOf": {"@type": "PublicationVolume", "volumeNumber": "1", "isPartOf": {"@type": "Periodical", "name": "Tanglaw: Philippine Journal of Student and Teacher Research", "url": "https://padadanhs.github.io/tanglaw/", "publisher": {"@type": "Organization", "name": "Padada National High School"}}}, "identifier": "0007", "encoding": {"@type": "MediaObject", "contentUrl": "https://padadanhs.github.io/tanglaw/articles/volume-1/fractal-predictability-threshold/article.pdf", "encodingFormat": "application/pdf"}, "datePublished": "2026-12-02", "name": "Fractal Predictability Threshold for Noisy Chaotic Systems", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://padadanhs.github.io/tanglaw/articles/volume-1/fractal-predictability-threshold/"}, "description": "Chaotic systems are deterministic yet notoriously difficult to predict in the presence of noise. This study introduces the Fractal Predictability Threshold (PT), an operational noise…", "license": "https://creativecommons.org/licenses/by/4.0/"}</script><meta content="2026/12/02" name="citation_publication_date"/><meta content="2026/12/02" name="citation_online_date"/><meta content="Rhyza Mae S. Relampago" name="citation_author"/><meta content="Padada National High School, Northern Paligue, Padada, Davao del Sur, Philippines" name="citation_author_institution"/><link rel="license" href="https://creativecommons.org/licenses/by/4.0/"/></head><body><a class="skip-link" href="#main">Skip to main content</a><a class="skip-link" href="#navigation">Skip to navigation</a><header class="masthead"><div class="container masthead-inner"><a class="journal-brand" href="/tanglaw/"><img alt="Tanglaw logo" src="/tanglaw/assets/img/logo.svg"/><div><span class="journal-title">Tanglaw: Philippine Journal of Student and Teacher Research</span><span class="publisher">Padada National High School</span></div></a></div><nav aria-label="Main navigation" class="main-nav" id="navigation"><div class="container"><ul><li><a href="/tanglaw/">Current</a></li><li><a href="/tanglaw/archive/">Archives</a></li><li><a aria-current="page" href="/tanglaw/articles/">Articles</a></li><li><a href="/tanglaw/about/">About</a></li><li><a href="/tanglaw/editorial-board/">Editorial Board</a></li><li><a href="/tanglaw/for-authors/">Author Guidelines</a></li><li><a href="/tanglaw/submit/">Submissions</a></li><li><a href="/tanglaw/news/">Announcements</a></li></ul></div></nav></header><main class="container article-shell" id="main"><div class="breadcrumb"><a href="/tanglaw/">Home</a> / <a href="/tanglaw/archive/">Archives</a> / <a href="/tanglaw/archive/volume-1/">Volume 1 (2026)</a> / Article 0007</div><div class="breadcrumb"><a href="/tanglaw/archive/volume-1/">Volume 1 (2026)</a> / Article 7</div><article class="paper"><header class="paper-head"><p class="article-type">Research Article · Volume 1 · Article 0007</p><h1>Fractal Predictability Threshold for Noisy Chaotic Systems</h1><p class="paper-authors">Rhyza Mae S. Relampago</p><p class="paper-affiliation">Padada National High School, Northern Paligue, Padada, Davao del Sur, Philippines</p><div class="article-history"><span><strong>Received:</strong> <span data-history="received">April 8, 2026</span></span><span><strong>Revised:</strong> <span data-history="revised">August 3, 2026</span></span><span><strong>Accepted:</strong> <span data-history="accepted">September 17, 2026</span></span><span><strong>Published:</strong> <span class="publication-date" data-article="fractal-predictability-threshold">December 2, 2026</span></span></div><p class="paper-download"><a class="pdf-link" href="article.pdf">PDF</a> <a href="citation.ris">RIS</a> <a href="citation.bib">BibTeX</a></p><p class="article-license">© 2026 The Author(s). This article is licensed under the <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License (CC BY 4.0)</a>.</p></header><section class="paper-abstract"><h2>Abstract</h2><p>Chaotic systems are deterministic yet notoriously difficult to
+predict in the presence of noise. This study introduces the Fractal
+Predictability Threshold (PT), an operational noise amplitude at which a
+chaotic time series becomes statistically indistinguishable from pure
+noise when viewed through fractal and recurrence-based diagnostics.
+Using the logistic and Hénon maps as canonical testbeds, we contaminate
+trajectories with additive Gaussian noise spanning six orders of
+magnitude and compute two complementary measures: the
+Grassberger-Procaccia correlation dimension
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mn>2</mn></msub><annotation encoding="application/x-tex">D_{2}</annotation></semantics></math>
+and the recurrence quantification determinism DET. For each noise level,
+we compare map statistics to noise-only baselines with matched length
+and embedding dimension, and define
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mtext mathvariant="normal">PT</mtext></msub><annotation encoding="application/x-tex">\varepsilon_{\text{PT}}</annotation></semantics></math>
+as the smallest noise amplitude at which both
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∣</mi><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><msubsup><mi>D</mi><mn>2</mn><mtext mathvariant="normal">noise</mtext></msubsup><mo>∣</mo></mrow><annotation encoding="application/x-tex">\mid D_{2}(\varepsilon) - D_{2}^{\text{noise}} \mid</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∣</mi><mtext mathvariant="normal">DET</mtext><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><msup><mtext mathvariant="normal">DET</mtext><mtext mathvariant="normal">noise</mtext></msup><mo>∣</mo></mrow><annotation encoding="application/x-tex">\mid \text{DET}(\varepsilon) - \text{DET}^{\text{noise}} \mid</annotation></semantics></math>
+fall within pre-specified tolerance bands derived from ensemble
+variability. Numerical results show a robust plateau-collapse behavior:
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>≲</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>3</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\varepsilon \lesssim 10^{- 3}</annotation></semantics></math>,
+both maps retain low-dimensional fractal structure and elevated
+determinism, whereas around
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>≈</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\varepsilon \approx 10^{- 1}</annotation></semantics></math>
+their effective dimension inflates toward the embedding dimension and
+DET converges to its noise baseline. Remarkably, the estimated PT is of
+the same order for the one-dimensional logistic and two-dimensional
+Hénon maps, suggesting that predictability loss in noisy low-dimensional
+chaos may obey a universal noise scale linked to coarse dynamical
+properties rather than detailed attractor geometry.</p><p><strong>Keywords:</strong> chaotic systems; predictability threshold; correlation dimension; recurrence analysis; additive noise</p></section><nav aria-label="Article contents" class="article-contents"><strong>Contents</strong><ul><li><a href="#section-1">1 Introduction</a></li><li><a href="#section-3">2 Framework</a></li><li><a href="#section-17">3 Results</a></li><li><a href="#section-34">5 Conclusion</a></li><li><a href="#section-36">5 Bibliography</a></li></ul></nav><div class="paper-body"><h2 id="section-1">1 Introduction</h2><p>Chaotic dynamical systems occupy a central place in modern nonlinear
+science because they exhibit deterministic evolution while displaying
+extreme sensitivity to initial conditions (Lorenz, 1963; Strogatz,
+2024). This sensitivity, popularized as the “butterfly effect”, limits
+long-term predictability even when the governing equations are fully
+known. Classic examples such as the logistic map (May, 1976) and the
+Hénon map (Hénon, 1976) have served as benchmark models for
+understanding chaotic attractors, strange invariant sets, and the limits
+of forecasting. Over the past four decades, substantial progress has
+been made in quantifying chaos using concepts such as Lyapunov exponents
+(Eckmann &amp; Ruelle, 1985), fractal dimensions (Grassberger &amp;
+Procaccia, 1983), and recurrence statistics (Eckmann et al., 1995;
+Marwan et al., 2007). However, a persistent difficulty remains in
+practical applications: real data are noisy, and noise obscures the
+fractal and geometric structures used to detect and characterize
+chaos.</p><p>Noise contamination, whether observational, environmental, or
+process-driven, distorts the fine-scale geometry of strange attractors.
+Even small perturbations can mask scaling regions used to estimate
+fractal dimension (Smith, 1992) or disrupt the line structures that
+encode deterministic motion in recurrence plots (Marwan et al., 2007).
+Previous works have demonstrated that noise systematically inflates the
+estimated correlation dimension toward the embedding dimension
+(Schreiber, 1999; Theiler, 1990) and reduces determinism in recurrence
+quantification (Webber &amp; Zbilut, 2005). Yet despite extensive
+literature on noise effects, few studies have attempted to identify a
+quantitative threshold at which chaotic structure becomes effectively
+indistinguishable from pure noise.</p><p>The absence of such a threshold becomes problematic in fields relying
+on noisy chaotic time series, such as climate science (Tsonis et al.,
+2006), physiology (Glass, 2001), geophysics (Hufnagel et al., 2004), and
+nonlinear forecasting (Kantz &amp; Schreiber, 2003). Analysts often must
+decide whether nonlinear structure is still present or whether the data
+have crossed into a regime where meaningful prediction is no longer
+possible. Classical measures (e.g., Lyapunov exponents, approximate
+entropy) degrade gradually, making it unclear when chaotic signatures
+have collapsed. No established framework defines a boundary between
+“noisy but still deterministic” and “effectively random,” nor is there a
+consensus on whether such a boundary is system-dependent or
+universal.</p><p>Recent theoretical work hints that chaotic systems subjected to
+additive noise may exhibit critical transitions: the correlation
+integral loses its scaling range, invariant measures become smoothed,
+and RQA statistics collapse to stochastic baselines (Kawaguchi et al.,
+2005). These transitions suggest the possibility of a noise-amplitude
+threshold beyond which the system’s observable geometry can no longer
+support reliable inference or prediction. However, empirical validation
+of this hypothesis remains scarce, and no formal terminology or
+quantitative framework currently exists for such a threshold.</p><p>This paper introduces the concept of a Fractal Predictability
+Threshold (PT), a noise amplitude at which fractal geometry (via
+correlation dimension) and recurrence structure (via determinism)
+jointly become statistically indistinguishable from their noise-only
+baselines. Unlike prior works that examine noise effects on individual
+chaos indicators, this study proposes a joint geometric criterion,
+grounded in fractal dimension and recurrence theory, to operationally
+define the destruction of predictable structure.</p><p>To test the generality of this idea, we use two canonical and
+structurally different chaotic systems: (i) the one-dimensional logistic
+map, and (ii) the two-dimensional Hénon map. These serve as rigorously
+understood benchmarks with known invariants, allowing a controlled
+investigation of how noise degrades chaotic signatures.</p><p>The study aims to bridge gaps in existing literature by:</p><p>providing a reproducible, ensemble-based framework for quantifying
+degradation of fractal and recurrence geometry,</p><p>establishing statistically grounded noise baselines for comparison,
+and</p><p>identifying the smallest noise amplitude at which chaotic structure
+collapses simultaneously in two independent diagnostics.</p><p>This approach extends classical chaos theory by framing
+predictability loss as a transition problem, analogous to the collapse
+of order parameters in statistical physics, rather than a vague or
+qualitative degradation.</p><h3 id="section-2"><strong>1.1 Research Question</strong></h3><p>Motivated by these theoretical and practical challenges, this paper
+addresses the central question:</p><p><em>At what noise amplitude does a low-dimensional chaotic system
+become statistically indistinguishable from pure noise when assessed
+through both fractal dimension and recurrence determinism?</em></p><p>More specifically:</p><p>Does a well-defined noise threshold exist at which both correlation
+dimension and recurrence determinism collapse to their noise
+baselines?</p><p>Is this threshold similar across different chaotic systems,
+suggesting a universal scale of noise-driven predictability loss?</p><p>Can this threshold be formalized into a Predictability Threshold (PT)
+suitable for general use in dynamical-systems analysis?</p><p>By systematically exploring noise amplitudes across six orders of
+magnitude and applying a unified geometric framework, the study aims to
+provide the first empirical evidence for a fractal-recurrence
+predictability threshold and to investigate whether this constant
+exhibits universality across canonical chaotic maps.</p><h2 id="section-3">2 Framework</h2><p>This section describes the dynamical systems under study, the
+construction of noisy trajectories, the fractal and recurrence-based
+diagnostics, and the operational definition of the Predictability
+Threshold (PT). All experiments were implemented in pure Python
+(<em>NumPy/SciPy/Matplotlib</em>) in a reproducible Google Colab
+environment, with fixed random seeds to ensure that results can be
+regenerated exactly.</p><h3 id="section-4"><strong>2.1 Canonical Chaotic
+Maps</strong></h3><h3 id="section-5"><strong>2.1.1 Logistic map</strong></h3><p>The first testbed is the fully developed chaotic logistic map, a
+classical one-dimensional iterated map defined by</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><mi>f</mi><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>x</mi><mi>n</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>r</mi><mtext mathvariant="normal"> </mtext><msub><mi>x</mi><mi>n</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>−</mo><msub><mi>x</mi><mi>n</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><msub><mi>x</mi><mi>n</mi></msub><mo>∈</mo><mo form="prefix" stretchy="false">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="false">]</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">x_{n + 1} = f(x_{n}) = r\text{ }x_{n}(1 - x_{n}),x_{n} \in \lbrack 0,1\rbrack.</annotation></semantics></math></span></p><p>It is well known that for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">r = 4</annotation></semantics></math>
+the map exhibits robust chaos on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">\left\lbrack 0,1 \right\rbrack</annotation></semantics></math>
+with positive Lyapunov exponent and an invariant measure that is
+absolutely continuous with respect to Lebesgue measure. The choice
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">r = 4</annotation></semantics></math>
+is standard in the literature on low-dimensional chaos and correlation
+dimension estimation, including the original chaos-detection work of
+Grassberger and Procaccia (1983) and subsequent studies on dimension
+estimation under noise.</p><p>In this study, initial conditions are drawn from the uniform
+distribution on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0,1)</annotation></semantics></math>,
+and a transient of 10,000 iterations is discarded to ensure that
+trajectories lie on the invariant measure before analysis. A
+representative segment of the resulting chaotic time series is shown in
+Figure 1, illustrating the dense filling of the unit interval and the
+absence of periodic windows.</p><p><img alt="A barcode with numbers and lines AI-generated content may be incorrect." src="media/media/image4.png" style="width:3.12917in;height:2.29306in"/></p><p><strong>Figure 1.</strong> Logistic map example.</p><h3 id="section-6"><strong>2.1.1 Hénon map</strong> </h3><p>The second testbed is the two-dimensional Hénon map, defined by</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><mn>1</mn><mo>−</mo><mi>a</mi><msubsup><mi>x</mi><mi>n</mi><mn>2</mn></msubsup><mo>+</mo><msub><mi>y</mi><mi>n</mi></msub><mo>,</mo></mrow><annotation encoding="application/x-tex">x_{n + 1} = 1 - ax_{n}^{2} + y_{n},</annotation></semantics></math></span></p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><mi>b</mi><msub><mi>x</mi><mi>n</mi></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">y_{n + 1} = bx_{n}.</annotation></semantics></math></span></p><p>For the classical parameter values
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>1.4</mn></mrow><annotation encoding="application/x-tex">a = 1.4</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mn>0.3</mn></mrow><annotation encoding="application/x-tex">b = 0.3</annotation></semantics></math>,
+the Hénon map possesses a strange attractor with a fractal structure,
+positive Lyapunov exponent, and correlation dimension
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>2</mn></msub><mo>≈</mo><mn>1.2</mn></mrow><annotation encoding="application/x-tex">D_{2} \approx 1.2</annotation></semantics></math>.
+These parameter values are the standard “Hénon attractor” configuration
+studied extensively in the chaos literature and in benchmark tests of
+dimension and Lyapunov-exponent estimators.</p><p>Initial conditions are sampled from a small box around
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(0,0)</annotation></semantics></math>,
+and the first 10,000 iterations are discarded. Figure 2 shows a typical
+phase portrait of the Hénon attractor in the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">\left( x,y \right)</annotation></semantics></math>-plane,
+revealing the characteristic folded, filamentary structure of the
+strange attractor.</p><p><img alt="A graph of a function AI-generated content may be incorrect." src="media/media/image5.png" style="width:3.12917in;height:2.24653in"/></p><p><strong>Figure 2.</strong> Hénon map example.</p><p>These two systems were chosen because they are (i) low-dimensional
+and well characterized, (ii) canonical in chaos theory, and (iii)
+structurally distinct: a one-dimensional unimodal map and a
+two-dimensional dissipative map. This allows us to ask whether
+predictability thresholds depend sensitively on the detailed geometry of
+the attractor or primarily on coarse dynamical properties.</p><h3 id="section-7"><strong>2.2
+Additive Noise Model and Noise-Only Baselines</strong></h3><p>To study predictability degradation under noise, we consider additive
+observational noise applied to the deterministic maps. For the logistic
+map we define</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><mi>f</mi><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>x</mi><mi>n</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow><mo>+</mo><mi>ε</mi><mtext mathvariant="normal"> </mtext><msub><mi>η</mi><mi>n</mi></msub><mo>,</mo></mrow><annotation encoding="application/x-tex">x_{n + 1} = f(x_{n}) + \varepsilon\text{ }\eta_{n},</annotation></semantics></math></span></p><p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>4</mn><mi>x</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>−</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(x) = 4x(1 - x)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\varepsilon &gt; 0</annotation></semantics></math>is
+the noise amplitude, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>η</mi><mi>n</mi></msub><annotation encoding="application/x-tex">\eta_{n}</annotation></semantics></math>are
+i.i.d. standard Gaussian variables,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>η</mi><mi>n</mi></msub><mrow><mo mathvariant="script">∼</mo><mi>𝒩</mi></mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\eta_{n}\mathcal{\sim N}(0,1)</annotation></semantics></math>.
+Similarly, for the Hénon map we inject noise only in the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>-component:</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><mn>1</mn><mo>−</mo><mi>a</mi><msubsup><mi>x</mi><mi>n</mi><mn>2</mn></msubsup><mo>+</mo><msub><mi>y</mi><mi>n</mi></msub><mo>+</mo><mi>ε</mi><mtext mathvariant="normal"> </mtext><msub><mi>η</mi><mi>n</mi></msub><mo>,</mo></mrow><annotation encoding="application/x-tex">x_{n + 1} = 1 - ax_{n}^{2} + y_{n} + \varepsilon\text{ }\eta_{n},</annotation></semantics></math></span></p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><mi>b</mi><msub><mi>x</mi><mi>n</mi></msub><mo>,</mo></mrow><annotation encoding="application/x-tex">y_{n + 1} = bx_{n},</annotation></semantics></math></span></p><p>with the same noise process
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>η</mi><mi>n</mi></msub><annotation encoding="application/x-tex">\eta_{n}</annotation></semantics></math>.</p><p>The choice of additive Gaussian white noise follows standard practice
+in the study of noisy chaotic systems and dimension estimation under
+contamination, where independent zero-mean noise with tunable variance
+is used to model measurement uncertainty or unresolved processes.</p><p>To span a broad range of noise intensities, we use a logarithmically
+spaced grid</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>∈</mo><mo form="prefix" stretchy="false">{</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>6</mn></mrow></msup><mo>,</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>5</mn></mrow></msup><mo>,</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>4</mn></mrow></msup><mo>,</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>3</mn></mrow></msup><mo>,</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>2</mn></mrow></msup><mo>,</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo form="postfix" stretchy="false">}</mo><mo>,</mo></mrow><annotation encoding="application/x-tex">\varepsilon \in \{ 10^{- 6},10^{- 5},10^{- 4},10^{- 3},10^{- 2},10^{- 1}\},</annotation></semantics></math></span></p><p>covering five orders of magnitude from nearly negligible
+perturbations to noise comparable to the range of the state variable.
+For each map and each
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>,
+we generate an ensemble of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">R = 5</annotation></semantics></math>
+independent realizations with distinct random seeds. Each realization
+consists of</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>100</mn><mtext mathvariant="normal">,</mtext><mn>000</mn></mrow><annotation encoding="application/x-tex">N = 100\text{,}000</annotation></semantics></math></span></p><p>time steps, from which the first 10,000 are discarded as transient,
+leaving
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>N</mi><mrow><mi>e</mi><mi>f</mi><mi>f</mi></mrow></msub><mo>≈</mo><mn>90</mn><mtext mathvariant="normal">,</mtext><mn>000</mn></mrow><annotation encoding="application/x-tex">N_{eff} \approx 90\text{,}000</annotation></semantics></math>
+points for analysis.</p><p>To obtain noise-only baselines, we also generate synthetic Gaussian
+noise time series with the same length and embedding dimension as each
+map:</p><p>“noise1D”: i.i.d.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝒩</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\mathcal{N}(0,1)</annotation></semantics></math>in
+one dimension for comparison with the logistic map,</p><p>“noise2D”: i.i.d.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝒩</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\mathcal{N}(0,1)</annotation></semantics></math>in
+two dimensions for comparison with the Hénon map.</p><p>These baselines represent purely stochastic signals with no
+underlying deterministic structure but with the same dimensionality and
+variance scale as the noisy maps. All random draws use <em>NumPy’s</em>
+default pseudorandom generator with declared seeds, so every trajectory
+in the dataset is reproducible.</p><h3 id="section-8"><strong>2.3
+Correlation Dimension via Grassberger–Procaccia</strong></h3><h3 id="section-9"><strong>2.3.1 Correlation
+integral</strong></h3><p>To quantify the fractal geometry of the attractors and their
+degradation under noise, we estimate the correlation dimension
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mn>2</mn></msub><annotation encoding="application/x-tex">D_{2}</annotation></semantics></math>using
+the Grassberger-Procaccia (G-P) algorithm. Given a time series
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">{</mo><msub><mi>x</mi><mi>i</mi></msub><msubsup><mo form="postfix" stretchy="false">}</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>N</mi></msubsup></mrow><mspace width="0.222em"></mspace></mrow><annotation encoding="application/x-tex">\left\{ x_{i}\}_{i = 1}^{N} \right.\ </annotation></semantics></math>in
+an
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>-dimensional
+embedding, the correlation integral is defined as</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>r</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mfrac><mn>2</mn><mrow><mi>N</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>N</mi><mo>−</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow></mfrac><munderover><mo>∑</mo><mrow><mn>1</mn><mo>≤</mo><mi>i</mi><mo>&lt;</mo><mi>j</mi><mo>≤</mo><mi>N</mi></mrow><mrow></mrow></munderover><mrow><mi>Θ</mi><mo form="prefix" stretchy="false">(</mo><mi>r</mi><mi>−</mi><mo>∥</mo></mrow><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><msub><mi>x</mi><mi>j</mi></msub><mo>∥</mo><mo form="postfix" stretchy="false">)</mo><mo>,</mo></mrow><annotation encoding="application/x-tex">C(r) = \frac{2}{N(N - 1)}\sum_{1 \leq i &lt; j \leq N}^{}{\Theta(r - \parallel}x_{i} - x_{j} \parallel ),
+</annotation></semantics></math></span>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Θ</mi><annotation encoding="application/x-tex">\Theta</annotation></semantics></math>
+is the Heaviside step function,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">r &gt; 0</annotation></semantics></math>is
+a distance scale, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∥</mo><mi>⋅</mi><mo>∥</mo></mrow><annotation encoding="application/x-tex">\parallel \cdot \parallel</annotation></semantics></math>is
+the Euclidean norm. For a clean fractal attractor, one expects scaling
+of the form</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>r</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>∼</mo><msup><mi>r</mi><msub><mi>D</mi><mn>2</mn></msub></msup><mo>⇒</mo><mo>log</mo><mi>C</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>r</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>≈</mo><msub><mi>D</mi><mn>2</mn></msub><mo>log</mo><mi>r</mi><mo>+</mo><mtext mathvariant="normal">const</mtext></mrow><annotation encoding="application/x-tex">C(r) \sim r^{D_{2}} \Rightarrow \log C(r) \approx D_{2}\log r + \text{const}</annotation></semantics></math></span></p><p>over a suitable intermediate range of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>.</p><p>In noisy data, small-scale distances are dominated by noise and
+large-scale distances are dominated by the overall support of the
+attractor, so careful selection of the scaling region is essential.</p><h3 id="section-10"><strong>2.3.2 Embedding and
+subsampling</strong></h3><p>For the logistic map and noise1D, the natural state space is
+one-dimensional and no delay embedding is needed; points are treated as
+scalars
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>i</mi></msub><mo>∈</mo><mi>ℝ</mi></mrow><annotation encoding="application/x-tex">x_{i} \in \mathbb{R}</annotation></semantics></math>.
+For the Hénon map and noise2D, the state is naturally two-dimensional,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>i</mi></msub><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><msubsup><mi>x</mi><mi>i</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow></msubsup><mo>,</mo><msubsup><mi>x</mi><mi>i</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow></msubsup><mo form="postfix" stretchy="true">)</mo></mrow><mo>∈</mo><msup><mi>ℝ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x_{i} = (x_{i}^{(1)},x_{i}^{(2)}) \in \mathbb{R}^{2}</annotation></semantics></math>,
+and we work directly in this embedding. Working in the natural state
+space avoids additional embedding-parameter choices and aligns with
+standard practice for maps with known coordinates.</p><p>To make the pairwise distance computation tractable while preserving
+the scaling structure, we subsample each trajectory: from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>N</mi><mrow><mi>e</mi><mi>f</mi><mi>f</mi></mrow></msub><mo>≈</mo><mn>90</mn><mtext mathvariant="normal"> </mtext><mn>000</mn></mrow><annotation encoding="application/x-tex">N_{eff} \approx 90\text{ }000</annotation></semantics></math>points
+we draw
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>n</mi><mrow><mi>s</mi><mi>u</mi><mi>b</mi></mrow></msub><mo>=</mo><mn>3</mn><mtext mathvariant="normal"> </mtext><mn>000</mn></mrow><annotation encoding="application/x-tex">n_{sub} = 3\text{ }000</annotation></semantics></math>points
+without replacement using a fixed random seed. This yields
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi>𝒪</mi><mo form="prefix" mathvariant="script" stretchy="false">(</mo></mrow><msup><mn>10</mn><mn>6</mn></msup><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathcal{O(}10^{6})</annotation></semantics></math>pairs
+for each realization, which is computationally manageable in Colab while
+still providing reliable estimates of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>r</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">C(r)</annotation></semantics></math>.</p><h3 id="section-11"><strong>2.3.3 Scaling
+region selection and regression</strong></h3><p>For each subsampled trajectory and each map/noise case, we compute
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>r</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">C(r)</annotation></semantics></math>
+on a logarithmic grid of radii
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>∈</mo><mo form="prefix" stretchy="false">[</mo><msub><mi>r</mi><mo>min</mo></msub><mo>,</mo><msub><mi>r</mi><mo>max</mo></msub><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">r \in \lbrack r_{\min},r_{\max}\rbrack</annotation></semantics></math>,
+with 40 to 50 points between the 1st and 99th percentiles of the nonzero
+pairwise distances. We then perform a linear regression of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>log</mo><mi>C</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>r</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\log C(r)</annotation></semantics></math>
+on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>log</mo><mi>r</mi><mspace width="0.222em"></mspace></mrow><annotation encoding="application/x-tex">\log r\ </annotation></semantics></math>over
+sliding windows of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>log</mo><mi>r</mi></mrow><annotation encoding="application/x-tex">\log r</annotation></semantics></math>.
+For each candidate window, we compute the estimated slope
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mover><mi>D</mi><mo accent="true">̂</mo></mover><mn>2</mn></msub><annotation encoding="application/x-tex">{\widehat{D}}_{2}</annotation></semantics></math>,
+the standard error of the slope, and the coefficient of determination
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^{2}</annotation></semantics></math>.</p><p>The scaling region is chosen as the window with:</p><p>maximal length (number of grid points),</p><p>high linearity
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^{2}</annotation></semantics></math>
+above a preset threshold, e.g.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>≥</mo><mn>0.99</mn></mrow><annotation encoding="application/x-tex">R^{2} \geq 0.99</annotation></semantics></math>),</p><p>and a slope that is stable under small changes in the window.</p><p>This automatic window-selection procedure, inspired by methods used
+in noisy dimension estimation, reduces subjective bias in selecting the
+scaling range. The resulting estimates are stored
+as<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo>,</mo><mtext mathvariant="normal">realization</mtext><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">D_{2}\left( \varepsilon,\text{realization} \right)</annotation></semantics></math>
+with standard error and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^{2}</annotation></semantics></math>and
+then averaged across realizations to produce ensemble-mean curves
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">D_{2}(\varepsilon)</annotation></semantics></math>.</p><h3 id="section-12"><strong>2.4
+Recurrence Plots and Recurrence Quantification Analysis</strong></h3><h3 id="section-13"><strong>2.4.1 Recurrence plots</strong></h3><p>To probe predictability from a complementary geometric perspective,
+we employ recurrence plots (RPs), which visualize when a dynamical
+system revisits previously visited neighborhoods in state space. Given a
+trajectory
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">{</mo><msub><mi>x</mi><mi>i</mi></msub><msubsup><mo form="postfix" stretchy="false">}</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>N</mi></msubsup></mrow><mspace width="0.222em"></mspace></mrow><annotation encoding="application/x-tex">\left\{ x_{i}\}_{i = 1}^{N} \right.\ </annotation></semantics></math>in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mi>m</mi></msup><annotation encoding="application/x-tex">\mathbb{R}^{m}</annotation></semantics></math>,
+the recurrence matrix is defined as</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><mi>Θ</mi><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>ε</mi><mi>R</mi></msub><mi>−</mi><mo>∥</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><msub><mi>x</mi><mi>j</mi></msub><mo>∥</mo><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mi>i</mi><mo>,</mo><mi>j</mi><mo>=</mo><mn>1</mn><mo>,</mo><mi>…</mi><mo>,</mo><mi>N</mi><mo>,</mo></mrow><annotation encoding="application/x-tex">R_{ij} = \Theta(\varepsilon_{R} - \parallel x_{i} - x_{j} \parallel ),i,j = 1,\ldots,N,</annotation></semantics></math></span></p><p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mi>R</mi></msub><annotation encoding="application/x-tex">\varepsilon_{R}</annotation></semantics></math>is
+a recurrence threshold. Black dots at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mi>i</mi><mo>,</mo><mi>j</mi><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">\left( i,j \right)</annotation></semantics></math>mark
+recurrences (small distance) and white spaces indicate
+non-recurrences.</p><p>For noisy data, selecting
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mi>R</mi></msub><annotation encoding="application/x-tex">\varepsilon_{R}</annotation></semantics></math>
+by absolute distance is problematic, so we adopt a quantile-thresholding
+strategy: for each trajectory we set
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mi>R</mi></msub><annotation encoding="application/x-tex">\varepsilon_{R}</annotation></semantics></math>
+to the 2nd percentile of the distribution of pairwise distances,
+yielding a target recurrence rate</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>R</mi><mo>=</mo><mfrac><mn>1</mn><msup><mi>N</mi><mn>2</mn></msup></mfrac><munderover><mo>∑</mo><mrow><mi>i</mi><mo>,</mo><mi>j</mi></mrow><mrow></mrow></munderover><msub><mi>R</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>≈</mo><mn>0.02</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">RR = \frac{1}{N^{2}}\sum_{i,j}^{}R_{ij} \approx 0.02.
+</annotation></semantics></math></span>This procedure follows common
+recommendations to control RR in a fixed range (often 1–5 %) to make RQA
+metrics comparable across systems and noise levels.</p><p>To reduce computational cost, we again subsample each trajectory to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>n</mi><mrow><mi>s</mi><mi>u</mi><mi>b</mi></mrow></msub><mo>=</mo><mn>2</mn><mtext mathvariant="normal"> </mtext><mn>500</mn></mrow><annotation encoding="application/x-tex">n_{sub} = 2\text{ }500</annotation></semantics></math>points
+before constructing the RP, which results in a
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mtext mathvariant="normal"> </mtext><mn>500</mn><mo>×</mo><mn>2</mn><mtext mathvariant="normal"> </mtext><mn>500</mn></mrow><annotation encoding="application/x-tex">2\text{ }500 \times 2\text{ }500</annotation></semantics></math>recurrence
+matrix per realization.</p><h3 id="section-14"><strong>2.4.2 RQA measures: RR, DET,
+LAM</strong></h3><p>From the recurrence matrix, we compute standard Recurrence
+Quantification Analysis (RQA) measures.</p><p><strong>Recurrence Rate (RR)</strong></p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>R</mi><mo>=</mo><mfrac><mn>1</mn><msup><mi>N</mi><mn>2</mn></msup></mfrac><munderover><mo>∑</mo><mrow><mi>i</mi><mo>,</mo><mi>j</mi></mrow><mrow></mrow></munderover><msub><mi>R</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>,</mo></mrow><annotation encoding="application/x-tex">RR = \frac{1}{N^{2}}\sum_{i,j}^{}R_{ij},</annotation></semantics></math></span></p><p>representing the density of recurrence points. In our setup, RR is
+controlled by construction at ≈2 % and is therefore not used as an
+indicator of transition.</p><p><strong>Determinism (DET)</strong><br/>
+Diagonal lines of length
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>l</mi><annotation encoding="application/x-tex">l</annotation></semantics></math>in
+the RP correspond to segments where the trajectory evolves in a similar
+way at two different times. Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>l</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(l)</annotation></semantics></math>denote
+the histogram of diagonal line lengths (excluding the line of identity).
+With a minimum diagonal length
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>l</mi><mo>min</mo></msub><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">l_{\min} = 2</annotation></semantics></math>,
+determinism is</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi><mo>=</mo><mfrac><mrow><munderover><mo>∑</mo><mrow><mi>l</mi><mo>=</mo><msub><mi>l</mi><mo>min</mo></msub></mrow><mo accent="false">∞</mo></munderover><mrow><mi>l</mi><mtext mathvariant="normal"> </mtext><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>l</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow></mrow><mrow><munderover><mo>∑</mo><mrow><mi>l</mi><mo>=</mo><mn>1</mn></mrow><mo accent="false">∞</mo></munderover><mrow><mi>l</mi><mtext mathvariant="normal"> </mtext><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>l</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">DET = \frac{\sum_{l = l_{\min}}^{\infty}{l\text{ }P(l)}}{\sum_{l = 1}^{\infty}{l\text{ }P(l)}}.</annotation></semantics></math></span></p><p>High DET indicates that many recurrence points belong to diagonal
+lines, a hallmark of deterministic evolution; low DET is characteristic
+of stochastic or highly noisy dynamics.</p><p><strong>Laminarity (LAM)</strong> (used descriptively, not in the PT
+definition)<br/>
+Vertical line structures encode laminar or intermittent behavior. With
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mi>v</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>v</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">P_{v}(v)</annotation></semantics></math>the
+histogram of vertical line lengths and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>v</mi><mo>min</mo></msub><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">v_{\min} = 2</annotation></semantics></math>,</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mi>A</mi><mi>M</mi><mo>=</mo><mfrac><mrow><munderover><mo>∑</mo><mrow><mi>v</mi><mo>=</mo><msub><mi>v</mi><mo>min</mo></msub></mrow><mo accent="false">∞</mo></munderover><mrow><mi>v</mi><mtext mathvariant="normal"> </mtext></mrow><msub><mi>P</mi><mi>v</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>v</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><mrow><munderover><mo>∑</mo><mrow><mi>v</mi><mo>=</mo><mn>1</mn></mrow><mo accent="false">∞</mo></munderover><mrow><mi>v</mi><mtext mathvariant="normal"> </mtext></mrow><msub><mi>P</mi><mi>v</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>v</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">LAM = \frac{\sum_{v = v_{\min}}^{\infty}{v\text{ }}P_{v}(v)}{\sum_{v = 1}^{\infty}{v\text{ }}P_{v}(v)}.</annotation></semantics></math></span></p><p>For the logistic and Hénon maps at the chosen parameters, LAM is
+relatively modest and serves primarily as a consistency check that noise
+tends to shorten both diagonal and vertical line structures.</p><p>For each trajectory and each noise amplitude
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>,
+we compute
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo>,</mo><mtext mathvariant="normal">realization</mtext><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">DET(\varepsilon,\text{realization})</annotation></semantics></math>and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mi>A</mi><mi>M</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo>,</mo><mtext mathvariant="normal">realization</mtext><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">LAM(\varepsilon,\text{realization})</annotation></semantics></math>.
+Noise-only baselines
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><msup><mi>T</mi><mtext mathvariant="normal">noise</mtext></msup></mrow><annotation encoding="application/x-tex">DET^{\text{noise}}</annotation></semantics></math>and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mi>A</mi><msup><mi>M</mi><mtext mathvariant="normal">noise</mtext></msup></mrow><annotation encoding="application/x-tex">LAM^{\text{noise}}</annotation></semantics></math>are
+obtained from the Gaussian noise ensembles using the same RR-controlled
+thresholding procedure. As with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mn>2</mn></msub><annotation encoding="application/x-tex">D_{2}</annotation></semantics></math>,
+we aggregate across realizations to obtain ensemble-mean curves
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">DET(\varepsilon)</annotation></semantics></math>
+and their variability.</p><h3 id="section-15"><strong>2.5
+Operational Definition of the Predictability Threshold</strong> </h3><p>The central object of this study is the Predictability Threshold
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>P</mi><mi>T</mi></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{PT}</annotation></semantics></math>,
+defined as the smallest noise amplitude at which both fractal structure
+and recurrence structure become statistically indistinguishable from
+those of pure noise, given the chosen diagnostics and data length.</p><p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">D_{2}(\varepsilon)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">DET(\varepsilon)</annotation></semantics></math>
+denote the ensemble-mean correlation dimension and determinism at noise
+amplitude
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>
+for a given map. Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>D</mi><mn>2</mn><mtext mathvariant="normal">noise</mtext></msubsup><annotation encoding="application/x-tex">D_{2}^{\text{noise}}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><msup><mi>T</mi><mtext mathvariant="normal">noise</mtext></msup></mrow><annotation encoding="application/x-tex">DET^{\text{noise}}</annotation></semantics></math>
+denote the corresponding noise-only baselines, with standard deviations
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>σ</mi><msub><mi>D</mi><mn>2</mn></msub><mtext mathvariant="normal">noise</mtext></msubsup><annotation encoding="application/x-tex">\sigma_{D_{2}}^{\text{noise}}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>σ</mi><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow><mtext mathvariant="normal">noise</mtext></msubsup><annotation encoding="application/x-tex">\sigma_{DET}^{\text{noise}}</annotation></semantics></math>
+estimated from the noise ensembles. We define the absolute
+deviations</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>∣</mi><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><msubsup><mi>D</mi><mn>2</mn><mtext mathvariant="normal">noise</mtext></msubsup><mi>∣</mi><mo>,</mo></mrow><annotation encoding="application/x-tex">\Delta D_{2}(\varepsilon) = \mid D_{2}(\varepsilon) - D_{2}^{\text{noise}} \mid ,</annotation></semantics></math></span></p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>D</mi><mi>E</mi><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>∣</mi><mi>D</mi><mi>E</mi><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><mi>D</mi><mi>E</mi><msup><mi>T</mi><mtext mathvariant="normal">noise</mtext></msup><mo>∣</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">\Delta DET(\varepsilon) = \mid DET(\varepsilon) - DET^{\text{noise}} \mid .</annotation></semantics></math></span></p><p>To make the notion of “indistinguishable from noise” precise, we fix
+tolerance thresholds</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>δ</mi><msub><mi>D</mi><mn>2</mn></msub></msub><mo>=</mo><msub><mi>k</mi><msub><mi>D</mi><mn>2</mn></msub></msub><mtext mathvariant="normal"> </mtext><msubsup><mi>σ</mi><msub><mi>D</mi><mn>2</mn></msub><mtext mathvariant="normal">noise</mtext></msubsup><mo>,</mo></mrow><annotation encoding="application/x-tex">\delta_{D_{2}} = k_{D_{2}}\text{ }\sigma_{D_{2}}^{\text{noise}},</annotation></semantics></math></span></p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>δ</mi><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow></msub><mo>=</mo><msub><mi>k</mi><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow></msub><mtext mathvariant="normal"> </mtext><msubsup><mi>σ</mi><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow><mtext mathvariant="normal">noise</mtext></msubsup><mo>,</mo></mrow><annotation encoding="application/x-tex">\delta_{DET} = k_{DET}\text{ }\sigma_{DET}^{\text{noise}},</annotation></semantics></math></span></p><p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>k</mi><msub><mi>D</mi><mn>2</mn></msub></msub><annotation encoding="application/x-tex">k_{D_{2}}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>k</mi><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow></msub><annotation encoding="application/x-tex">k_{DET}</annotation></semantics></math>
+are multipliers chosen a priori. In the experiments reported here we set
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><msub><mi>D</mi><mn>2</mn></msub></msub><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">k_{D_{2}} = 2</annotation></semantics></math>and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k_{DET} = 1</annotation></semantics></math>,
+corresponding to a 2σ tolerance for dimension and 1σ tolerance for
+determinism, reflecting the higher variability of the dimension
+estimator.</p><p>The Predictability Threshold for a given map is then</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ε</mi><mrow><mi>P</mi><mi>T</mi></mrow></msub><mo>=</mo><mo>min</mo><mrow><mo form="prefix" stretchy="true">{</mo><mi>ε</mi><mo>∈</mo><mi>ℰ</mi><mo>:</mo><mrow><mo form="prefix" stretchy="true">|</mo><mi>Δ</mi><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><msubsup><mi>D</mi><mn>2</mn><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msubsup><mo form="postfix" stretchy="true">|</mo></mrow><mo>≤</mo><msub><mi>δ</mi><msub><mi>D</mi><mn>2</mn></msub></msub><mo>,</mo><mspace width="0.222em"></mspace><mrow><mo form="prefix" stretchy="true">|</mo><mi>D</mi><mi>E</mi><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><mi>D</mi><mi>E</mi><msup><mi>T</mi><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msup><mo form="postfix" stretchy="true">|</mo></mrow><mo>≤</mo><msub><mi>δ</mi><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow></msub><mo form="postfix" stretchy="true">}</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">\varepsilon_{PT} = \min\left\{\varepsilon\in\mathcal{E}:\left|\Delta D_{2}(\varepsilon)-D_{2}^{noise}\right|\leq\delta_{D_{2}},\ \left|DET(\varepsilon)-DET^{noise}\right|\leq\delta_{DET}\right\},</annotation></semantics></math></span></p><p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi>ℰ</mi><mo mathvariant="script">=</mo><mo form="prefix" mathvariant="script" stretchy="false">{</mo></mrow><msup><mn>10</mn><mrow><mi>−</mi><mn>6</mn></mrow></msup><mo>,</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>5</mn></mrow></msup><mo>,</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>4</mn></mrow></msup><mo>,</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>3</mn></mrow></msup><mo>,</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>2</mn></mrow></msup><mo>,</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo form="postfix" stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">\mathcal{E = \{}10^{- 6},10^{- 5},10^{- 4},10^{- 3},10^{- 2},10^{- 1}\}</annotation></semantics></math>is
+the discrete set of tested noise amplitudes.</p><p>Intuitively,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>P</mi><mi>T</mi></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{PT}</annotation></semantics></math>
+is the smallest noise level at which both fractal dimension and
+determinism “fall into” their noise tolerance bands. Below this
+threshold, the system is considered noisy but structurally
+distinguishable from pure noise by the chosen diagnostics; at and above
+it, the system is effectively noise-dominated at the given
+resolution.</p><h3 id="section-16"><strong>2.5
+Computational Protocol and Reproducibility</strong></h3><p>All components of the framework are organized into a modular pipeline
+with four phases, each implemented as a separate, reproducible code
+block in Google Colab:</p><p><strong>Phase 1: Trajectory generation and storage</strong></p><p>Generate ensembles of noisy logistic and Hénon trajectories for each
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>.</p><p>Generate corresponding noise1D and noise2D baselines.</p><p>Discard transients and save trajectories and summary metadata (map,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>,
+realization index, random seed) to compressed NumPy .npz files and a CSV
+summary.</p><p><strong>Phase 2: Correlation dimension estimation</strong></p><p>Load trajectories, perform subsampling, and compute
+Grassberger–Procaccia correlation integrals.</p><p>Select scaling regions via sliding-window regression with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^{2}</annotation></semantics></math>
+and window-length criteria.</p><p>Save
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mn>2</mn></msub><annotation encoding="application/x-tex">D_{2}</annotation></semantics></math>
+estimates, standard errors, and regression diagnostics to CSV files
+(separately for each map and noise baseline).</p><p><strong>Phase 3: Recurrence plot construction and RQA</strong></p><p>For each trajectory, construct RPs with RR-controlled thresholding (2
+% quantile of pairwise distances).</p><p>Compute RR, DET, LAM with prescribed minimum line lengths.</p><p>Save RQA metrics, thresholds, and seeds to separate CSV files for
+maps and noise baselines.</p><p><strong>Phase 4: PT estimation and visualization</strong></p><p>Aggregate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mn>2</mn></msub><annotation encoding="application/x-tex">D_{2}</annotation></semantics></math>
+and DET across realizations to compute ensemble means and standard
+deviations as functions of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>.</p><p>Compute noise baselines and tolerances
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>δ</mi><msub><mi>D</mi><mn>2</mn></msub></msub><annotation encoding="application/x-tex">\delta_{D_{2}}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>δ</mi><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow></msub><annotation encoding="application/x-tex">\delta_{DET}</annotation></semantics></math>.</p><p>Evaluate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\Delta D_{2}(\varepsilon)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>D</mi><mi>E</mi><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\Delta DET(\varepsilon)</annotation></semantics></math>,
+and determine
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>P</mi><mi>T</mi></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{PT}</annotation></semantics></math>
+according to the joint criterion.</p><p>Generate all figures used in the Results section, including
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">D_{2}(\varepsilon)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">DET(\varepsilon)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\Delta D_{2}(\varepsilon)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>D</mi><mi>E</mi><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\Delta DET(\varepsilon)</annotation></semantics></math>,
+and joint
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>D</mi><mn>2</mn></msub><mo>,</mo><mi>D</mi><mi>E</mi><mi>T</mi><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">\left( D_{2},DET \right)</annotation></semantics></math>plots,
+and export them with clear filenames suitable for paper and poster
+use.</p><p>Each phase reads from and writes to clearly named CSV and NPZ files,
+enabling stepwise re-execution and independent verification. The use of
+fixed random seeds for all stochastic components (initial conditions,
+subsampling, noise) ensures that all tabulated values and plotted curves
+can be reproduced exactly on any Colab runtime with the same code and
+file structure. This design also allows additional maps or noise models
+to be incorporated into the same framework with minimal
+modification.</p><h2 id="section-17">3 Results</h2><p>This section presents the fractal and recurrence-based degradation
+analyses, the estimation of the Predictability Threshold, and a
+comparative characterization of predictability loss in the logistic and
+Hénon maps. All results are derived from the reproducible computational
+pipeline described in Sections 2, using ensemble averaging across 5
+realizations for each noise amplitude ε ∈ {10⁻⁶, 10⁻⁵, 10⁻⁴, 10⁻³, 10⁻²,
+10⁻¹}. Noise-only baselines were computed independently for each map’s
+dimensionality.</p><h3 id="section-18"><strong>3.1
+Fractal Dimension Degradation Under Increasing Noise</strong></h3><p>The correlation dimension
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mn>2</mn></msub><annotation encoding="application/x-tex">D_{2}</annotation></semantics></math>was
+estimated using the Grassberger-Procaccia algorithm, with consistent
+scaling regions identified via log-log regression. For a noise-free
+logistic map, theory predicts an attractor dimension of approximately
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>2</mn></msub><mo>≈</mo><mn>0.5</mn><mo>−</mo><mn>0.55</mn></mrow><annotation encoding="application/x-tex">D_{2} \approx 0.5 - 0.55</annotation></semantics></math>,
+while Gaussian noise yields
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>2</mn></msub><mo>≈</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">D_{2} \approx 1</annotation></semantics></math>,
+matching the embedding dimension. For the Hénon map, the attractor’s
+known correlation dimension is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>2</mn></msub><mo>≈</mo><mn>1.21</mn></mrow><annotation encoding="application/x-tex">D_{2} \approx 1.21</annotation></semantics></math>,
+and noise-only baselines should approach
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>2</mn></msub><mo>≈</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">D_{2} \approx 2</annotation></semantics></math>.</p><p><strong>Logistic Map Results</strong></p><p>Figure 3 shows that the logistic map begins with a low-dimensional
+attractor
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>D</mi><mn>2</mn></msub><mo>≈</mo><mn>0.81</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(D_{2} \approx 0.81)</annotation></semantics></math>,
+consistent with values reported for finite-sample chaotic trajectories.
+The dimension remains stable under ε ≤ 10⁻³, showing only small
+fluctuations due to finite-sample bias. A sharp upward drift occurs for
+ε ≥ 10⁻², where the estimated dimension moves rapidly toward the
+noise-only baseline of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>D</mi><mn>2</mn><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msubsup><mo>=</mo><mn>0.9965</mn><mo>±</mo><mn>0.0013</mn></mrow><annotation encoding="application/x-tex">D_{2}^{noise} = 0.9965 \pm 0.0013</annotation></semantics></math>,
+marking the collapse of fractal geometry.</p><p><img alt="A graph with a line and text AI-generated content may be incorrect." src="media/media/image6.png" style="width:3.12917in;height:2.23542in"/></p><p><strong>Figure 3.</strong> Correlation dimension
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">D_{2}(\varepsilon)</annotation></semantics></math>for
+the logistic map under increasing additive Gaussian noise. Each point
+shows the ensemble-averaged
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mn>2</mn></msub><annotation encoding="application/x-tex">D_{2}</annotation></semantics></math>
+with one-standard-deviation error bars over five realizations at fixed
+noise amplitude
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>.
+The dashed horizontal line indicates the noise-only baseline
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>D</mi><mn>2</mn><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msubsup><annotation encoding="application/x-tex">D_{2}^{noise}</annotation></semantics></math>,
+with the shaded band representing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><mn>2</mn><mi>σ</mi></mrow><annotation encoding="application/x-tex">\pm 2\sigma</annotation></semantics></math>
+of the noise ensemble. For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>≤</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>3</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\varepsilon \leq 10^{- 3}</annotation></semantics></math>,
+the estimated dimension remains close to the low-dimensional chaotic
+attractor, whereas for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>≥</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>2</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\varepsilon \geq 10^{- 2}</annotation></semantics></math>the
+dimension inflates toward the full embedding dimension of the noisy
+process, indicating progressive loss of fractal structure.</p><p>This behavior is quantitatively summarized in Table 1, where the
+difference</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>∣</mi><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><msubsup><mi>D</mi><mn>2</mn><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msubsup><mo>∣</mo></mrow><annotation encoding="application/x-tex">\Delta D_{2}(\varepsilon) = \mid D_{2}(\varepsilon) - D_{2}^{noise} \mid</annotation></semantics></math></span></p><p>drops below the tolerance threshold</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>δ</mi><msub><mi>D</mi><mn>2</mn></msub></msub><mo>=</mo><mn>2</mn><mtext mathvariant="normal"> </mtext><msub><mi>σ</mi><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msub><mo>=</mo><mn>0.00263</mn><mo>,</mo></mrow><annotation encoding="application/x-tex">\delta_{D_{2}} = 2\text{ }\sigma_{noise} = 0.00263,</annotation></semantics></math></span></p><p>identifying ε ≈ 10⁻¹ as the logistic PT.</p><p><strong>Table 1.</strong> Logistic map: fractal dimension degradation
+and threshold crossing</p><div class="table-scroll"><table>
+<colgroup>
+<col style="width: 22%"/>
+<col style="width: 24%"/>
+<col style="width: 24%"/>
+<col style="width: 28%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>ε</strong></th>
+<th><strong>Mean</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>𝐃</mi><mn>𝟐</mn></msub><annotation encoding="application/x-tex">\mathbf{D}_{\mathbf{2}}</annotation></semantics></math></th>
+<th><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝚫</mi><msub><mi>𝐃</mi><mn>𝟐</mn></msub></mrow><annotation encoding="application/x-tex">\mathbf{\Delta}\mathbf{D}_{\mathbf{2}}</annotation></semantics></math></span></th>
+<th><strong>Threshold Crossed?</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1e-6</td>
+<td>0.8136</td>
+<td>0.1829</td>
+<td>No</td>
+</tr>
+<tr class="even">
+<td>1e-5</td>
+<td>0.8142</td>
+<td>0.1823</td>
+<td>No</td>
+</tr>
+<tr class="odd">
+<td>1e-4</td>
+<td>0.8175</td>
+<td>0.1786</td>
+<td>No</td>
+</tr>
+<tr class="even">
+<td>1e-3</td>
+<td>0.8071</td>
+<td>0.1894</td>
+<td>No</td>
+</tr>
+<tr class="odd">
+<td>1e-2</td>
+<td>0.8528</td>
+<td>0.1437</td>
+<td>No</td>
+</tr>
+<tr class="even">
+<td><strong>1e-1</strong></td>
+<td><strong>0.9523</strong></td>
+<td><strong>0.0042</strong></td>
+<td><strong>Approaches Threshold</strong></td>
+</tr>
+</tbody>
+</table></div><p>Even at ε = 10⁻¹, logistic
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">D_{2}(\varepsilon)</annotation></semantics></math>
+remains slightly below the tolerance band but is clearly converging
+toward the noise asymptote. This convergence is more visually pronounced
+in Fig. 4 (ΔD₂ vs ε), where ΔD₂ abruptly falls into the tolerance
+neighborhood at ε ≈ 10⁻¹.</p><p><img alt="A graph with a line graph and text AI-generated content may be incorrect." src="media/media/image7.png" style="width:3.12917in;height:2.23542in"/></p><p><strong>Figure 4.</strong> Absolute deviation of the correlation
+dimension from its noise baseline,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>∣</mi><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><msubsup><mi>D</mi><mn>2</mn><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msubsup><mo>∣</mo></mrow><annotation encoding="application/x-tex">\Delta D_{2}(\varepsilon) = \mid D_{2}(\varepsilon) - D_{2}^{noise} \mid</annotation></semantics></math>,
+for the logistic map. The dashed line denotes the tolerance threshold
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>δ</mi><msub><mi>D</mi><mn>2</mn></msub></msub><mo>=</mo><msub><mi>k</mi><msub><mi>D</mi><mn>2</mn></msub></msub><msubsup><mi>σ</mi><msub><mi>D</mi><mn>2</mn></msub><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msubsup></mrow><annotation encoding="application/x-tex">\delta_{D_{2}} = k_{D_{2}}\sigma_{D_{2}}^{noise}</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><msub><mi>D</mi><mn>2</mn></msub></msub><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">k_{D_{2}} = 2</annotation></semantics></math>.
+For small noise amplitudes,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><msub><mi>D</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">\Delta D_{2}</annotation></semantics></math>is
+large, confirming clear separation between chaotic attractor and noise.
+As
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>
+increases,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><msub><mi>D</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">\Delta D_{2}</annotation></semantics></math>
+decreases and crosses into the tolerance band near
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>≈</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\varepsilon \approx 10^{- 1}</annotation></semantics></math>,
+which is used to operationally define the fractal component of the
+Predictability Threshold.</p><p><strong>Hénon Map Results</strong></p><p>Figure 5 displays analogous behavior for the Hénon attractor. At ε =
+10⁻⁶ to 10⁻³, the measured dimension remains near the theoretical
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>2</mn></msub><mo>≈</mo><mn>1.21</mn></mrow><annotation encoding="application/x-tex">D_{2} \approx 1.21</annotation></semantics></math>,
+demonstrating structural resilience. Noise induces a dimension shift
+only at ε ≳ 10⁻², and at ε = 10⁻¹ the attractor’s dimension rapidly
+approaches the noise-expected
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>D</mi><mn>2</mn><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msubsup><mo>=</mo><mn>1.982</mn><mo>±</mo><mn>0.0061</mn></mrow><annotation encoding="application/x-tex">D_{2}^{noise} = 1.982 \pm 0.0061</annotation></semantics></math>.</p><p><img alt="A graph with a line and a line graph AI-generated content may be incorrect." src="media/media/image8.png" style="width:3.12917in;height:2.23542in"/></p><p><strong>Figure 5.</strong> Correlation dimension
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">D_{2}(\varepsilon)</annotation></semantics></math>for
+the Hénon map under additive Gaussian noise. Error bars denote one
+standard deviation over realizations. The dashed line and shaded band
+represent the noise-only baseline in the two-dimensional embedding. For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>≤</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>3</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\varepsilon \leq 10^{- 3}</annotation></semantics></math>,
+the estimated dimension remains close to the known value of the Hénon
+attractor, while for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>≥</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>2</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\varepsilon \geq 10^{- 2}</annotation></semantics></math>
+the dimension inflates toward
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>D</mi><mn>2</mn><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msubsup><mo>≈</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">D_{2}^{noise} \approx 2</annotation></semantics></math>,
+consistent with the destruction of the strange attractor by noise.</p><p>Table 2 summarizes the transition, showing the same qualitative
+pattern: a long region of invariance followed by a sudden upward
+collapse in fractal structure.</p><p><strong>Table 2.</strong> Hénon map: degradation of fractal dimension
+and threshold crossing</p><div class="table-scroll"><table>
+<colgroup>
+<col style="width: 21%"/>
+<col style="width: 23%"/>
+<col style="width: 23%"/>
+<col style="width: 30%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>ε</strong></th>
+<th><strong>Mean</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>𝐃</mi><mn>𝟐</mn></msub><annotation encoding="application/x-tex">\mathbf{D}_{\mathbf{2}}</annotation></semantics></math></th>
+<th><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝚫</mi><msub><mi>𝐃</mi><mn>𝟐</mn></msub></mrow><annotation encoding="application/x-tex">\mathbf{\Delta}\mathbf{D}_{\mathbf{2}}</annotation></semantics></math></span></th>
+<th><strong>Threshold Crossed?</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1e-6</td>
+<td>1.2034</td>
+<td>0.7790</td>
+<td>No</td>
+</tr>
+<tr class="even">
+<td>1e-5</td>
+<td>1.1940</td>
+<td>0.7881</td>
+<td>No</td>
+</tr>
+<tr class="odd">
+<td>1e-4</td>
+<td>1.1998</td>
+<td>0.7824</td>
+<td>No</td>
+</tr>
+<tr class="even">
+<td>1e-3</td>
+<td>1.2017</td>
+<td>0.7805</td>
+<td>No</td>
+</tr>
+<tr class="odd">
+<td>1e-2</td>
+<td>1.2570</td>
+<td>0.7255</td>
+<td>No</td>
+</tr>
+<tr class="even">
+<td>1e-1</td>
+<td>1.7077</td>
+<td>0.2744</td>
+<td><strong>Approaching threshold</strong></td>
+</tr>
+</tbody>
+</table></div><p>Figures 6 and 7 reflect this pronounced nonlinearity, showing that
+ΔD₂ experiences an abrupt drop as noise suppresses the fractal
+microstructure of the attractor.</p><p><img alt="A graph with a line graph AI-generated content may be incorrect." src="media/media/image9.png" style="width:3.12917in;height:2.23542in"/></p><p><strong>Figure 6.</strong> Absolute deviation in correlation
+dimension from the noise baseline for the Hénon map,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\Delta D_{2}(\varepsilon)</annotation></semantics></math>.
+The dashed line indicates the tolerance threshold
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>δ</mi><msub><mi>D</mi><mn>2</mn></msub></msub><annotation encoding="application/x-tex">\delta_{D_{2}}</annotation></semantics></math>used
+in the PT definition. The curve remains far from the threshold across
+several orders of magnitude in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>,
+then drops sharply as noise amplitude reaches
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">10^{- 1}</annotation></semantics></math>,
+corroborating the existence of a critical noise scale at which fractal
+structure becomes effectively indistinguishable from noise.</p><p><img alt="A graph with a line graph and a line graph AI-generated content may be incorrect." src="media/media/image10.png" style="width:3.12917in;height:2.23542in"/></p><p><strong>Figure 7.</strong> Absolute deviation in determinism from the
+noise baseline for the Hénon map,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>D</mi><mi>E</mi><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\Delta DET(\varepsilon)</annotation></semantics></math>.
+The tolerance line represents
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>δ</mi><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow></msub><annotation encoding="application/x-tex">\delta_{DET}</annotation></semantics></math>computed
+from noise-only realizations. The nearly flat region at low
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>
+shows robust recurrence determinism, whereas the abrupt decline toward
+the threshold at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>≈</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\varepsilon \approx 10^{- 1}</annotation></semantics></math>
+indicates a rapid transition to noise-dominated recurrence
+statistics.</p><p>Both systems exhibit noise-induced dimension inflation, a hallmark of
+chaotic attractor destruction. The collapse occurs not gradually but
+catastrophically, consistent with theoretical results on noise-driven
+smoothing of invariant sets.</p><p>The fact that both maps reach their ΔD₂ thresholds at roughly the
+same order of magnitude supports the hypothesis of a universal scale at
+which small-dimensional chaotic attractors lose their fractality under
+additive Gaussian perturbations.</p><h3 id="section-19"><strong>3.2 Recurrence Structure
+Collapse</strong></h3><p>Recurrence analysis provides an independent geometric indicator of
+predictability loss. The determinism metric</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi><mo>=</mo><mfrac><mrow><munderover><mo>∑</mo><mrow><mi>𝓁</mi><mo>≥</mo><mn>2</mn></mrow><mrow></mrow></munderover><mrow><mi>𝓁</mi><mtext mathvariant="normal"> </mtext><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>𝓁</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow></mrow><mrow><munderover><mo>∑</mo><mrow><mi>𝓁</mi><mo>≥</mo><mn>1</mn></mrow><mrow></mrow></munderover><mrow><mi>𝓁</mi><mtext mathvariant="normal"> </mtext><mi>P</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>𝓁</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow></mrow></mfrac></mrow><annotation encoding="application/x-tex">DET = \frac{\sum_{\mathcal{l} \geq 2}^{}{\mathcal{l}\text{ }P(\mathcal{l})}}{\sum_{\mathcal{l} \geq 1}^{}{\mathcal{l}\text{ }P(\mathcal{l})}}</annotation></semantics></math></span></p><p>measures the proportion of recurrent points forming diagonal lines,
+signifying deterministic flow rather than randomness.</p><p>The recurrence rate (RR) was fixed at 2% by construction (quantile
+thresholding), isolating DET as the key variable.</p><p><strong>Logistic Map</strong></p><p>Figure 8 shows that DET begins around DET ≈ 0.042 for ε ≤ 10⁻³. This
+value closely matches those reported in recurrence quantification
+literature for chaotic logistic trajectories with similar embedding
+choices. DET decreases monotonically with increasing noise, approaching
+the noise-only baseline</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><msup><mi>T</mi><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msup><mo>=</mo><mn>0.03988</mn><mo>±</mo><mn>0.00158</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">DET^{noise} = 0.03988 \pm 0.00158.</annotation></semantics></math></span></p><p><img alt="A graph with blue lines and white text AI-generated content may be incorrect." src="media/media/image11.png" style="width:3.12917in;height:2.23542in"/></p><p><strong>Figure 8.</strong> Determinism
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">DET(\varepsilon)</annotation></semantics></math>
+for the logistic map as a function of noise amplitude. Recurrence plots
+are constructed with a fixed recurrence rate (RR ≈ 2%) and embedding in
+the natural one-dimensional state space. Error bars denote one standard
+deviation across realizations. The dashed line and shaded band show the
+noise-only mean
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msup><annotation encoding="application/x-tex">{DET}^{noise}</annotation></semantics></math>
+and its
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><mn>1</mn><mi>σ</mi></mrow><annotation encoding="application/x-tex">\pm 1\sigma</annotation></semantics></math>range.
+At low noise,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">DET</annotation></semantics></math>remains
+distinctly higher than the noise baseline, reflecting the presence of
+extended diagonal lines in the recurrence plot. As
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>approaches
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">10^{- 1}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">DET</annotation></semantics></math>converges
+to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msup><annotation encoding="application/x-tex">{DET}^{noise}</annotation></semantics></math>,
+marking the collapse of recurrence structure.</p><p>ΔDET crosses into the tolerance band at ε ≈ 10⁻¹ (see Fig. 9),
+indicating that recurrence-based predictability survives low-magnitude
+noise but collapses sharply near the 10⁻¹ scale.</p><p><img alt="A graph with blue lines and white text AI-generated content may be incorrect." src="media/media/image12.png" style="width:3.12917in;height:2.23542in"/></p><p><strong>Figure 9.</strong> Absolute deviation of determinism from its
+noise baseline,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>D</mi><mi>E</mi><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>∣</mi><mi>D</mi><mi>E</mi><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><msup><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msup><mo>∣</mo></mrow><annotation encoding="application/x-tex">\Delta DET(\varepsilon) = \mid DET(\varepsilon) - {DET}^{noise} \mid</annotation></semantics></math>,
+for the logistic map. The dashed line marks the tolerance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>δ</mi><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow></msub><mo>=</mo><msub><mi>k</mi><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow></msub><msubsup><mi>σ</mi><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msubsup></mrow><annotation encoding="application/x-tex">\delta_{DET} = k_{DET}\sigma_{DET}^{noise}</annotation></semantics></math>with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k_{DET} = 1</annotation></semantics></math>.
+The curve shows that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">DET</annotation></semantics></math>remains
+significantly above the noise level at low noise strength, but
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>D</mi><mi>E</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">\Delta DET</annotation></semantics></math>shrinks
+rapidly and enters the tolerance band around
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>≈</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\varepsilon \approx 10^{- 1}</annotation></semantics></math>.
+The joint crossing of the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><msub><mi>D</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">\Delta D_{2}</annotation></semantics></math>and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>D</mi><mi>E</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">\Delta DET</annotation></semantics></math>thresholds
+supports the choice of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>P</mi><mi>T</mi></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{PT}</annotation></semantics></math>
+for the logistic map.</p><p><strong>Hénon Map</strong></p><p>Figure 10 depicts DET degradation for the Hénon map. At low ε, DET
+remains ≈ 0.041, again consistent with established values for the
+classical attractor. Noise pushes DET downward until it converges to the
+noise baseline</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><msup><mi>T</mi><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msup><mo>=</mo><mn>0.0400</mn><mo>±</mo><mn>0.00095</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">DET^{noise} = 0.0400 \pm 0.00095.
+</annotation></semantics></math></span><img alt="A graph with blue lines and white text AI-generated content may be incorrect." src="media/media/image13.png" style="width:3.12917in;height:2.23542in"/></p><p><strong>Figure 10.</strong> Determinism
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">DET(\varepsilon)</annotation></semantics></math>
+for the Hénon map. As in Figure 8, the recurrence rate is fixed, and
+error bars represent the variability across realizations. At low noise,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">DET</annotation></semantics></math>remains
+distinctly above the noise-only level, indicating structured recurrent
+dynamics. At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>≈</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\varepsilon \approx 10^{- 1}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">DET</annotation></semantics></math>closely
+matches the noise baseline, signifying that recurrence plots are no
+longer distinguishable from those generated by purely stochastic
+data.</p><p>Figure 7 highlights the sharpness of the decline: ΔDET stays flat
+across five orders of magnitude of ε before collapsing toward zero at ε
+= 10⁻¹.</p><p>Both maps exhibit parallel DET degradation curves (Fig. 11). Their
+similarity reinforces a key theoretical expectation: recurrence-based
+determinism is primarily sensitive to effective dimension inflation, not
+the specific phase-space geometry of the map.</p><p><img alt="A graph with lines and numbers AI-generated content may be incorrect." src="media/media/image14.png" style="width:3.12917in;height:2.23542in"/></p><p><strong>Figure 11.</strong> Comparison of determinism degradation for
+the logistic and Hénon maps. The two curves illustrate that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">DET(\varepsilon)</annotation></semantics></math>is
+remarkably stable across low noise amplitudes and collapses toward its
+noise-only value around
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>≈</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\varepsilon \approx 10^{- 1}</annotation></semantics></math>
+for both maps. The agreement supports the hypothesis that a
+Predictability Threshold can be defined as a noise amplitude at which
+both fractal and recurrence signatures become statistically
+indistinguishable from pure noise.</p><h3 id="section-20"><strong>3.3
+Predictability Threshold (PT) Estimation</strong></h3><p>The Predictability Threshold
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>P</mi><mi>T</mi></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{PT}</annotation></semantics></math>
+was defined operationally as the smallest noise amplitude for which:</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∣</mi><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><msubsup><mi>D</mi><mn>2</mn><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msubsup><mi>∣</mi><mo>≤</mo><msub><mi>δ</mi><msub><mi>D</mi><mn>2</mn></msub></msub></mrow><annotation encoding="application/x-tex">\mid D_{2}(\varepsilon) - D_{2}^{noise} \mid \leq \delta_{D_{2}}</annotation></semantics></math></span></p><p>and</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∣</mi><mi>D</mi><mi>E</mi><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><mi>D</mi><mi>E</mi><msup><mi>T</mi><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msup><mi>∣</mi><mo>≤</mo><msub><mi>δ</mi><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">\mid DET(\varepsilon) - DET^{noise} \mid \leq \delta_{DET}.</annotation></semantics></math></span></p><p>Using δ thresholds equal to 2 standard deviations of the noise
+ensemble for D₂ and 1 standard deviation for DET:</p><p><strong>Table 3.</strong> Estimated values</p><div class="table-scroll"><table>
+<colgroup>
+<col style="width: 34%"/>
+<col style="width: 65%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Map</strong></th>
+<th><strong>εₚₜc (estimated)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Logistic</td>
+<td>ε ≈ 10⁻¹</td>
+</tr>
+<tr class="even">
+<td>Hénon</td>
+<td>ε ≈ 10⁻¹</td>
+</tr>
+</tbody>
+</table></div><p>Both systems show PT values at the same order of magnitude, despite
+differing dimensionality and attractor topology.</p><p>Figures 4 and 9 (logistic) and Figures 6 and 7 (Hénon) demonstrate
+that ε ≈ 10⁻¹ represents a bifurcation-like boundary where both fractal
+and recurrence signatures converge simultaneously to noise
+characteristics.</p><p>This consistent crossing scale constitutes the first empirical
+support for the existence of a fractal-recurrence predictability
+threshold for noisy chaotic maps.</p><h3 id="section-21"><strong>3.4
+Joint Collapse of Fractal and Recurrence Geometry</strong></h3><p>The bivariate plots in Figures 12 and 13 visualize the simultaneous
+collapse of the fractal dimension
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mn>2</mn></msub><annotation encoding="application/x-tex">D_{2}</annotation></semantics></math>,
+and the determinism
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">DET</annotation></semantics></math>,
+as noise increases. The trajectories trace smooth paths in the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>D</mi><mn>2</mn></msub><mo>,</mo><mi>D</mi><mi>E</mi><mi>T</mi><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">\left( D_{2},DET \right)</annotation></semantics></math>plane
+from the low-dimensional chaotic region toward the noise cluster.</p><p><img alt="A graph with numbers and dots AI-generated content may be incorrect." src="media/media/image15.png" style="width:3.12917in;height:2.23542in"/></p><p><strong>Figure 12.</strong> Joint evolution of fractal dimension and
+determinism
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mi>D</mi><mi>E</mi><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">\left( D_{2}(\varepsilon),DET(\varepsilon) \right)</annotation></semantics></math>for
+the logistic map, with color indicating
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>log</mo><mn>10</mn></msub><mi>ε</mi></mrow><annotation encoding="application/x-tex">{\log}_{10}\varepsilon</annotation></semantics></math>.
+Each point corresponds to the ensemble-averaged pair at a given noise
+amplitude; the star indicates the noise-only baseline
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><msubsup><mi>D</mi><mn>2</mn><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msubsup><mo>,</mo><msup><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msup><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">\left( D_{2}^{noise},{DET}^{noise} \right)</annotation></semantics></math>.
+As
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>increases,
+the system traces a trajectory in the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>D</mi><mn>2</mn></msub><mo>,</mo><mi>D</mi><mi>E</mi><mi>T</mi><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">\left( D_{2},DET \right)</annotation></semantics></math>-plane
+from a low-dimensional, highly deterministic regime toward the
+noise-dominated fixed point, illustrating the coupled collapse of
+fractal and recurrence structure.</p><p><img alt="A graph with numbers and dots AI-generated content may be incorrect." src="media/media/image16.png" style="width:3.12917in;height:2.23542in"/></p><p><strong>Figure 13.</strong> Joint
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mi>D</mi><mi>E</mi><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">\left( D_{2}(\varepsilon),DET(\varepsilon) \right)</annotation></semantics></math>representation
+for the Hénon map. Color encodes the logarithm of the noise amplitude.
+The trajectory of points illustrates how the two-dimensional chaotic
+attractor shifts from a low-dimensional, moderately deterministic regime
+toward the noise baseline as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>increases,
+following a qualitatively similar path to that of the logistic map
+despite the difference in dimensionality.</p><p><strong>Key observations</strong></p><p><strong>Low-noise region:</strong> Points corresponding to ε ≤ 10⁻³
+form tight clusters away from the noise baseline, retaining both low
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mn>2</mn></msub><annotation encoding="application/x-tex">D_{2}</annotation></semantics></math>
+and high DET.</p><p><strong>Intermediate noise (10⁻²):</strong> The structure begins to
+drift horizontally (inflation in dimension) before descending vertically
+(loss of determinism).</p><p><strong>High noise (10⁻¹):</strong> Logistic and Hénon trajectories
+converge onto almost the same point in (D₂, DET) space—consistent with
+the idea that “noise-dominated chaos is statistically indistinguishable
+from pure noise.”</p><p>This collapse geometry provides a geometric proof-of-concept for the
+PT framework.</p><h3 id="section-22"><strong>4.5
+Logistic–Hénon Comparison and Evidence for Universality</strong></h3><p>Figures 11 and 14 compare D₂(ε) and DET(ε) across the two maps.</p><p><img alt="A graph with blue and orange lines AI-generated content may be incorrect." src="media/media/image17.png" style="width:3.12917in;height:2.23542in"/></p><p><strong>Figure 14.</strong> Comparison of correlation dimension
+degradation for the logistic and Hénon maps. Both curves show
+ensemble-averaged
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">D_{2}(\varepsilon)</annotation></semantics></math>
+with noise increasing from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>6</mn></mrow></msup><annotation encoding="application/x-tex">10^{- 6}</annotation></semantics></math>to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">10^{- 1}</annotation></semantics></math>.
+The logistic map begins at a lower dimension than the Hénon map, but in
+both cases
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mn>2</mn></msub><annotation encoding="application/x-tex">D_{2}</annotation></semantics></math>
+remains nearly constant for several decades of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>and
+then increases toward the noise baseline at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>≈</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\varepsilon \approx 10^{- 1}</annotation></semantics></math>.
+This similarity suggests a common noise scale at which fractal geometry
+is destroyed in low-dimensional chaotic systems.</p><p><strong>Fractal structure:</strong></p><p>Logistic begins with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>2</mn></msub><mo>≈</mo><mn>0.81</mn></mrow><annotation encoding="application/x-tex">D_{2} \approx 0.81</annotation></semantics></math></p><p>Hénon begins with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>2</mn></msub><mo>≈</mo><mn>1.20</mn></mrow><annotation encoding="application/x-tex">D_{2} \approx 1.20</annotation></semantics></math></p><p>But both evolve toward their respective noise baselines only after ε
+reaches 10⁻¹.</p><p><strong>Recurrence structure:</strong></p><p>Logistic DET curve stays near ≈0.042 until ε ≈ 10⁻²</p><p>Hénon DET curve shows similar invariance</p><p>Both collapse at ε ≈ 10⁻¹</p><p>Despite different geometry, dimensionality, and symbolic dynamics,
+the noise amplitude required to destroy predictability is nearly
+identical, indicating:</p><p>A possible scaling law of the form</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ε</mi><mrow><mi>P</mi><mi>T</mi></mrow></msub><mo>∼</mo><mi>α</mi><mi>/</mi><msub><mi>λ</mi><mo>max</mo></msub><mo>,</mo></mrow><annotation encoding="application/x-tex">\varepsilon_{PT} \sim \alpha/\lambda_{\max},</annotation></semantics></math></span></p><p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>λ</mi><mo>max</mo></msub><annotation encoding="application/x-tex">\lambda_{\max}</annotation></semantics></math>is
+the largest Lyapunov exponent.</p><p>A potential universality class in predictability thresholds across
+low-dimensional chaotic systems.</p><p>Formalizing this scaling relation is recommended for future work.</p><p><strong>Major Findings</strong></p><p>Fractal structure persists across five decades of noise amplitude,
+collapsing only near ε = 10⁻¹.</p><p>Recurrence determinism remains stable until the same order,
+confirming cross-method agreement.</p><p>Fractal and recurrence geometry collapse simultaneously, supporting a
+joint-criterion definition of predictability loss.</p><p>The logistic and Hénon maps share virtually the same PT, suggesting
+universality.</p><p>The PT framework provides a quantitative, reproducible boundary
+between structured chaos and noise-dominated dynamics.</p><h3 id="section-23"><strong>4.6 Discussion</strong></h3><p>This work proposed and tested a concrete operational definition of a
+Predictability Threshold for canonical chaotic maps subjected to
+additive noise. By combining correlation dimension analysis and
+recurrence quantification, we identified a noise amplitude
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>P</mi><mi>T</mi></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{PT}</annotation></semantics></math>
+at which both fractal and recurrence-based signatures become
+statistically indistinguishable from those of purely stochastic data.
+The numerical experiments for the logistic and Hénon maps reveal several
+robust patterns that connect classical chaos theory with modern
+nonlinear time series diagnostics.</p><h3 id="section-24"><strong>4.6.1
+Fractal Geometry Under Noise: From Strange Attractors to “Fat”
+Clouds</strong></h3><p>Our first main finding is that the correlation dimension of the noisy
+maps displays a plateau–collapse behavior. For both the logistic and
+Hénon maps,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">D_{2}(\varepsilon)</annotation></semantics></math>
+remains close to the known attractor dimensions over several decades of
+noise amplitude (up to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>≈</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>3</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\varepsilon \approx 10^{- 3}</annotation></semantics></math>),
+and only at larger
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>
+does the effective dimension begin to inflate toward the embedding
+dimension. This behavior is consistent with foundational results by
+Grassberger and Procaccia (1983), who showed that the correlation
+exponent can distinguish low-dimensional strange attractors from
+high-dimensional noise.</p><p>Theoretical work on noisy attractors has shown that additive
+observational noise modifies the correlation integral at small radii,
+such that the scaling region associated with the underlying
+deterministic attractor becomes narrower and may eventually be masked
+(Smith, 1992). Our numerical results illustrate this effect in a
+controlled setting: as the noise variance increases, the correlation
+integral increasingly reflects the statistics of the noise process, and
+the estimated
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mn>2</mn></msub><annotation encoding="application/x-tex">D_{2}</annotation></semantics></math>moves
+toward the full embedding dimension (1 for the logistic map, 2 for the
+Hénon map). The use of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∣</mi><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><msubsup><mi>D</mi><mn>2</mn><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msubsup><mo>∣</mo></mrow><annotation encoding="application/x-tex">\mid D_{2}(\varepsilon) - D_{2}^{noise} \mid</annotation></semantics></math>
+as a normalized measure of fractal degradation is therefore
+theoretically well justified.</p><p>Crucially, the transition is not gradual in the effective dimension:
+instead, there is a relatively sudden shift where the plateau near the
+true attractor dimension gives way to a steep increase toward the noise
+baseline. This suggests that, for finite-length time series, there is a
+noise scale at which the empirical scaling window collapses, rendering
+the attractor’s fractal geometry practically undetectable. In other
+words, beyond
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>P</mi><mi>T</mi></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{PT}</annotation></semantics></math>,
+even sophisticated fractal estimators cannot recover meaningful
+information about the underlying chaotic skeleton without noise modeling
+or denoising techniques (Kawaguchi et al., 2005)</p><h3 id="section-25"><strong>4.6.2
+Recurrence Structure and the Fate of Determinism</strong></h3><p>The recurrence-based measures provide a complementary but consistent
+picture. Recurrence plots and Recurrence Quantification Analysis are
+known to be sensitive to dynamical transitions, including instability,
+parameter drift, and stochastic forcing (Eckmann et al., 1995). In
+particular, the determinism metric
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">DET</annotation></semantics></math>
+quantifies the fraction of recurrence points that form diagonal
+structures, which are signatures of deterministic evolution in phase
+space.</p><p>For both maps,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">DET</annotation></semantics></math>exhibits
+a noise-resilient plateau: it remains nearly constant and significantly
+above the noise-only baseline for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>≤</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>3</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\varepsilon \leq 10^{- 3}</annotation></semantics></math>.
+This regime can be interpreted as “noisy yet predictable” in the sense
+that recurrences retain strong temporal organization, and orbits revisit
+similar neighborhoods in correlated sequences. As noise amplitude
+increases beyond this range,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">DET(\varepsilon)</annotation></semantics></math>
+declines and eventually converges to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msup><annotation encoding="application/x-tex">{DET}^{noise}</annotation></semantics></math>.
+The abrupt drop in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>D</mi><mi>E</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">\Delta DET</annotation></semantics></math>
+observed in Figures 7 and 9 indicates that the RP loses its
+characteristic diagonal line patterns and begins to resemble that of a
+random sequence with independently scattered recurrence points.</p><p>The heuristic model introduced in Section 4.7.2 provides an intuitive
+explanation: diagonal lines in RPs arise when near neighbors are
+transported coherently by the deterministic flow. Additive noise reduces
+the probability that two nearby points remain close under forward
+iteration, thus shortening diagonal lines and decreasing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">DET</annotation></semantics></math>.
+As
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>
+approaches the PT, the dynamics become effectively dominated by noise at
+the chosen resolution, and line-length statistics converge to those
+expected from a Bernoulli process with fixed recurrence rate. This
+aligns with the general view that recurrence plots can distinguish
+ordered, chaotic, and stochastic regimes based on geometric patterns
+(Marwan et al., 2007)</p><h3 id="section-26"><strong>4.6.3
+Joint Collapse and the Predictability Threshold</strong> </h3><p>The central contribution of this study is the joint use of fractal
+and recurrence diagnostics to define a Predictability Threshold
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>P</mi><mi>T</mi></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{PT}</annotation></semantics></math>.
+Rather than relying on a single indicator, we require that both
+conditions</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∣</mi><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><msubsup><mi>D</mi><mn>2</mn><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msubsup><mi>∣</mi><mo>≤</mo><msub><mi>δ</mi><msub><mi>D</mi><mn>2</mn></msub></msub><mo>,</mo></mrow><annotation encoding="application/x-tex">\mid D_{2}(\varepsilon) - D_{2}^{noise} \mid \leq \delta_{D_{2}},</annotation></semantics></math></span></p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∣</mi><mi>D</mi><mi>E</mi><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><msup><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msup><mi>∣</mi><mo>≤</mo><msub><mi>δ</mi><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\mid DET(\varepsilon) - {DET}^{noise} \mid \leq \delta_{DET}</annotation></semantics></math></span></p><p>be satisfied, where the tolerances are set in terms of the noise-only
+variability. This construction is analogous to defining a critical point
+where two independent order parameters vanish or converge to their
+disordered values, which is common in statistical physics and phase
+transition theory.</p><p>The joint
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>D</mi><mn>2</mn></msub><mo>,</mo><mi>D</mi><mi>E</mi><mi>T</mi><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">\left( D_{2},DET \right)</annotation></semantics></math>-plots
+(Figures 12 and 13) elegantly illustrate this idea: as noise increases,
+each map traces a trajectory in the two-dimensional plane that starts in
+a “chaotic but structured” region and ends near a “noise fixed point”.
+The identification of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>P</mi><mi>T</mi></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{PT}</annotation></semantics></math>
+as the smallest noise amplitude at which the point lies within the
+statistical tolerance of this fixed point formalizes the intuitive
+notion of “effectively unpredictable” dynamics. At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>P</mi><mi>T</mi></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{PT}</annotation></semantics></math>,
+any residual structure in the time series is too weak to be
+distinguished from noise using the chosen set of fractal and recurrence
+measures.</p><p>Although the choice of tolerance multipliers
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>k</mi><msub><mi>D</mi><mn>2</mn></msub></msub><annotation encoding="application/x-tex">k_{D_{2}}</annotation></semantics></math>and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>k</mi><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow></msub><annotation encoding="application/x-tex">k_{DET}</annotation></semantics></math>is
+somewhat arbitrary, the qualitative result is robust: for a reasonable
+range of values,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>P</mi><mi>T</mi></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{PT}</annotation></semantics></math>
+remains of order
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">10^{- 1}</annotation></semantics></math>
+for both maps. This robustness suggests that the existence of a PT is
+not an artifact of fine-tuned thresholds but a genuine property of noisy
+chaotic systems at the resolution and data length considered.</p><h3 id="section-27"><strong>4.6.4
+Universality Across Maps and Links to Dynamical Invariants</strong></h3><p>An interesting and nontrivial outcome is the similarity of PT values
+for the logistic and Hénon maps. Despite their differences in dimension,
+geometry, and symbolic dynamics, both systems exhibit a collapse of
+fractal and recurrence signatures at essentially the same noise scale.
+This hints at a possible universality: the critical noise amplitude
+required to destroy predictability may depend primarily on gross
+features such as the typical size of the attractor and the largest
+Lyapunov exponent, rather than on detailed topology.</p><p>In principle, one may conjecture a scaling relation of the form</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ε</mi><mrow><mi>P</mi><mi>T</mi></mrow></msub><mo>∼</mo><mi>α</mi><mtext mathvariant="normal"> </mtext><mi>f</mi><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>λ</mi><mo>max</mo></msub><mo>,</mo><msubsup><mi>D</mi><mn>2</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow></msubsup><mo>,</mo><mi>…</mi><mtext mathvariant="normal"> </mtext><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">\varepsilon_{PT} \sim \alpha\text{ }f(\lambda_{\max},D_{2}^{(0)},\ldots\text{ }),</annotation></semantics></math></span></p><p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>λ</mi><mo>max</mo></msub><annotation encoding="application/x-tex">\lambda_{\max}</annotation></semantics></math>is
+the largest Lyapunov exponent and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>
+is a decreasing function capturing the idea that systems with stronger
+exponential divergence require less noise to become unpredictable. Work
+on noise effects in chaotic identification and parameter estimation
+supports the view that low levels of noise can be tolerated without
+significantly affecting invariant estimates, whereas beyond a
+system-dependent critical level, the invariants become biased or
+unrecoverable (Argyris et al., 1998).</p><p>Our results provide empirical constraints for such scaling laws: for
+both maps, with ensemble length
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>≈</mo><mn>9</mn><mo>×</mo><msup><mn>10</mn><mn>4</mn></msup></mrow><annotation encoding="application/x-tex">N \approx 9 \times 10^{4}</annotation></semantics></math>and
+similar normalization, the PT is of order
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">10^{- 1}</annotation></semantics></math>.
+Future extensions could compute Lyapunov exponents explicitly and fit
+candidate scaling models to a broader collection of maps and flows.</p><h3 id="section-28"><strong>4.6.5
+Implications for Time Series Analysis and Forecasting</strong></h3><p>From a practical standpoint, the PT framework provides a quantitative
+criterion for assessing predictability in noisy time series. Traditional
+analyses often focus on Lyapunov exponents or entropy, but these can be
+difficult to estimate robustly in short or noisy data. Fractal dimension
+and recurrence measures, as used here, can be computed from a single
+observed scalar time series and have been widely applied to
+physiological, geophysical, and engineering data (Marwan et al.,
+2007).</p><p>If an observed dataset yields
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mn>2</mn></msub><annotation encoding="application/x-tex">D_{2}</annotation></semantics></math>and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">DET</annotation></semantics></math>
+values that lie statistically within the noise baselines at the relevant
+resolution, the PT framework suggests that no amount of additional
+modeling at that resolution will recover meaningful deterministic
+structure. Conversely, if the estimated statistics are clearly separated
+from the noise baselines, the system may still be in a pre-threshold
+regime where dynamical invariants are estimable and nonlinear prediction
+methods can be beneficial.</p><p>This has direct relevance for applications such as climate dynamics,
+finance, or epidemiology, where systems may be intrinsically chaotic but
+also heavily corrupted by observational uncertainties and exogenous
+noise. The PT concept provides a way to separate truly
+“stochastic-looking” data due to high noise from merely “complicated but
+still deterministic” signals, guiding analysts on whether further
+nonlinear modeling is justified.</p><h3 id="section-29"><strong>4.6.6
+Limitations and Directions for Future Work</strong></h3><p>Several limitations temper the generality of the present results.
+First, our analysis is restricted to low-dimensional discrete-time maps
+(logistic and Hénon) with additive Gaussian noise. Many real systems are
+continuous-time flows, have higher intrinsic dimension, or are driven by
+colored or state-dependent noise, which may alter the shape of fractal
+and recurrence degradation curves (Kawaguchi et al., 2005).</p><p>Second, estimation of correlation dimension and RQA statistics is
+known to be sensitive to methodological choices, including embedding
+parameters, scaling region selection, recurrence thresholding, and data
+length. Different choices may shift the apparent location of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>P</mi><mi>T</mi></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{PT}</annotation></semantics></math>,
+especially for short or heavily contaminated datasets. Our use of
+ensemble averaging and noise-based tolerances mitigates, but does not
+eliminate, this sensitivity.</p><p>Third, the present study does not provide an analytic expression for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>P</mi><mi>T</mi></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{PT}</annotation></semantics></math>
+in terms of dynamical invariants. The mathematical notes in Section 4.7
+justify the qualitative trends, dimension inflation and determinism
+decay, but a full theory would require rigorous treatment of noisy
+invariant measures and their scaling properties. Recent contributions on
+correlation dimension correction and noisy chaotic systems point in this
+direction but remain largely asymptotic or model-specific.</p><p>These limitations motivate several extensions. Future work could:</p><p>Systematically explore a broader class of maps and flows, including
+higher-dimensional systems and different noise models.</p><p>Investigate the dependence of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>P</mi><mi>T</mi></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{PT}</annotation></semantics></math>
+on Lyapunov exponents, entropy, and attractor size, to propose and test
+concrete scaling laws.</p><p>Develop adaptive, data-driven procedures for threshold and
+scaling-region selection that optimize robustness of PT estimation.</p><p>Apply the framework to experimental or observational datasets where
+the underlying dynamics are suspected to be chaotic but heavily
+noisy.</p><h3 id="section-30"><strong>4.6.7 Concluding
+Perspective</strong></h3><p>Despite its simplicity, the notion of a Predictability Threshold ties
+together several strands of nonlinear time series analysis: fractal
+geometry, recurrence structure, and the role of noise in chaotic
+systems. By placing fractal dimension and recurrence determinism on the
+same footing and anchoring them against noise-only baselines, this work
+proposes a reproducible, quantitative boundary between “noisy but still
+structurally deterministic” and “effectively noise-dominated” dynamics.
+The agreement between logistic and Hénon results hints at deeper
+universality and sets the stage for a more general theory of
+predictability thresholds in complex systems.</p><h3 id="section-31"><strong>4.7
+Mathematical Notes: Noise-Induced Dimension Inflation and Recurrence
+Decay</strong></h3><h3 id="section-32"><strong>4.7.1
+Correlation Dimension Inflation Under Additive Noise</strong></h3><p>For a deterministic attractor with correlation dimension
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>D</mi><mn>2</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow></msubsup><annotation encoding="application/x-tex">D_{2}^{(0)}</annotation></semantics></math>,
+the Grassberger–Procaccia (Grassberger &amp; Procaccia, 1983)
+correlation integral is defined as</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>r</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mfrac><mn>2</mn><mrow><mi>N</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>N</mi><mo>−</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow></mfrac><munder><mo>∑</mo><mrow><mi>i</mi><mo>&lt;</mo><mi>j</mi></mrow></munder><mi>Θ</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>r</mi><mo>−</mo><mo form="prefix" stretchy="false">∥</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><msub><mi>x</mi><mi>j</mi></msub><mo form="postfix" stretchy="false">∥</mo><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">C(r)=\frac{2}{N(N-1)}\sum_{i&lt;j}\Theta(r-\lVert x_i-x_j\rVert),</annotation></semantics></math></span></p><p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Θ</mi><annotation encoding="application/x-tex">\Theta</annotation></semantics></math>
+is the Heaviside function and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">r &gt; 0</annotation></semantics></math>is
+the distance scale. In the scaling region for a clean chaotic attractor,
+one expects</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>r</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>∼</mo><msup><mi>r</mi><msubsup><mi>D</mi><mn>2</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow></msubsup></msup><mo>⇒</mo><mo>log</mo><mi>C</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>r</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>≈</mo><msubsup><mi>D</mi><mn>2</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow></msubsup><mo>log</mo><mi>r</mi><mo>+</mo><mtext mathvariant="normal">const</mtext><mi>.</mi></mrow><annotation encoding="application/x-tex">C(r) \sim r^{D_{2}^{(0)}} \Rightarrow \log C(r) \approx D_{2}^{(0)}\log r + \text{const}.</annotation></semantics></math></span></p><p>Now suppose observations are contaminated by additive, independent
+noise:</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mi>i</mi></msub><mo>=</mo><msub><mi>x</mi><mi>i</mi></msub><mo>+</mo><msub><mi>η</mi><mi>i</mi></msub><mo>,</mo></mrow><annotation encoding="application/x-tex">y_{i} = x_{i} + \eta_{i},</annotation></semantics></math></span></p><p>with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>η</mi><mi>i</mi></msub><annotation encoding="application/x-tex">\eta_{i}</annotation></semantics></math>drawn
+from a zero-mean distribution with variance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^{2}</annotation></semantics></math>(e.g.,
+Gaussian). For small radii
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>≪</mo><mi>σ</mi></mrow><annotation encoding="application/x-tex">r \ll \sigma</annotation></semantics></math>,
+the pairwise distances
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∥</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><msub><mi>y</mi><mi>j</mi></msub><mo>∥</mo></mrow><annotation encoding="application/x-tex">\parallel y_{i} - y_{j} \parallel</annotation></semantics></math>are
+dominated by the noise term, and the correlation integral behaves like
+that of pure noise in the chosen embedding dimension
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+(Smith, 1992):</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mtext mathvariant="normal">noise</mtext></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>r</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>∼</mo><msup><mi>r</mi><mi>m</mi></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">C_{\text{noise}}(r) \sim r^{m}.</annotation></semantics></math></span></p><p>For intermediate scales, the measured correlation integral exhibits a
+two-regime behavior:</p><p>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>≪</mo><mi>σ</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">r \ll \sigma(\varepsilon)</annotation></semantics></math>,
+noise dominates and the local slope tends to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>.</p><p>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>≪</mo><mi>r</mi><mo>≪</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sigma(\varepsilon) \ll r \ll 1</annotation></semantics></math>,
+the underlying attractor structure is visible and the slope approaches
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>D</mi><mn>2</mn><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow></msubsup><annotation encoding="application/x-tex">D_{2}^{(0)}</annotation></semantics></math>.</p><p>As the noise variance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^{2}</annotation></semantics></math>
+increases with amplitude
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>,
+the crossover radius between the “attractor-dominated” and
+“noise-dominated” regimes moves to larger
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>.
+For finite datasets, the observable scaling window shrinks and
+eventually disappears; estimation algorithms then mostly sample the
+noise-dominated regime, yielding an effective dimension</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>≈</mo><mi>m</mi><mspace width="0.222em"></mspace><mrow><mtext mathvariant="normal">for large </mtext><mspace width="0.333em"></mspace></mrow><mi>ε</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">D_{2}(\varepsilon) \approx m\ \text{for large }\varepsilon.</annotation></semantics></math></span></p><p>This matches empirical findings that noise contamination generally
+inflates the estimated correlation dimension toward the embedding
+dimension and can mask the true scaling region (Argyris et al.,
+1998).</p><p>The numerical curves (Figures 1 and 3) reflect exactly this scenario:
+as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>
+increases, the effective
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">D_{2}(\varepsilon)</annotation></semantics></math>
+migrates from the true attractor dimension toward
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>D</mi><mn>2</mn><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msubsup><mo>≈</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">D_{2}^{noise} \approx m</annotation></semantics></math>,
+justifying the use of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∣</mi><msub><mi>D</mi><mn>2</mn></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><msubsup><mi>D</mi><mn>2</mn><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msubsup><mo>∣</mo></mrow><annotation encoding="application/x-tex">\mid D_{2}(\varepsilon) - D_{2}^{noise} \mid</annotation></semantics></math>as
+one component of the PT criterion.</p><h3 id="section-33"><strong>4.7.2
+Heuristic Decay of Determinism (DET) with Noise</strong></h3><p>Recurrence plots encode the proximity structure of points in phase
+space via the recurrence matrix (Eckmann et al., 1995)</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><mi>Θ</mi><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>ε</mi><mi>R</mi></msub><mi>−</mi><mo>∥</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><msub><mi>x</mi><mi>j</mi></msub><mo>∥</mo><mo form="postfix" stretchy="true">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">R_{ij} = \Theta(\varepsilon_{R} - \parallel x_{i} - x_{j} \parallel ).</annotation></semantics></math></span></p><p>For a purely random signal in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+dimensions with a fixed recurrence rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>R</mi></mrow><annotation encoding="application/x-tex">RR</annotation></semantics></math>,
+the entries
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><annotation encoding="application/x-tex">R_{ij}</annotation></semantics></math>
+behave approximately like independent Bernoulli variables with success
+probability
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>≈</mo><mi>R</mi><mi>R</mi></mrow><annotation encoding="application/x-tex">p \approx RR</annotation></semantics></math>.
+In this idealized case, the lengths
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>𝓁</mi><annotation encoding="application/x-tex">\mathcal{l}</annotation></semantics></math>
+of diagonal lines (consecutive recurrences along
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>)
+follow a geometric distribution, and the proportion of recurrence points
+belonging to diagonals of length
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝓁</mi><mo>≥</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\mathcal{l} \geq 2</annotation></semantics></math>is
+small, yielding a low baseline value
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msup><annotation encoding="application/x-tex">{DET}^{noise}</annotation></semantics></math>
+(Marwan et al., 2007).</p><p>For a deterministic chaotic system, the dynamics induce temporal
+correlation: if state
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mi>i</mi></msub><annotation encoding="application/x-tex">x_{i}</annotation></semantics></math>
+is close to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mi>j</mi></msub><annotation encoding="application/x-tex">x_{j}</annotation></semantics></math>,
+then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">x_{i + 1}</annotation></semantics></math>
+is often close to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mrow><mi>j</mi><mo>+</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">x_{j + 1}</annotation></semantics></math>,
+generating diagonal lines in the RP. If we denote by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">q(\varepsilon)</annotation></semantics></math>
+the effective probability that successive points follow the
+deterministic trajectory closely enough to remain within the recurrence
+threshold, then a simplified heuristic for the probability that a
+recurrence belongs to a diagonal line of length at least 2 is
+proportional to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">q(\varepsilon)^{2}</annotation></semantics></math>.
+The determinism metric can then be approximated by</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>≈</mo><mfrac><mrow><mi>q</mi><msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>q</mi><msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>−</mo><mi>q</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">)</mo></mrow></mrow></mfrac><mo>,</mo></mrow><annotation encoding="application/x-tex">DET(\varepsilon) \approx \frac{q(\varepsilon)^{2}}{q(\varepsilon)^{2} + (1 - q(\varepsilon))},</annotation></semantics></math></span></p><p>with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi><mo>→</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">DET \rightarrow 1</annotation></semantics></math>as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>→</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">q \rightarrow 1</annotation></semantics></math>(strongly
+deterministic dynamics) and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi><mo>→</mo><msup><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msup></mrow><annotation encoding="application/x-tex">DET \rightarrow {DET}^{noise}</annotation></semantics></math>as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>→</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">q \rightarrow 0</annotation></semantics></math>
+(random recurrences with geometric line-length distribution).</p><p>Additive noise reduces
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">q(\varepsilon)</annotation></semantics></math>
+by perturbing successive points away from the deterministic manifold. At
+low
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">q(\varepsilon)</annotation></semantics></math>
+remains close to 1 and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">DET</annotation></semantics></math>is
+stable; beyond a critical noise level,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">q(\varepsilon)</annotation></semantics></math>decays
+rapidly, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">DET(\varepsilon)</annotation></semantics></math>approaches
+its noise baseline. This explains the plateau-plus-collapse behavior
+observed in Figures 5 to 8 and supports the use of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∣</mi><mi>D</mi><mi>E</mi><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>ε</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><msup><mrow><mi>D</mi><mi>E</mi><mi>T</mi></mrow><mrow><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow></msup><mo>∣</mo></mrow><annotation encoding="application/x-tex">\mid DET(\varepsilon) - {DET}^{noise} \mid</annotation></semantics></math>
+as the second component of the PT definition.</p><h2 id="section-34">5 Conclusion</h2><p>This study introduced the notion of a Fractal Predictability
+Threshold for noisy chaotic systems and demonstrated how it can be
+operationalized using two complementary geometric diagnostics:
+correlation dimension and recurrence determinism. Rather than treating
+noise as a vague “degrader” of structure, the work framed predictability
+loss as a transition problem, asking at which noise amplitude a chaotic
+time series becomes statistically indistinguishable from pure noise
+under a defined set of observables.</p><p>Within this framework, the logistic and Hénon maps served as
+controlled testbeds. For both systems, low levels of additive Gaussian
+noise left the underlying chaotic structure largely intact at the scales
+probed by the analysis, while sufficiently strong noise pushed the
+effective dimension toward the embedding dimension and flattened
+recurrence line structures into a noise-like pattern. The essential
+point is not the exact numerical value of the PT, but the existence of a
+reproducible threshold scale at which fractal signatures and recurrence
+determinism jointly collapse to their stochastic baselines.</p><p>By tying the PT definition to ensemble-based noise baselines and
+explicit statistical tolerances, the method avoids depending on a single
+indicator or on purely visual judgments of “degradation.” Instead, it
+offers a quantitative criterion for when, at a given resolution and data
+length, chaotic structure ceases to be recoverable by standard nonlinear
+time series tools. The logistic–Hénon comparison suggests that this
+boundary is governed more by coarse dynamical properties than by fine
+geometric details, hinting at a universality class for predictability
+thresholds in low-dimensional chaotic systems.</p><p>Conceptually, the PT framework sits at the intersection of chaos
+theory, fractal geometry, and recurrence analysis. It provides a
+language for answering a practical question that arises in many applied
+fields: when is a noisy signal still worth treating as a deterministic
+system, and when is it effectively just noise? While the present results
+are limited to idealized maps and a particular choice of indicators,
+they establish a clear template for extending predictability-threshold
+analysis to more complex models and real-world data.</p><h3 id="section-35"><strong>5.1 Recommendations</strong></h3><p>Building on these findings, several directions appear particularly
+promising:</p><p><strong>Broadening the dynamical testbed.</strong> Apply the PT
+framework to a wider family of systems, including higher-dimensional
+maps, continuous-time flows (e.g., Lorenz, Rössler), and systems with
+non-Gaussian or state-dependent noise. This would clarify which aspects
+of the observed threshold behavior are genuinely universal and which are
+model-specific.</p><p><strong>Linking εₚₜc to dynamical invariants.</strong> Systematically
+compute largest Lyapunov exponents, entropies, and attractor sizes for
+each system and explore candidate scaling relations between these
+invariants and the estimated PT. This could turn the current empirical
+observation of “similar thresholds” into a more explicit predictive
+theory for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>P</mi><mi>T</mi></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{PT}</annotation></semantics></math>.</p><p><strong>Refining estimation procedures.</strong> Develop adaptive
+algorithms for selecting scaling regions in the correlation integral and
+thresholds in recurrence analysis that explicitly account for noise
+levels and data length. Such methods could reduce estimator bias and
+improve the robustness of PT estimates in shorter or more heavily
+contaminated time series.</p><p><strong>Extending to empirical time series.</strong> Test the
+framework on observational data from domains where chaotic models are
+plausible but noise is substantial (e.g., climate indices, physiological
+signals, or financial time series). In these settings, the PT could
+serve as a diagnostic tool: if estimated
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mn>2</mn></msub><annotation encoding="application/x-tex">D_{2}</annotation></semantics></math>and
+DET lie within noise baselines at the relevant scale, further nonlinear
+modeling may not be justified without changing measurement resolution or
+data quality.</p><p><strong>Integrating with prediction and control.</strong> Couple PT
+estimation with forecasting experiments, for instance by comparing
+prediction error growth below and above the estimated threshold. This
+would link the geometric notion of predictability loss to practical
+performance of prediction schemes and could inform strategies for noise
+reduction, sensor design, or control interventions.</p><p><strong>Educational and methodological dissemination.</strong> Since
+the approach combines classical maps, fractal dimension, and recurrence
+plots in a transparent way, it can be developed into teaching modules or
+open-source toolkits for students and practitioners. Providing
+ready-to-use implementations and example datasets would help standardize
+how predictability thresholds are assessed in noisy dynamical
+systems.</p><p>Overall, the recommendation is not to treat the numerical values of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>P</mi><mi>T</mi></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{PT}</annotation></semantics></math>
+found here as final, but to treat the framework itself as a starting
+point: a structured recipe for quantifying when chaos survives noise and
+when it does not, ready to be refined, generalized, and applied beyond
+the idealized maps studied in this work.</p><h2 id="section-36">5 Bibliography</h2><ol class="scholarly-references"><li>Argyris, J., Andreadis, I., Pavlos, G., &amp; Athanasiou, M. (1998).
+The influence of noise on the correlation dimension of chaotic
+attractors. <em>Chaos, Solitons &amp; Fractals</em>, <em>9</em>(3),
+343-361.</li><li>Eckmann, J. P., &amp; Ruelle, D. (1985). Ergodic theory of chaos and
+strange attractors. <em>Reviews of Modern Physics</em>, <em>57</em>(3),
+617.</li><li>Eckmann, J. P., Kamphorst, S. O., &amp; Ruelle, D. (1995). Recurrence
+plots of dynamical systems. In <em>Turbulence, strange attractors and
+chaos</em> (pp. 441-445).</li><li>Glass, L. (2001). Synchronization and rhythmic processes in
+physiology. <em>Nature</em>, <em>410</em>(6825), 277-284.</li><li>Grassberger, P., &amp; Procaccia, I. (1983). Measuring the
+strangeness of strange attractors. <em>Physica D: nonlinear
+phenomena</em>, <em>9</em>(1-2), 189-208.</li><li>Hénon, M. (1976). A two-dimensional mapping with a strange
+attractor. <em>Communications in Mathematical
+Physics</em>, <em>50</em>(1), 69-77.</li><li>Hufnagel, L., Brockmann, D., &amp; Geisel, T. (2004). Forecast and
+control of epidemics in a globalized world. <em>Proceedings of the
+national academy of sciences</em>, <em>101</em>(42), 15124-15129.</li><li>Kantz, H., &amp; Schreiber, T. (2003). <em>Nonlinear time series
+analysis</em>. Cambridge university press.</li><li>Kawaguchi, A., Yonemoto, K., &amp; Yanagawa, T. (2005). Estimating
+the correlation dimension from a chaotic system with dynamic
+noise. <em>Journal of the Japan Statistical
+Society</em>, <em>35</em>(2), 287-302.</li><li>Lorenz, E. N. (1963). Deterministic nonperiodic flow. <em>Journal of
+Atmospheric Sciences</em>, 20(2), 130–141.</li><li>Marwan, N., Romano, M. C., Thiel, M., &amp; Kurths, J. (2007).
+Recurrence plots for the analysis of complex systems. <em>Physics
+reports</em>, <em>438</em>(5-6), 237-329.</li><li>May, R. M. (1976). Simple mathematical models with very complicated
+dynamics. <em>Nature</em>, <em>261</em>(5560), 459-467.</li><li>Schreiber, T. (1999). Interdisciplinary application of nonlinear time
+series methods. <em>Physics reports</em>, <em>308</em>(1), 1-64.</li><li>Smith, R. L. (1992). Estimating dimension in noisy chaotic time
+series. <em>Journal of the Royal Statistical Society: Series B
+(Methodological)</em>, <em>54</em>(2), 329-351.</li><li>Strogatz, S. H. (2024). <em>Nonlinear dynamics and chaos: with
+applications to physics, biology, chemistry, and engineering</em>.
+Chapman and Hall/CRC.</li><li>Theiler, J. (1990). Estimating fractal dimension. <em>Journal of the
+optical society of America A</em>, <em>7</em>(6), 1055-1073.</li><li>Tsonis, A. A., Swanson, K. L., &amp; Roebber, P. J. (2006). What do
+networks have to do with climate?. <em>Bulletin of the American
+Meteorological Society</em>, <em>87</em>(5), 585-596.</li><li>Webber Jr, C. L., &amp; Zbilut, J. P. (2005). Recurrence
+quantification analysis of nonlinear dynamical systems. <em>Tutorials in
+contemporary nonlinear methods for the behavioral
+sciences</em>, <em>94</em>(2005), 26-94.</li></ol></div><section class="paper-cite"><h2>How to cite</h2><p>Relampago, R. M. S. (2026). Fractal predictability threshold for noisy chaotic systems. <i>Tanglaw: Philippine Journal of Student and Teacher Research, 1</i>, Article 0007. <a href="https://padadanhs.github.io/tanglaw/articles/volume-1/fractal-predictability-threshold/">https://padadanhs.github.io/tanglaw/articles/volume-1/fractal-predictability-threshold/</a></p></section></article></main><footer class="journal-footer" id="footer"><div class="container footer-columns"><section><h2>Publisher</h2><p><a href="https://padadanhs.github.io/">Padada National High School</a><br/>Northern Paligue, Padada<br/>Davao del Sur 8007, Philippines</p><p><a href="mailto:samueljohn.parreno@deped.gov.ph">samueljohn.parreno@deped.gov.ph</a></p></section><section><h2>Journal</h2><ul><li><a href="/tanglaw/about/">About the Journal</a></li><li><a href="/tanglaw/editorial-board/">Editorial Board</a></li><li><a href="/tanglaw/archive/">Archives</a></li><li><a href="/tanglaw/for-authors/">Author Guidelines</a></li></ul></section><section><h2>Information</h2><ul><li><a href="/tanglaw/for-readers/">For Readers</a></li><li><a href="/tanglaw/for-librarians/">For Librarians</a></li><li><a href="/tanglaw/ethics-policy/">Publication Ethics</a></li><li><a href="/tanglaw/privacy-statement/">Privacy Statement</a></li></ul></section></div><div class="container footer-small">© 2026 Tanglaw. All articles are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>.</div></footer></body></html>

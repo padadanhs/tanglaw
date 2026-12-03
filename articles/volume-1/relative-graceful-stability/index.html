@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Relative Graceful-Stability of Caterpillars and Cycles | Tanglaw: Philippine Journal of Student and Teacher Research</title><meta content="Graceful labeling assigns distinct integers to graph vertices so that the induced edge differences use every value from 1 through the number of edges. This study introduced relative…" name="description"/>
+<!-- Social sharing metadata -->
+<meta property="og:title" content="Relative Graceful-Stability of Caterpillars and Cycles"/>
+<meta property="og:description" content="This study introduces relative graceful-stability and investigates the graph labeling properties of caterpillars and cycles."/>
+<meta property="og:type" content="article"/>
+<meta property="og:url" content="https://padadanhs.github.io/tanglaw/articles/volume-1/relative-graceful-stability/"/>
+<meta property="og:site_name" content="Tanglaw: Philippine Journal of Student and Teacher Research"/>
+<meta property="og:locale" content="en_PH"/>
+<meta property="og:image" content="https://padadanhs.github.io/tanglaw/assets/img/social/tanglaw-preview.png"/>
+<meta property="og:image:secure_url" content="https://padadanhs.github.io/tanglaw/assets/img/social/tanglaw-preview.png"/>
+<meta property="og:image:type" content="image/png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Tanglaw journal emblem and title, published by Padada National High School."/>
+<meta property="article:published_time" content="2026-12-02"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Relative Graceful-Stability of Caterpillars and Cycles"/>
+<meta name="twitter:description" content="This study introduces relative graceful-stability and investigates the graph labeling properties of caterpillars and cycles."/>
+<meta name="twitter:image" content="https://padadanhs.github.io/tanglaw/assets/img/social/tanglaw-preview.png"/>
+<meta name="twitter:image:alt" content="Tanglaw journal emblem and title, published by Padada National High School."/>
+<!-- End social sharing metadata -->
+<link href="https://padadanhs.github.io/tanglaw/articles/volume-1/relative-graceful-stability/" rel="canonical"/><meta content="index,follow" name="robots"/><link href="/tanglaw/assets/img/logo.png" rel="icon"/><link href="/tanglaw/assets/css/styles.css" rel="stylesheet"/><meta content="Relative Graceful-Stability of Caterpillars and Cycles" name="citation_title"/><meta content="Tanglaw: Philippine Journal of Student and Teacher Research" name="citation_journal_title"/><meta content="1" name="citation_volume"/><meta content="en" name="citation_language"/><meta content="https://padadanhs.github.io/tanglaw/articles/volume-1/relative-graceful-stability/article.pdf" name="citation_pdf_url"/><meta content="https://padadanhs.github.io/tanglaw/articles/volume-1/relative-graceful-stability/" name="citation_abstract_html_url"/><meta content="https://padadanhs.github.io/tanglaw/articles/volume-1/relative-graceful-stability/" name="citation_fulltext_html_url"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Relative Graceful-Stability of Caterpillars and Cycles", "author": [{"@type": "Person", "name": "Princess Nicole G. Mainit", "affiliation": {"@type": "Organization", "name": "Padada National High School, Northern Paligue, Padada, Davao del Sur"}}, {"@type": "Person", "name": "Alleander Kate L. Gicale", "affiliation": {"@type": "Organization", "name": "Padada National High School, Northern Paligue, Padada, Davao del Sur"}}], "abstract": "Graceful labeling assigns distinct integers to graph vertices so that the induced edge differences use every value from 1 through the number of edges. This study introduced relative graceful-stability, a worst-case measure of how many vertices may be deleted from a prescribed allowed set while guaranteeing that the remaining graph is still graceful. Minimal graceful-deletion obstructions were used to characterize the first deletion sets that cause failure. Structural proofs were developed for caterpillar trees and graceful cycles, and an exhaustive Python/NetworkX search was used for verification and small-graph discovery. For every caterpillar of order at least two, an allowed set consisting only of original leaves has full-budget stability, while any allowed nonleaf forces stability zero. For every graceful cycle of order at least four, adjacent allowed pairs have stability two, whereas every other nonempty allowed set has stability one. Exhaustive search of all 996 connected nonisomorphic graphs with at most seven vertices found 953 graceful graphs, 880 of which have at least one intermediate allowed set; the first intermediate examples occur at order four. A separate enumeration of 559 nonisomorphic caterpillars through order 12 reproduced 65,300 leaf-deletion cases and 2,769 nonleaf singleton obstructions. The results show that both the size and placement of deletion obstructions govern graceful-stability and provide a framework for studying additional graceful graph families.", "url": "https://padadanhs.github.io/tanglaw/articles/volume-1/relative-graceful-stability/", "inLanguage": "en", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Padada National High School"}, "isPartOf": {"@type": "PublicationVolume", "volumeNumber": "1", "isPartOf": {"@type": "Periodical", "name": "Tanglaw: Philippine Journal of Student and Teacher Research", "url": "https://padadanhs.github.io/tanglaw/", "publisher": {"@type": "Organization", "name": "Padada National High School"}}}, "identifier": "0006", "encoding": {"@type": "MediaObject", "contentUrl": "https://padadanhs.github.io/tanglaw/articles/volume-1/relative-graceful-stability/article.pdf", "encodingFormat": "application/pdf"}, "datePublished": "2026-12-02", "name": "Relative Graceful-Stability of Caterpillars and Cycles", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://padadanhs.github.io/tanglaw/articles/volume-1/relative-graceful-stability/"}, "description": "Graceful labeling assigns distinct integers to graph vertices so that the induced edge differences use every value from 1 through the number of edges. This study introduced relative…", "license": "https://creativecommons.org/licenses/by/4.0/"}</script><meta content="2026/12/02" name="citation_publication_date"/><meta content="2026/12/02" name="citation_online_date"/><meta content="Princess Nicole G. Mainit" name="citation_author"/><meta content="Padada National High School, Northern Paligue, Padada, Davao del Sur, Philippines" name="citation_author_institution"/><meta content="Alleander Kate L. Gicale" name="citation_author"/><meta content="Padada National High School, Northern Paligue, Padada, Davao del Sur, Philippines" name="citation_author_institution"/><link rel="license" href="https://creativecommons.org/licenses/by/4.0/"/></head><body><a class="skip-link" href="#main">Skip to main content</a><a class="skip-link" href="#navigation">Skip to navigation</a><header class="masthead"><div class="container masthead-inner"><a class="journal-brand" href="/tanglaw/"><img alt="Tanglaw logo" src="/tanglaw/assets/img/logo.svg"/><div><span class="journal-title">Tanglaw: Philippine Journal of Student and Teacher Research</span><span class="publisher">Padada National High School</span></div></a></div><nav aria-label="Main navigation" class="main-nav" id="navigation"><div class="container"><ul><li><a href="/tanglaw/">Current</a></li><li><a href="/tanglaw/archive/">Archives</a></li><li><a aria-current="page" href="/tanglaw/articles/">Articles</a></li><li><a href="/tanglaw/about/">About</a></li><li><a href="/tanglaw/editorial-board/">Editorial Board</a></li><li><a href="/tanglaw/for-authors/">Author Guidelines</a></li><li><a href="/tanglaw/submit/">Submissions</a></li><li><a href="/tanglaw/news/">Announcements</a></li></ul></div></nav></header><main class="container article-shell" id="main"><div class="breadcrumb"><a href="/tanglaw/">Home</a> / <a href="/tanglaw/archive/">Archives</a> / <a href="/tanglaw/archive/volume-1/">Volume 1 (2026)</a> / Article 0006</div><div class="breadcrumb"><a href="/tanglaw/archive/volume-1/">Volume 1 (2026)</a> / Article 6</div><article class="paper"><header class="paper-head"><p class="article-type">Research Article · Volume 1 · Article 0006</p><h1>Relative Graceful-Stability of Caterpillars and Cycles</h1><p class="paper-authors">Princess Nicole G. Mainit; Alleander Kate L. Gicale</p><p class="paper-affiliation">Padada National High School, Northern Paligue, Padada, Davao del Sur, Philippines</p><div class="article-history"><span><strong>Received:</strong> <span data-history="received">March 12, 2026</span></span><span><strong>Revised:</strong> <span data-history="revised">June 29, 2026</span></span><span><strong>Accepted:</strong> <span data-history="accepted">August 14, 2026</span></span><span><strong>Published:</strong> <span class="publication-date" data-article="relative-graceful-stability">December 2, 2026</span></span></div><p class="paper-download"><a class="pdf-link" href="article.pdf">PDF</a> <a href="citation.ris">RIS</a> <a href="citation.bib">BibTeX</a></p><p class="article-license">© 2026 The Author(s). This article is licensed under the <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License (CC BY 4.0)</a>.</p></header><section class="paper-abstract"><h2>Abstract</h2><p>Graceful labeling assigns distinct integers to graph vertices so that
+the induced edge differences use every value from 1 through the number
+of edges. This study introduced relative graceful-stability, a
+worst-case measure of how many vertices may be deleted from a prescribed
+allowed set while guaranteeing that the remaining graph is still
+graceful. Minimal graceful-deletion obstructions were used to
+characterize the first deletion sets that cause failure. Structural
+proofs were developed for caterpillar trees and graceful cycles, and an
+exhaustive Python/NetworkX search was used for verification and
+small-graph discovery. For every caterpillar of order at least two, an
+allowed set consisting only of original leaves has full-budget
+stability, while any allowed nonleaf forces stability zero. For every
+graceful cycle of order at least four, adjacent allowed pairs have
+stability two, whereas every other nonempty allowed set has stability
+one. Exhaustive search of all 996 connected nonisomorphic graphs with at
+most seven vertices found 953 graceful graphs, 880 of which have at
+least one intermediate allowed set; the first intermediate examples
+occur at order four. A separate enumeration of 559 nonisomorphic
+caterpillars through order 12 reproduced 65,300 leaf-deletion cases and
+2,769 nonleaf singleton obstructions. The results show that both the
+size and placement of deletion obstructions govern graceful-stability
+and provide a framework for studying additional graceful graph
+families.</p></section><nav aria-label="Article contents" class="article-contents"><strong>Contents</strong><ul><li><a href="#section-1">1 Introduction</a></li><li><a href="#section-3">2 Framework</a></li><li><a href="#section-8">3 Findings</a></li><li><a href="#section-17">4 Conclusions</a></li><li><a href="#section-19">5 References</a></li></ul></nav><div class="paper-body"><h2 id="section-1">1 Introduction</h2><p>Graceful labeling is a classical problem in graph theory. If a graph
+has
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+edges, its vertices receive distinct labels from 0 through
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>,
+and the absolute differences across the edges must be exactly 1 through
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>.
+Rosa introduced the concept in 1967, proved that every caterpillar is
+graceful, and classified the graceful cycles. The broader Graceful Tree
+Conjecture remains open despite extensive work on many graph families
+(Rosa 1967; Gallian 1998).</p><p>The existence of one graceful labeling does not determine what
+happens after vertices are removed. A graceful graph may contain a
+non-graceful subgraph, so preservation under prescribed deletions is a
+separate structural question (Seoud and Wilson 1993). The location of
+the eligible vertices also matters. On the same tree, leaf-only
+deletions may preserve gracefulness under every pattern, while
+permission to delete one cut vertex can destroy the property
+immediately.</p><p>This study examines three questions. First, how can the earliest
+failure under a prescribed allowed set be expressed through minimal
+graceful-deletion obstructions? Second, what are the exact relative
+graceful-stability profiles of caterpillars and graceful cycles? Third,
+when do intermediate values first appear among small connected graceful
+graphs? The answers combine structural proofs, exact counting, and
+exhaustive computation.</p><p>The caterpillar result is a zero-or-full-budget dichotomy. The cycle
+result introduces a second regime: single deletions always succeed,
+adjacent pairs also succeed, and nonadjacent pairs fail. The contrast
+identifies the size and placement of minimal deletion obstructions as
+the mechanism governing the profile.</p><h3 id="section-2"><strong>1.1 RELATED WORK AND POSITIONING</strong></h3><p>Rosa’s foundational paper established graceful valuations and proved
+the graceful labeling results for caterpillars and cycles used here.
+Gallian’s dynamic survey documents the development of graceful labeling
+and the large number of variants and graph families studied since then
+(Rosa 1967; Gallian 1998).</p><p>Deletion questions appear in neighboring forms. Graph-invariant
+stability numbers commonly record the minimum number of vertex deletions
+required to change a numerical invariant, while highly graceful graphs
+require every connected subgraph to be graceful (Alikhani and Piri 2023;
+Rao 2020). The parameter studied here uses a different quantifier
+structure: an allowed set
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+is fixed first, and the value records the largest
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+for which every deletion of at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+vertices from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+preserves gracefulness.</p><p>Vietri (2019) introduced graceful polynomials built from graph edges
+and elementary symmetric functions. Those algebraic polynomials address
+non-gracefulness and are distinct from the profile generating function
+used here, which counts allowed sets according to their deletion
+guarantee. The present profile is controlled by the minimal subsets
+whose removal first destroys gracefulness. To our knowledge, this is the
+first worst-case deletion framework for graceful graphs, with exact
+profiles and classification through order seven.</p><h2 id="section-3">2 Framework</h2><h3 id="section-4"><strong>2.1 GRACEFUL GRAPHS</strong></h3><p>We use standard graph-theoretic terminology (West 2001). Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>G</mi><annotation encoding="application/x-tex">G</annotation></semantics></math>
+be a finite simple graph with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
+vertices and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+edges. A graceful labeling is an injective function
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>
+from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>G</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">V(G)</annotation></semantics></math>
+to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="false">{</mo><mn>0</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>1</mn><mo>,</mo><mspace width="0.222em"></mspace><mi>…</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>q</mi><mo form="postfix" stretchy="false">}</mo><mspace width="0.222em"></mspace></mrow><annotation encoding="application/x-tex">\{ 0,\ 1,\ \ldots,\ q\}\ </annotation></semantics></math>such
+that the induced edge-label set
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">{</mo><mrow><mo form="prefix" stretchy="true">|</mo><mi>f</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>u</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><mspace width="0.222em"></mspace><mi>f</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>v</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">|</mo></mrow><mo>:</mo><mspace width="0.222em"></mspace><mi>u</mi><mi>v</mi><mspace width="0.222em"></mspace><mi>i</mi><mi>n</mi><mspace width="0.222em"></mspace><mi>E</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>G</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">}</mo></mrow><annotation encoding="application/x-tex">\left\{ \left| f(u) - \ f(v) \right|:\ uv\ in\ E(G) \right\}</annotation></semantics></math>
+is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="false">{</mo><mn>1</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>2</mn><mo>,</mo><mspace width="0.222em"></mspace><mi>…</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>q</mi><mo form="postfix" stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">\{ 1,\ 2,\ \ldots,\ q\}</annotation></semantics></math>.
+A graph admitting such a labeling is graceful. The empty graph
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>0</mn></msub><annotation encoding="application/x-tex">K_{0}</annotation></semantics></math>
+and the one-vertex graph
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_{1}</annotation></semantics></math>
+are treated as graceful under the empty edge-label condition.
+Injectivity gives the necessary condition
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>≤</mo><mi>q</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">p \leq q + 1</annotation></semantics></math>.</p><h3 id="section-5"><strong>2.2 RELATIVE GRACEFUL-STABILITY AND PROFILE</strong></h3><p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>G</mi><annotation encoding="application/x-tex">G</annotation></semantics></math>
+be graceful and let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+be a subset of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>G</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">V(G)</annotation></semantics></math>
+whose vertices are eligible for deletion. Define the relative
+graceful-stability number by</p><p><em>s<sub>g</sub></em>(G; A) = max{k : 0 ≤ k ≤ |A| and<br/>
+G − D is graceful for every D ⊆ A with |D| ≤ k}.</p><p>The value belongs to the pair
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mi>G</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>A</mi><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(G,\ A)</annotation></semantics></math>.
+For each integer
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>,
+let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>k</mi><mo>;</mo><mspace width="0.222em"></mspace><mi>G</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">N(k;\ G)</annotation></semantics></math>
+be the number of allowed sets with stability
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>.
+The profile generating function
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo>;</mo><mspace width="0.222em"></mspace><mi>G</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">F(x;\ G)</annotation></semantics></math>
+is obtained by adding one term
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>x</mi><mi>k</mi></msup><annotation encoding="application/x-tex">x^{k}</annotation></semantics></math>
+for each allowed set of stability
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>.</p><h3 id="section-6"><strong>2.3 MINIMAL GRACEFUL-DELETION OBSTRUCTIONS</strong></h3><p>A set
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+contained in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>G</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">V(G)</annotation></semantics></math>
+is a minimal graceful-deletion obstruction when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mo>−</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">G - B</annotation></semantics></math>
+is not graceful but
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mo>−</mo><mi>B</mi><mi>′</mi></mrow><annotation encoding="application/x-tex">G - B'</annotation></semantics></math>
+is graceful for every proper subset
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>′</mi></mrow><annotation encoding="application/x-tex">B'</annotation></semantics></math>
+of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>.
+Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi>ℬ</mi><mo form="prefix" mathvariant="script" stretchy="false">(</mo></mrow><mi>G</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathcal{B(}G)</annotation></semantics></math>
+denote the family of all such sets.</p><p><strong>Proposition 1 (Failure-set formulation)</strong>. For every
+graceful graph G and allowed set
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>,</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mi>g</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>G</mi><mo>;</mo><mi>A</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mrow><mo form="prefix" stretchy="true">|</mo><mi>A</mi><mo form="postfix" stretchy="true">|</mo></mrow><mo>,</mo><mspace width="0.222em"></mspace><mi>i</mi><mi>f</mi><mspace width="0.222em"></mspace><mi>n</mi><mi>o</mi><mspace width="0.222em"></mspace><mi>B</mi><mrow><mo mathvariant="script">∈</mo><mi>ℬ</mi></mrow><mrow><mo form="prefix" stretchy="true">(</mo><mi>G</mi><mo form="postfix" stretchy="true">)</mo></mrow><mspace width="0.222em"></mspace><mi>w</mi><mi>i</mi><mi>t</mi><mi>h</mi><mspace width="0.222em"></mspace><mi>B</mi><mo>⊆</mo><mi>A</mi><mo>,</mo></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mo>min</mo><mrow><mrow><mo form="prefix" stretchy="true">{</mo><mrow><mo form="prefix" stretchy="true">|</mo><mi>B</mi><mo form="postfix" stretchy="true">|</mo></mrow><mo>:</mo><mi>B</mi><mrow><mo mathvariant="script">∈</mo><mi>ℬ</mi></mrow><mrow><mo form="prefix" stretchy="true">(</mo><mi>G</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mi>B</mi><mo>⊆</mo><mi>A</mi><mo form="postfix" stretchy="true">}</mo></mrow><mo>−</mo><mn>1</mn><mo>,</mo><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mi>e</mi><mi>l</mi><mi>s</mi><mi>e</mi></mrow></mtd></mtr></mtable></mrow><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace></mrow><annotation encoding="application/x-tex">s_{g}(G;A) = \left\{ \begin{matrix}
+|A|,\ if\ no\ B\mathcal{\in B}(G)\ with\ B \subseteq A, \\
+\min{\left\{ |B|:B\mathcal{\in B}(G),B \subseteq A \right\} - 1,\ \ else}
+\end{matrix} \right.\ \ </annotation></semantics></math></span></p><p><strong>Proof.</strong> If A contains no minimal obstruction, then
+every
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>
+contained in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+leaves a graceful graph, so the full budget
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">|</mo><mi>A</mi><mo form="postfix" stretchy="true">|</mo></mrow><annotation encoding="application/x-tex">|A|</annotation></semantics></math>
+succeeds. Otherwise, let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
+be the smallest size of an obstruction contained in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>.
+Every deletion of fewer than
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
+vertices is graceful; any counterexample would contain a smaller minimal
+obstruction. An obstruction of size
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
+fails, so the largest guaranteed budget is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">r - 1</annotation></semantics></math>.
+□</p><p>This formulation converts the problem into the structure of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi>ℬ</mi><mo form="prefix" mathvariant="script" stretchy="false">(</mo></mrow><mi>G</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathcal{B(}G)</annotation></semantics></math>.
+Singleton obstructions force value 0, pair obstructions permit value 1,
+and larger minimal obstructions create higher intermediate values.</p><h3 id="section-7"><strong>2.4 STRUCTURAL LEMMAS</strong></h3><p><strong>Lemma 1 (Disconnected-forest obstruction).</strong> A forest
+with at least two connected components is not graceful.</p><p><strong>Proof.</strong> Let the forest have
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
+vertices,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+edges, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
+at least 2 components. Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mi>p</mi><mo>−</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">q = p - c</annotation></semantics></math>,
+the available label set has
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>+</mo><mn>1</mn><mo>=</mo><mi>p</mi><mo>−</mo><mi>c</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">q + 1 = p - c + 1</annotation></semantics></math>
+at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">p - 1</annotation></semantics></math>
+integers. No injection from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
+vertices into that set exists. □</p><p><strong>Lemma 2 (Leaf-deletion closure).</strong> If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>
+is a caterpillar and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>
+is contained in its original leaf set
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>T</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">L(T)</annotation></semantics></math>,
+then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>−</mo><mi>D</mi></mrow><annotation encoding="application/x-tex">T - D</annotation></semantics></math>
+is a caterpillar,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_{1}</annotation></semantics></math>,
+or
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>0</mn></msub><annotation encoding="application/x-tex">K_{0}</annotation></semantics></math>.</p><p><strong>Proof.</strong> The cases with at most two vertices are
+immediate. Otherwise, let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>
+be the path induced by the vertices of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>
+having degree at least two. Every vertex outside
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>
+is an original leaf adjacent to a vertex of P. Removing vertices from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>T</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">L(T)</annotation></semantics></math>
+deletes no internal vertex of a path between retained vertices, so every
+nonempty remainder is connected and acyclic. Its vertices of degree at
+least two form a contiguous subpath of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>,
+possibly empty or consisting of one vertex. Hence the remainder is a
+caterpillar,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_{1}</annotation></semantics></math>,
+or
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>0</mn></msub><annotation encoding="application/x-tex">K_{0}</annotation></semantics></math>.
+□</p><p><strong>Lemma 3 (Deletion of a vertex of degree at least
+two).</strong> If v is a vertex of degree at least two in a tree
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>,
+then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>−</mo><mi>v</mi></mrow><annotation encoding="application/x-tex">T - v</annotation></semantics></math>
+is a disconnected forest with exactly
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>deg</mo><mrow><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>v</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow></mrow><annotation encoding="application/x-tex">\deg{T(v)}</annotation></semantics></math>
+components.</p><p><strong>Proof.</strong> Removing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+separates its neighbors because every path between two of them passes
+through
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>.
+Each neighbor lies in one resulting component, and the degree of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>
+is at least 2. □</p><p><strong>Proposition 2.</strong> If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>
+is a graceful tree and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+contains a vertex of degree at least two, then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mi>g</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>T</mi><mo>;</mo><mi>A</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">s_{g}(T;A) = 0</annotation></semantics></math>.</p><p><strong>Proof.</strong> The singleton containing that nonleaf is an
+allowed deletion. Lemmas 1 and 3 show that its removal produces a
+non-graceful disconnected forest. □</p><h2 id="section-8">3 Findings</h2><h3 id="section-9"><strong>3.1 CATERPILLAR DICHOTOMY</strong></h3><p><strong>Theorem 1.</strong> Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>
+be a caterpillar of order at least two, and let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>⊆</mo><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>T</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">A \subseteq V(T)</annotation></semantics></math>.
+Then</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mi>g</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>T</mi><mo>;</mo><mi>A</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">|</mo><mi>A</mi><mo form="postfix" stretchy="true">|</mo></mrow><mspace width="0.222em"></mspace><mi>i</mi><mi>f</mi><mspace width="0.222em"></mspace><mi>A</mi><mo>⊆</mo><mi>L</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>T</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">s_{g}(T;A) = |A|\ if\ A \subseteq L(T),</annotation></semantics></math></span></p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mi>g</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>T</mi><mo>;</mo><mi>A</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>0</mn><mspace width="0.222em"></mspace><mi>i</mi><mi>f</mi><mspace width="0.222em"></mspace><mi>A</mi><mo>⊈</mo><mi>L</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>T</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">s_{g}(T;A) = 0\ if\ A \nsubseteq L(T).</annotation></semantics></math></span></p><p><strong>Proof.</strong> If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+is contained in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>T</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">L(T)</annotation></semantics></math>,
+then every
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>
+contained in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+removes only original leaves. Lemma 2 shows that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>−</mo><mi>D</mi></mrow><annotation encoding="application/x-tex">T - D</annotation></semantics></math>
+remains a caterpillar or is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_{1}</annotation></semantics></math>
+or
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>0</mn></msub><annotation encoding="application/x-tex">K_{0}</annotation></semantics></math>,
+and Rosa’s theorem makes every such remainder graceful. Thus the full
+budget
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">|</mo><mi>A</mi><mo form="postfix" stretchy="true">|</mo></mrow><annotation encoding="application/x-tex">|A|</annotation></semantics></math>
+succeeds. If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+contains a nonleaf, Proposition 2 gives value 0. □</p><p><strong>Corollary 1.</strong> Every nonempty allowed set of a
+caterpillar of order at least two has either zero stability or
+full-budget stability. For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+empty, the two descriptions coincide at zero.</p><p>Figure 1 illustrates the two structural cases in Theorem 1: deleting
+original leaves preserves the caterpillar structure, while deleting an
+eligible nonleaf produces a disconnected forest.</p><h3 id="section-10"><strong>3.2 EXACT CATERPILLAR PROFILE</strong></h3><p><strong>Theorem 2.</strong> Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>
+be a caterpillar of order
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>≥</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">N \geq 2</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>𝓁</mi><annotation encoding="application/x-tex">\mathcal{l}</annotation></semantics></math>
+leaves. Then</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>N</mi><mi>T</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><msup><mn>2</mn><mi>N</mi></msup><mo>−</mo><mn>2</mn><mrow><mi>𝓁</mi><mo mathvariant="script">+</mo></mrow><mn>1</mn><mo>,</mo></mrow><annotation encoding="application/x-tex">N_{T}(0) = 2^{N} - 2\mathcal{l +}1,</annotation></semantics></math></span></p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>N</mi><mi>T</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>k</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mi>𝓁</mi></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mi>k</mi></mtd></mtr></mtable><mo form="postfix" stretchy="true">)</mo></mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>≤</mo><mi>k</mi><mrow><mo mathvariant="script">≤</mo><mi>𝓁</mi></mrow><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">N_{T}(k) = \begin{pmatrix}
+\mathcal{l} \\
+k
+\end{pmatrix}\left( 1 \leq k\mathcal{\leq l} \right),</annotation></semantics></math></span></p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>N</mi><mi>T</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>k</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>0</mn><mspace width="0.222em"></mspace><mrow><mo form="prefix" stretchy="true">(</mo><mi>k</mi><mrow><mo mathvariant="script">&gt;</mo><mi>𝓁</mi></mrow><mo form="postfix" stretchy="true">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">N_{T}(k) = 0\ \left( k\mathcal{&gt; l} \right).</annotation></semantics></math></span></p><p><strong>Proof.</strong> Exactly the subsets of the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>𝓁</mi><annotation encoding="application/x-tex">\mathcal{l}</annotation></semantics></math>-element
+leaf set lie entirely inside
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>T</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">L(T)</annotation></semantics></math>.
+Every set containing a nonleaf has value 0, and the empty leaf subset
+also has value 0. This gives the displayed zero-stability count. For
+positive
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>,
+value
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+occurs exactly for the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>-element
+subsets of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>T</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">L(T)</annotation></semantics></math>.
+□</p><p><strong>Corollary 2 (Generating function).</strong></p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>T</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><msup><mn>2</mn><mi>N</mi></msup><mo>−</mo><msup><mn>2</mn><mi>𝓁</mi></msup><mo>+</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>𝓁</mi></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">F_{T}(x) = 2^{N} - 2^{\mathcal{l}} + (1 + x)^{\mathcal{l}}.</annotation></semantics></math></span></p><p>The degree of the generating function is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>𝓁</mi><annotation encoding="application/x-tex">\mathcal{l}</annotation></semantics></math>,
+while its value at 1 is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>2</mn><mi>N</mi></msup><annotation encoding="application/x-tex">2^{N}</annotation></semantics></math>.
+The profile therefore determines the order and the number of leaves, but
+it does not determine the caterpillar up to isomorphism.</p><p><strong>Corollary 3 (Uniform allowed set).</strong> If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+is chosen uniformly from all subsets of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>T</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">V(T)</annotation></semantics></math>,
+then</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Pr</mo><mrow><mo form="prefix" stretchy="true">[</mo><msub><mi>s</mi><mi>g</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>T</mi><mo>;</mo><mi>A</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">|</mo><mi>A</mi><mo form="postfix" stretchy="true">|</mo></mrow><mo form="postfix" stretchy="true">]</mo></mrow><mo>=</mo><msup><mn>2</mn><mrow><mrow><mi>𝓁</mi><mo mathvariant="script">−</mo></mrow><mi>N</mi></mrow></msup><mo>,</mo><mspace width="0.222em"></mspace><mi>E</mi><mrow><mo form="prefix" stretchy="true">[</mo><msub><mi>s</mi><mi>g</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>T</mi><mo>;</mo><mi>A</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">]</mo></mrow><mrow><mo mathvariant="script">=</mo><mi>𝓁</mi></mrow><msup><mn>2</mn><mrow><mrow><mi>𝓁</mi><mo mathvariant="script">−</mo></mrow><mn>1</mn><mo>−</mo><mi>N</mi></mrow></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">\Pr\left\lbrack s_{g}(T;A) = |A| \right\rbrack = 2^{\mathcal{l -}N},\ E\left\lbrack s_{g}(T;A) \right\rbrack\mathcal{= l}2^{\mathcal{l -}1 - N}.</annotation></semantics></math></span></p><h3 id="section-11"><strong>3.2.1 WORKED PROFILE</strong></h3><p>Consider
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>1</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">T(2,\ 1,\ 0,\ 2)</annotation></semantics></math>,
+formed from a four-vertex spine with two, one, zero, and two attached
+leaves. It has
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">N = 9</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi>𝓁</mi><mo mathvariant="script">=</mo></mrow><mn>5</mn></mrow><annotation encoding="application/x-tex">\mathcal{l =}5</annotation></semantics></math>,
+so</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>T</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>481</mn><mo>+</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>10</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>10</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>5</mn><msup><mi>x</mi><mn>4</mn></msup><mo>+</mo><msup><mi>x</mi><mn>5</mn></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">F_{T}(x) = 481 + 5x + 10x^{2} + 10x^{3} + 5x^{4} + x^{5}.</annotation></semantics></math></span></p><p>Only 32 of its 512 allowed sets contain leaves exclusively. The
+remaining 480 sets contain a nonleaf, and the empty set contributes the
+additional zero-stability term. Figure 2 displays the resulting
+stability profile, with the dominant zero-stability count and the
+positive coefficients determined by the five-element leaf set.</p><p><img alt="Figure 1. Leaf-only deletions preserve the caterpillar class, while deleting an allowed nonleaf produces a disconnected forest." src="media/media/image4.png" style="width:6.26806in;height:3.02666in"/></p><p><strong>Figure 1.</strong> Leaf-only deletions preserve the
+caterpillar class, while deleting an allowed nonleaf produces a
+disconnected forest.</p><p><img alt="Figure 2. Stability profile of T ( 2 , 1 , 0 , 2 ) . The vertical scale is logarithmic." src="media/media/image5.png" style="width:3in;height:1.71738in"/></p><p><strong>Figure 2.</strong> Stability profile of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>1</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">T(2,\ 1,\ 0,\ 2)</annotation></semantics></math>.
+The vertical scale is logarithmic.</p><h3 id="section-12"><strong>3.3 GRACEFUL CYCLES AND INTERMEDIATE STABILITY</strong></h3><p>Rosa proved that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>C</mi><mi>n</mi></msub><annotation encoding="application/x-tex">C_{n}</annotation></semantics></math>
+is graceful exactly when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+is congruent to 0 or 3 modulo 4. The triangle
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>₃</mi></mrow><annotation encoding="application/x-tex">C₃</annotation></semantics></math>
+has full-budget stability for every allowed set because
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>C</mi><mn>3</mn></msub><annotation encoding="application/x-tex">C_{3}</annotation></semantics></math>
+itself is graceful and every nonempty deletion leaves an edge, a vertex,
+or the empty graph. The behavior changes at order 4.</p><p><strong>Theorem 3.</strong> Let Cₙ be a graceful cycle with n at
+least 4. Then</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mi>g</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>C</mi><mi>n</mi></msub><mo>;</mo><mi>A</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>0</mn><mspace width="0.222em"></mspace><mi>i</mi><mi>f</mi><mspace width="0.222em"></mspace><mi>A</mi><mo>=</mo><mi>⌀</mi><mo>,</mo></mrow><annotation encoding="application/x-tex">s_{g}\left( C_{n};A \right) = 0\ if\ A = \varnothing,</annotation></semantics></math></span></p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mi>g</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>C</mi><mi>n</mi></msub><mo>;</mo><mi>A</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>2</mn><mspace width="0.222em"></mspace><mi>i</mi><mi>f</mi><mspace width="0.222em"></mspace><mi>A</mi><mspace width="0.222em"></mspace><mi>i</mi><mi>s</mi><mspace width="0.222em"></mspace><mi>a</mi><mi>n</mi><mspace width="0.222em"></mspace><mi>a</mi><mi>d</mi><mi>j</mi><mi>a</mi><mi>c</mi><mi>e</mi><mi>n</mi><mi>t</mi><mspace width="0.222em"></mspace><mi>p</mi><mi>a</mi><mi>i</mi><mi>r</mi><mo>,</mo></mrow><annotation encoding="application/x-tex">s_{g}\left( C_{n};A \right) = 2\ if\ A\ is\ an\ adjacent\ pair,</annotation></semantics></math></span></p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mi>g</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>C</mi><mi>n</mi></msub><mo>;</mo><mi>A</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1</mn><mspace width="0.222em"></mspace><mi>f</mi><mi>o</mi><mi>r</mi><mspace width="0.222em"></mspace><mi>e</mi><mi>v</mi><mi>e</mi><mi>r</mi><mi>y</mi><mspace width="0.222em"></mspace><mi>o</mi><mi>t</mi><mi>h</mi><mi>e</mi><mi>r</mi><mspace width="0.222em"></mspace><mi>n</mi><mi>o</mi><mi>n</mi><mi>e</mi><mi>m</mi><mi>p</mi><mi>t</mi><mi>y</mi><mspace width="0.222em"></mspace><mi>A</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">s_{g}\left( C_{n};A \right) = 1\ for\ every\ other\ nonempty\ A.</annotation></semantics></math></span></p><p><strong>Proof.</strong> Deleting one vertex leaves the path on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n - 1</annotation></semantics></math>
+vertices, which is graceful. Deleting two adjacent vertices leaves the
+path on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">n - 2</annotation></semantics></math>
+vertices, also graceful. Two nonadjacent vertices split the cycle into
+two paths, producing a disconnected forest and hence a non-graceful
+graph by Lemma 1. Every allowed set of at least three vertices contains
+a nonadjacent pair. Therefore the minimal obstructions are exactly the
+nonadjacent vertex pairs, and Proposition 1 gives the stated values.
+□</p><p><strong>Corollary 4 (Cycle profile).</strong> For every graceful
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>C</mi><mi>n</mi></msub><annotation encoding="application/x-tex">C_{n}</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+at least 4,</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>N</mi><msub><mi>C</mi><mi>n</mi></msub></msub><mrow><mo form="prefix" stretchy="true">(</mo><mn>0</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1</mn><mo>,</mo><mspace width="0.222em"></mspace><msub><mi>N</mi><msub><mi>C</mi><mi>n</mi></msub></msub><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><msup><mn>2</mn><mi>n</mi></msup><mo>−</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo>,</mo><mspace width="0.222em"></mspace><msub><mi>N</mi><msub><mi>C</mi><mi>n</mi></msub></msub><mrow><mo form="prefix" stretchy="true">(</mo><mn>2</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>n</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">N_{C_{n}}(0) = 1,\ N_{C_{n}}(1) = 2^{n} - n - 1,\ N_{C_{n}}(2) = n.</annotation></semantics></math></span></p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><msub><mi>C</mi><mi>n</mi></msub></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1</mn><mo>+</mo><mrow><mo form="prefix" stretchy="true">(</mo><msup><mn>2</mn><mi>n</mi></msup><mo>−</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mi>x</mi><mo>+</mo><mi>n</mi><msup><mi>x</mi><mn>2</mn></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">F_{C_{n}}(x) = 1 + \left( 2^{n} - n - 1 \right)x + nx^{2}.</annotation></semantics></math></span></p><p><strong>Proof.</strong> The empty set has value 0. The
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+adjacent pairs have value 2. Every remaining nonempty set has value 1.
+□</p><p>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>₄</mi></mrow><annotation encoding="application/x-tex">C₄</annotation></semantics></math>,
+the graceful labeling 0, 4, 1, 2 around the cycle induces edge
+differences 4, 3, 1, 2. Its profile is</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mi>g</mi></msub><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>C</mi><mn>4</mn></msub><mo>;</mo><mi>V</mi><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>C</mi><mn>4</mn></msub><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1</mn><mo>,</mo><mspace width="0.222em"></mspace><msub><mi>F</mi><msub><mi>C</mi><mn>4</mn></msub></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1</mn><mo>+</mo><mn>11</mn><mi>x</mi><mo>+</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">s_{g}\left( C_{4};V\left( C_{4} \right) \right) = 1,\ F_{C_{4}}(x) = 1 + 11x + 4x^{2}.</annotation></semantics></math></span></p><p>Figure 3 illustrates why
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>C</mi><mn>4</mn></msub><annotation encoding="application/x-tex">C_{4}</annotation></semantics></math>
+has intermediate stability: every single-vertex deletion and every
+adjacent-pair deletion leaves a graceful path, whereas deleting an
+opposite pair leaves two isolated vertices.</p><p><strong>Proposition 3 (Minimum order).</strong> No connected graceful
+graph of order at most 3 has an intermediate allowed set, while C₄ does.
+Hence the minimum order for intermediate relative graceful-stability is
+4.</p><p><strong>Proof.</strong> The connected graphs through order 3 are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mi>₁</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>K</mi><mi>₂</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>P</mi><mi>₃</mi></mrow><annotation encoding="application/x-tex">K₁,\ K₂,\ P₃</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mi>₃</mi></mrow><annotation encoding="application/x-tex">K₃</annotation></semantics></math>.
+The first three have zero-or-full-budget behavior, and every deletion
+remainder of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mi>₃</mi></mrow><annotation encoding="application/x-tex">K₃</annotation></semantics></math>
+is graceful. The cycle
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>₄</mi></mrow><annotation encoding="application/x-tex">C₄</annotation></semantics></math>
+has stability 1 for its full vertex set, so order 4 is attained. □</p><h3 id="section-13"><strong>3.4 COMPUTATIONAL VERIFICATION</strong></h3><h3 id="section-14"><strong>3.4.1 CATERPILLAR VERIFICATION</strong></h3><p>NetworkX 3.6.1 (Hagberg, Schult, and Swart 2008) generated every
+nonisomorphic tree of orders 2 through 12. A tree was classified as a
+caterpillar when its degree-at-least-two core was a path, allowing an
+empty or one-vertex core. For each caterpillar, the program tested every
+subset of original leaves and every nonleaf singleton deletion. These
+checks reproduce the structural statements in Lemmas 2 and 3.</p><p><img alt="Figure 3. Intermediate stability on C₄. Single and adjacent-pair deletions remain graceful; deleting an opposite pair leaves two isolated vertices." src="media/media/image6.png" style="width:6.29947in;height:1.66852in"/></p><p><strong>Figure 3.</strong> Intermediate stability on C₄. Single and
+adjacent-pair deletions remain graceful; deleting an opposite pair
+leaves two isolated vertices.</p><h3 id="section-15"><strong>3.4.2 COMPLETE GRACEFUL-LABELING SEARCH</strong></h3><p>The Graph Atlas contains every nonisomorphic graph with at most seven
+vertices (Read and Wilson 1998). The program retained the 996 connected
+graphs of orders 1 through 7 and applied a complete backtracking search.
+For a graph with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+edges, difference
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+must join the vertices labeled 0 and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>.
+The search therefore considers every candidate edge for those endpoint
+labels, assigns the remaining labels from 0 through
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>,
+and rejects any assignment that repeats a vertex label or an induced
+edge difference. Because the graph has
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+edges and only
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+possible nonzero differences,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+distinct differences are exactly
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="false">{</mo><mn>1</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>2</mn><mo>,</mo><mspace width="0.222em"></mspace><mi>…</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>q</mi><mo form="postfix" stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">\{ 1,\ 2,\ \ldots,\ q\}</annotation></semantics></math>.</p><p>For each graceful graph, the program solved every induced remainder
+obtained by deleting a vertex subset. It then computed the stability
+number for all
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>2</mn><mi>n</mi></msup><annotation encoding="application/x-tex">2^{n}</annotation></semantics></math>
+allowed sets by scanning deletion sizes from smallest to largest. The
+search is exhaustive: every candidate edge, label choice, deletion set,
+and allowed set within the stated order range is examined. The complete
+source code appears in Appendix A. Figure 4 summarizes the numbers of
+connected graphs, graceful graphs, and graceful graphs with an
+intermediate allowed set at each order examined in the complete Graph
+Atlas search.</p><p><strong>Table 1.</strong> Exhaustive structural verification for
+caterpillar trees.</p><div class="table-scroll"><table>
+<colgroup>
+<col style="width: 17%"/>
+<col style="width: 16%"/>
+<col style="width: 26%"/>
+<col style="width: 18%"/>
+<col style="width: 21%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Order</th>
+<th>Trees</th>
+<th>Caterpillars</th>
+<th>Leaf subsets</th>
+<th>Nonleaf deletions</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>4</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td>1</td>
+<td>1</td>
+<td>4</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>4</td>
+<td>2</td>
+<td>2</td>
+<td>12</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>5</td>
+<td>3</td>
+<td>3</td>
+<td>28</td>
+<td>6</td>
+</tr>
+<tr class="odd">
+<td>6</td>
+<td>6</td>
+<td>6</td>
+<td>84</td>
+<td>15</td>
+</tr>
+<tr class="even">
+<td>7</td>
+<td>11</td>
+<td>10</td>
+<td>212</td>
+<td>30</td>
+</tr>
+<tr class="odd">
+<td>8</td>
+<td>23</td>
+<td>20</td>
+<td>636</td>
+<td>70</td>
+</tr>
+<tr class="even">
+<td>9</td>
+<td>47</td>
+<td>36</td>
+<td>1708</td>
+<td>144</td>
+</tr>
+<tr class="odd">
+<td>10</td>
+<td>106</td>
+<td>72</td>
+<td>5124</td>
+<td>324</td>
+</tr>
+<tr class="even">
+<td>11</td>
+<td>235</td>
+<td>136</td>
+<td>14372</td>
+<td>680</td>
+</tr>
+<tr class="odd">
+<td>12</td>
+<td>551</td>
+<td>272</td>
+<td>43116</td>
+<td>1496</td>
+</tr>
+<tr class="even">
+<td>Total</td>
+<td>986</td>
+<td>559</td>
+<td>65,300</td>
+<td>2,769</td>
+</tr>
+</tbody>
+</table></div><p><em>Leaf subsets include the empty subset. Nonleaf deletions are
+singleton deletions.</em></p><p><strong>Table 2.</strong> Complete Graph Atlas search by graph
+order.</p><div class="table-scroll"><table>
+<colgroup>
+<col style="width: 19%"/>
+<col style="width: 26%"/>
+<col style="width: 23%"/>
+<col style="width: 29%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Order</th>
+<th>Connected</th>
+<th>Graceful</th>
+<th>With intermediate A</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>2</td>
+<td>2</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>6</td>
+<td>6</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>21</td>
+<td>18</td>
+<td>12</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>112</td>
+<td>106</td>
+<td>84</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>853</td>
+<td>819</td>
+<td>782</td>
+</tr>
+<tr class="even">
+<td>Total</td>
+<td>996</td>
+<td>953</td>
+<td>880</td>
+</tr>
+</tbody>
+</table></div><p><em>An intermediate allowed set has positive stability smaller than
+its size.</em></p><p><img alt="Figure 4. Counts from the complete search over connected nonisomorphic graphs of orders 1 through 7." src="media/media/image7.png" style="width:3.36046in;height:1.82779in"/></p><p><strong>Figure 4.</strong> Counts from the complete search over
+connected nonisomorphic graphs of orders 1 through 7.</p><h3 id="section-16"><strong>3.5 INTERPRETATION OF FINDINGS</strong></h3><p>The computations reproduced all theoretical classifications. The
+caterpillar enumeration covered 986 nonisomorphic trees, including 559
+caterpillars, and completed 68,069 structural deletion checks. The Graph
+Atlas search found 953 graceful graphs among 996 connected graphs
+through order 7. Of these graceful graphs, 880, or 92.3%, admit at least
+one intermediate allowed set.</p><p>No intermediate case occurs through order 3. Exactly two connected
+graceful graphs of order 4 have intermediate profiles:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>C</mi><mn>4</mn></msub><annotation encoding="application/x-tex">C_{4}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>4</mn></msub><annotation encoding="application/x-tex">K_{4}</annotation></semantics></math>
+with one edge removed. The cycle has generating function
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mn>11</mn><mi>x</mi><mo>+</mo><mn>4</mn><mi>x</mi><mi>²</mi></mrow><annotation encoding="application/x-tex">1 + 11x + 4x²</annotation></semantics></math>.
+The graph
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mi>₄</mi></mrow><annotation encoding="application/x-tex">K₄</annotation></semantics></math>
+minus one edge has profile generating function
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mn>8</mn><mi>x</mi><mo>+</mo><mn>5</mn><mi>x</mi><mi>²</mi><mo>+</mo><mn>2</mn><mi>x</mi><mi>³</mi></mrow><annotation encoding="application/x-tex">1 + 8x + 5x² + 2x³</annotation></semantics></math>.
+The theoretical cycle classification explains the first profile; the
+second shows that higher intermediate values can appear at the same
+minimum order.</p><p>The obstruction framework explains the contrast between the principal
+families. For a caterpillar of order at least two, the minimal
+obstructions are exactly the singleton nonleaf vertices. Any allowed set
+containing one of them fails at budget 1, while a leaf-only set contains
+no obstruction. For a graceful cycle of order at least 4, the minimal
+obstructions are exactly the nonadjacent pairs. For every nonempty
+allowed set
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>,
+the smallest obstruction contained in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+has size two unless
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+is a singleton or an adjacent pair; the empty allowed set contains no
+obstruction.</p><p>The profile also compresses structural information differently in the
+two families. For caterpillars it depends only on order and leaf count.
+For graceful cycles it depends only on order, but its degree is always 2
+once n is at least 4. The degree records the largest stability attained
+by any allowed set, not the size or density of the graph.</p><p>Intermediate behavior becomes common among small graceful graphs: 782
+of the 819 graceful graphs of order 7 have at least one intermediate
+allowed set. The caterpillar dichotomy is therefore a sharply structured
+special case, while the obstruction formulation extends naturally to
+more complex families.</p><h2 id="section-17">4 Conclusions</h2><p>Relative graceful-stability measures a worst-case deletion guarantee
+for a prescribed set of eligible vertices. Minimal graceful-deletion
+obstructions give an exact general formulation: the value is one less
+than the smallest obstruction contained in the allowed set, or the full
+budget when no obstruction is present.</p><p>For caterpillars of order at least two, the minimal obstructions are
+singleton nonleaf vertices, producing a complete zero-or-full-budget
+dichotomy and an exact profile determined by order and leaf count. For
+graceful cycles of order at least 4, the minimal obstructions are
+nonadjacent pairs, producing the intermediate values and exact profile
+stated in Corollary 4. The cycle
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>₄</mi></mrow><annotation encoding="application/x-tex">C₄</annotation></semantics></math>
+realizes the minimum possible order for intermediate behavior.</p><p>The complete search over connected graphs through order 7
+independently recovered the order-4 threshold, identified the two
+smallest examples, and showed that intermediate allowed sets are
+widespread among small graceful graphs. The caterpillar and cycle
+classifications provide two contrasting baseline families for a broader
+theory of graceful-deletion obstructions and stability profiles.</p><h3 id="section-18"><strong>4.1 SCOPE AND FURTHER PROBLEMS</strong></h3><p>The family theorems concern vertex deletion under the standard
+definition of graceful labeling, with a new labeling allowed after each
+deletion. They do not classify edge deletion, fixed-label survival, or
+graphs beyond the two studied families. The exhaustive graph search is
+complete through order 7; larger orders face exponential growth in both
+label assignments and allowed sets.</p><p>The obstruction family
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi>ℬ</mi><mo form="prefix" mathvariant="script" stretchy="false">(</mo></mrow><mi>G</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathcal{B(}G)</annotation></semantics></math>
+suggests several exact problems. One is to characterize its members for
+other graceful graph families and derive profiles without enumerating
+all allowed sets. Another is to determine the complexity of deciding
+whether the stability number is at least
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>.
+Constructive versions may also ask for a graceful labeling of every
+successful remainder, not only a decision that one exists.</p><p>For trees beyond caterpillars, leaf deletion preserves the tree
+structure but may produce trees whose gracefulness is unknown. This
+links the stability problem to unresolved parts of the Graceful Tree
+Conjecture. For 2-connected graphs, vertex connectivity prevents
+singleton disconnection, but gracefulness may still fail for labeling
+reasons. Separating connectivity obstructions from labeling obstructions
+is a natural next step.</p><h2 id="section-19">5 References</h2><ol class="scholarly-references"><li>Alikhani, Saeid, and Mohammad R. Piri. 2023. “On the Edge Chromatic
+Vertex Stability Number of Graphs.” <em>AKCE International Journal of
+Graphs and Combinatorics</em> 20 (1): 29–34.
+https://doi.org/10.1080/09728600.2022.2149367.</li><li>Gallian, Joseph A. 1998. “Graph Labeling.” <em>The Electronic Journal
+of Combinatorics</em>, Dynamic Survey DS6. Current version October 30,
+2025. https://doi.org/10.37236/27.</li><li>Hagberg, Aric A., Daniel A. Schult, and Pieter J. Swart. 2008.
+“Exploring Network Structure, Dynamics, and Function Using NetworkX.” In
+<em>Proceedings of the 7th Python in Science Conference</em>, 11–15.</li><li>Rao, Suryaprakash Nagoji. 2020. “Graceful and Prime Labelings:
+Algorithms, Embeddings and Conjectures.” arXiv:2006.03801.</li><li>Read, Ronald C., and Robin J. Wilson. 1998. <em>An Atlas of
+Graphs</em>. Oxford: Clarendon Press.</li><li>Rosa, Alexander. 1967. “On Certain Valuations of the Vertices of a
+Graph.” In <em>Theory of Graphs, International Symposium, Rome, July
+1966</em>, 349–355. Paris: Dunod; New York: Gordon and Breach.</li><li>Seoud, M. A., and R. J. Wilson. 1993. “Some Disgraceful Graphs.”
+<em>International Journal of Mathematical Education in Science and
+Technology</em> 24 (3): 443–446.
+https://doi.org/10.1080/0020739930240314.</li><li>Vietri, Andrea. 2019. “On the Graceful Polynomials of a Graph.”
+<em>Australasian Journal of Combinatorics</em> 73 (2): 261–273.</li><li>West, Douglas B. 2001. <em>Introduction to Graph Theory</em>. 2nd ed.
+Upper Saddle River, NJ: Prentice Hall.</li></ol></div><section class="paper-cite"><h2>How to cite</h2><p>Mainit, P. N. G., &amp; Gicale, A. K. L. (2026). Relative graceful-stability of caterpillars and cycles. <i>Tanglaw: Philippine Journal of Student and Teacher Research, 1</i>, Article 0006. <a href="https://padadanhs.github.io/tanglaw/articles/volume-1/relative-graceful-stability/">https://padadanhs.github.io/tanglaw/articles/volume-1/relative-graceful-stability/</a></p></section></article></main><footer class="journal-footer" id="footer"><div class="container footer-columns"><section><h2>Publisher</h2><p><a href="https://padadanhs.github.io/">Padada National High School</a><br/>Northern Paligue, Padada<br/>Davao del Sur 8007, Philippines</p><p><a href="mailto:samueljohn.parreno@deped.gov.ph">samueljohn.parreno@deped.gov.ph</a></p></section><section><h2>Journal</h2><ul><li><a href="/tanglaw/about/">About the Journal</a></li><li><a href="/tanglaw/editorial-board/">Editorial Board</a></li><li><a href="/tanglaw/archive/">Archives</a></li><li><a href="/tanglaw/for-authors/">Author Guidelines</a></li></ul></section><section><h2>Information</h2><ul><li><a href="/tanglaw/for-readers/">For Readers</a></li><li><a href="/tanglaw/for-librarians/">For Librarians</a></li><li><a href="/tanglaw/ethics-policy/">Publication Ethics</a></li><li><a href="/tanglaw/privacy-statement/">Privacy Statement</a></li></ul></section></div><div class="container footer-small">© 2026 Tanglaw. All articles are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>.</div></footer></body></html>

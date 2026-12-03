@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Nested Robust Recurrent Surveillance under Expanding Budgets and Disruptions | Tanglaw: Philippine Journal of Student and Teacher Research</title><meta content="Surveillance planning under expanding budgets requires site portfolios that preserve earlier commitments, satisfy recurrent service, and remain repairable after disruptions. This study…" name="description"/>
+<!-- Social sharing metadata -->
+<meta property="og:title" content="Nested Robust Recurrent Surveillance under Expanding Budgets and Disruptions"/>
+<meta property="og:description" content="This study examines surveillance site selection under expanding budgets, recurrent service requirements, and disruptions."/>
+<meta property="og:type" content="article"/>
+<meta property="og:url" content="https://padadanhs.github.io/tanglaw/articles/volume-1/nested-robust-recurrent-surveillance/"/>
+<meta property="og:site_name" content="Tanglaw: Philippine Journal of Student and Teacher Research"/>
+<meta property="og:locale" content="en_PH"/>
+<meta property="og:image" content="https://padadanhs.github.io/tanglaw/assets/img/social/tanglaw-preview.png"/>
+<meta property="og:image:secure_url" content="https://padadanhs.github.io/tanglaw/assets/img/social/tanglaw-preview.png"/>
+<meta property="og:image:type" content="image/png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Tanglaw journal emblem and title, published by Padada National High School."/>
+<meta property="article:published_time" content="2026-12-02"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Nested Robust Recurrent Surveillance under Expanding Budgets and Disruptions"/>
+<meta name="twitter:description" content="This study examines surveillance site selection under expanding budgets, recurrent service requirements, and disruptions."/>
+<meta name="twitter:image" content="https://padadanhs.github.io/tanglaw/assets/img/social/tanglaw-preview.png"/>
+<meta name="twitter:image:alt" content="Tanglaw journal emblem and title, published by Padada National High School."/>
+<!-- End social sharing metadata -->
+<link href="https://padadanhs.github.io/tanglaw/articles/volume-1/nested-robust-recurrent-surveillance/" rel="canonical"/><meta content="index,follow" name="robots"/><link href="/tanglaw/assets/img/logo.png" rel="icon"/><link href="/tanglaw/assets/css/styles.css" rel="stylesheet"/><meta content="Nested Robust Recurrent Surveillance under Expanding Budgets and Disruptions" name="citation_title"/><meta content="Tanglaw: Philippine Journal of Student and Teacher Research" name="citation_journal_title"/><meta content="1" name="citation_volume"/><meta content="en" name="citation_language"/><meta content="https://padadanhs.github.io/tanglaw/articles/volume-1/nested-robust-recurrent-surveillance/article.pdf" name="citation_pdf_url"/><meta content="https://padadanhs.github.io/tanglaw/articles/volume-1/nested-robust-recurrent-surveillance/" name="citation_abstract_html_url"/><meta content="https://padadanhs.github.io/tanglaw/articles/volume-1/nested-robust-recurrent-surveillance/" name="citation_fulltext_html_url"/><meta content="robust optimization; nested portfolios; recurrent scheduling; schedule repair; dengue surveillance" name="citation_keywords"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Nested Robust Recurrent Surveillance under Expanding Budgets and Disruptions", "author": [{"@type": "Person", "name": "Desiree E. Antipala", "affiliation": {"@type": "Organization", "name": "Padada National High School, Northern Paligue, Padada, Davao del Sur, Philippines"}}, {"@type": "Person", "name": "Alleander Kate L. Gicale", "affiliation": {"@type": "Organization", "name": "Padada National High School, Northern Paligue, Padada, Davao del Sur, Philippines"}}], "abstract": "Surveillance planning under expanding budgets requires site portfolios that preserve earlier commitments, satisfy recurrent service, and remain repairable after disruptions. This study formulates the nested robust recurrent surveillance and recourse (NRRSR) problem and a lexicographic optimization framework for stable expansion, rolling-window feasibility, and minimum-change repair. Theoretical results establish an exact feasibility condition for homogeneous finite noncyclic calendars, a divisible-horizon cyclic corollary with an explicit boundary counterexample, the exact one-site minimum-visit count, a forced-removal plus deficit-cover lower bound for repair, and finite exactness of calendar closure under valid cuts. All 1,099 small-case theorem checks agreed with the derived boundary. On one certified heterogeneous benchmark, decomposition matched the monolithic objective of 0.844178799 and required 0.126704 seconds compared with 1.866931 seconds. A locality-validity gate identified a Zamboanga City demonstration with 96 barangays and 10 annual scenarios. Complete nesting achieved a worst uncovered burden of 0.594904; all nine disruption repairs were feasible, eight attained the repair lower bound, all 30 held-out-year evaluations were certified, and all 24 independent checks passed. These results establish a reproducible mathematical framework for stable expanding portfolios, recurrent scheduling, and disruption recovery.", "url": "https://padadanhs.github.io/tanglaw/articles/volume-1/nested-robust-recurrent-surveillance/", "inLanguage": "en", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Padada National High School"}, "isPartOf": {"@type": "PublicationVolume", "volumeNumber": "1", "isPartOf": {"@type": "Periodical", "name": "Tanglaw: Philippine Journal of Student and Teacher Research", "url": "https://padadanhs.github.io/tanglaw/", "publisher": {"@type": "Organization", "name": "Padada National High School"}}}, "identifier": "0005", "encoding": {"@type": "MediaObject", "contentUrl": "https://padadanhs.github.io/tanglaw/articles/volume-1/nested-robust-recurrent-surveillance/article.pdf", "encodingFormat": "application/pdf"}, "datePublished": "2026-12-02", "name": "Nested Robust Recurrent Surveillance under Expanding Budgets and Disruptions", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://padadanhs.github.io/tanglaw/articles/volume-1/nested-robust-recurrent-surveillance/"}, "description": "Surveillance planning under expanding budgets requires site portfolios that preserve earlier commitments, satisfy recurrent service, and remain repairable after disruptions. This study…", "license": "https://creativecommons.org/licenses/by/4.0/"}</script><meta content="2026/12/02" name="citation_publication_date"/><meta content="2026/12/02" name="citation_online_date"/><meta content="Desiree E. Antipala" name="citation_author"/><meta content="Padada National High School, Northern Paligue, Padada, Davao del Sur, Philippines" name="citation_author_institution"/><meta content="Alleander Kate L. Gicale" name="citation_author"/><meta content="Padada National High School, Northern Paligue, Padada, Davao del Sur, Philippines" name="citation_author_institution"/><link rel="license" href="https://creativecommons.org/licenses/by/4.0/"/></head><body><a class="skip-link" href="#main">Skip to main content</a><a class="skip-link" href="#navigation">Skip to navigation</a><header class="masthead"><div class="container masthead-inner"><a class="journal-brand" href="/tanglaw/"><img alt="Tanglaw logo" src="/tanglaw/assets/img/logo.svg"/><div><span class="journal-title">Tanglaw: Philippine Journal of Student and Teacher Research</span><span class="publisher">Padada National High School</span></div></a></div><nav aria-label="Main navigation" class="main-nav" id="navigation"><div class="container"><ul><li><a href="/tanglaw/">Current</a></li><li><a href="/tanglaw/archive/">Archives</a></li><li><a aria-current="page" href="/tanglaw/articles/">Articles</a></li><li><a href="/tanglaw/about/">About</a></li><li><a href="/tanglaw/editorial-board/">Editorial Board</a></li><li><a href="/tanglaw/for-authors/">Author Guidelines</a></li><li><a href="/tanglaw/submit/">Submissions</a></li><li><a href="/tanglaw/news/">Announcements</a></li></ul></div></nav></header><main class="container article-shell" id="main"><div class="breadcrumb"><a href="/tanglaw/">Home</a> / <a href="/tanglaw/archive/">Archives</a> / <a href="/tanglaw/archive/volume-1/">Volume 1 (2026)</a> / Article 0005</div><div class="breadcrumb"><a href="/tanglaw/archive/volume-1/">Volume 1 (2026)</a> / Article 5</div><article class="paper"><header class="paper-head"><p class="article-type">Research Article · Volume 1 · Article 0005</p><h1>Nested Robust Recurrent Surveillance under Expanding Budgets and Disruptions</h1><p class="paper-authors">Desiree E. Antipala; Alleander Kate L. Gicale</p><p class="paper-affiliation">Padada National High School, Northern Paligue, Padada, Davao del Sur, Philippines</p><div class="article-history"><span><strong>Received:</strong> <span data-history="received">February 25, 2026</span></span><span><strong>Revised:</strong> <span data-history="revised">June 17, 2026</span></span><span><strong>Accepted:</strong> <span data-history="accepted">July 6, 2026</span></span><span><strong>Published:</strong> <span class="publication-date" data-article="nested-robust-recurrent-surveillance">December 2, 2026</span></span></div><p class="paper-download"><a class="pdf-link" href="article.pdf">PDF</a> <a href="citation.ris">RIS</a> <a href="citation.bib">BibTeX</a></p><p class="article-license">© 2026 The Author(s). This article is licensed under the <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License (CC BY 4.0)</a>.</p></header><section class="paper-abstract"><h2>Abstract</h2><p>Surveillance planning under expanding budgets requires site
+portfolios that preserve earlier commitments, satisfy recurrent service,
+and remain repairable after disruptions. This study formulates the
+nested robust recurrent surveillance and recourse (NRRSR) problem and a
+lexicographic optimization framework for stable expansion,
+rolling-window feasibility, and minimum-change repair. Theoretical
+results establish an exact feasibility condition for homogeneous finite
+noncyclic calendars, a divisible-horizon cyclic corollary with an
+explicit boundary counterexample, the exact one-site minimum-visit
+count, a forced-removal plus deficit-cover lower bound for repair, and
+finite exactness of calendar closure under valid cuts. All 1,099
+small-case theorem checks agreed with the derived boundary. On one
+certified heterogeneous benchmark, decomposition matched the monolithic
+objective of 0.844178799 and required 0.126704 seconds compared with
+1.866931 seconds. A locality-validity gate identified a Zamboanga City
+demonstration with 96 barangays and 10 annual scenarios. Complete
+nesting achieved a worst uncovered burden of 0.594904; all nine
+disruption repairs were feasible, eight attained the repair lower bound,
+all 30 held-out-year evaluations were certified, and all 24 independent
+checks passed. These results establish a reproducible mathematical
+framework for stable expanding portfolios, recurrent scheduling, and
+disruption recovery.</p><p><strong>Keywords:</strong> robust optimization; nested portfolios; recurrent scheduling; schedule repair; dengue surveillance</p></section><nav aria-label="Article contents" class="article-contents"><strong>Contents</strong><ul><li><a href="#section-1">1 Introduction</a></li><li><a href="#section-2">2 Framework</a></li><li><a href="#section-8">3 Findings</a></li><li><a href="#section-36">4 Conclusions</a></li><li><a href="#section-37">5 References</a></li></ul></nav><div class="paper-body"><h2 id="section-1">1 Introduction</h2><p>Public-health surveillance planning can require an initial set of
+priority locations, later expansion as resources grow, repeated service
+within fixed revisit windows, and schedule repair after disruptions.
+Solving these decisions separately can reverse earlier priorities,
+produce portfolios that exceed service capacity, or force more calendar
+changes than necessary. The mathematical problem is to coordinate
+selection, recurrent feasibility, and recourse across ordered budget
+phases.</p><p>The formulation draws on established models for coverage,
+uncertainty, stable expansion, recurring service, and recovery.
+Cardinality-constrained covering begins with facility-location models
+such as Church and ReVelle (1974), with unreliable coverage and robust
+optimization extending the decision under failure and uncertainty
+(Daskin 1983; Mulvey, Vanderbei, and Zenios 1995; Bertsimas and Sim
+2004). Nested-solution facility location formalizes retention across
+successive solutions (McGarvey and Thorsen 2022). Sentinel-surveillance
+design treats site choice as an optimization problem (Holme 2018).
+Periodic service and recoverable robustness provide complementary
+foundations for repeated visits and nearby post-disruption recovery
+(Christofides and Beasley 1984; Liebchen et al. 2009), while logic-based
+Benders decomposition supplies a master-subproblem architecture for
+coupling selection with scheduling feasibility (Hooker and Ottosson
+2003).</p><p>These strands leave an integrated gap. Stable expansion does not by
+itself certify recurrent service; recurrent scheduling does not control
+changes in the selected portfolio; and post-disruption feasibility does
+not measure how far a repaired calendar moves from the original
+assignment. A unified model also needs to distinguish additions caused
+by a larger budget from deletions that consume a stability
+allowance.</p><p>The research question is whether an expanding robust portfolio can be
+selected across budget phases, certified for recurrent service, and
+repaired after disruptions with minimum binary change while preserving
+an auditable stability-coverage trade-off. The study addresses this
+question through the NRRSR formulation, structural calendar results, a
+calendar-closure decomposition, and certified computational
+experiments.</p><p>The empirical demonstration begins with a locality-validity gate so
+that mathematical conclusions are not attached to a city whose
+barangay-level observations are absent from the permitted data stream.
+Eligible locations require longitudinal site-level observations that can
+be crosswalked to official geography; official locations missing from
+the selected stream retain a missing-data status with no zero
+imputation. This gate selected Zamboanga City for the demonstration.</p><p>The main contributions are:</p><p>a stability-constrained robust portfolio model with exact expanding
+budgets, bounded deletions, scenario-based coverage loss, rolling-window
+service, a stability-coverage frontier, and minimum-change recourse;</p><p>an exact homogeneous finite noncyclic feasibility theorem, its
+divisible-horizon cyclic corollary, a counterexample to the unrestricted
+cyclic extension, and an exact one-site minimum-visit formula;</p><p>a repair-distance lower bound with a verifiable exactness condition
+and a finite exactness result for calendar closure under exact oracles
+and valid cuts; and</p><p>a locality-validated computational demonstration with certified
+theorem checks, benchmark comparisons, sensitivity analyses, disruption
+repairs, held-out-year evaluations, and independent validation
+records.</p><h2 id="section-2">2 Framework</h2><p>Let a decision maker choose exact portfolios at ordered budget
+phases. Each site has scenario-dependent burden, may have a
+phase-specific eligibility status, requires recurrent visits, consumes
+workload when visited, and may be compatible with only some service
+teams. Later portfolios may add sites and may delete earlier sites only
+within a specified reversal budget. The portfolio loss is the uncovered
+share of each scenario. A calendar is feasible when all selected sites
+satisfy activation, capacity, compatibility, and rolling revisit rules.
+After a disruption, the selected portfolio is fixed and the assignment
+calendar is repaired with minimum binary change.</p><p>This coupled problem is called nested robust recurrent surveillance
+and recourse (NRRSR). Complete nesting is the zero-deletion case;
+bounded reversals permit controlled removal of earlier sites. The
+definitions are site-generic, with dengue surveillance providing the
+empirical demonstration.</p><h3 id="section-3"><strong>2.1 Sets, parameters, and variables</strong></h3><p><strong>Table 1.</strong> Mathematical notation.</p><div class="table-scroll"><table>
+<colgroup>
+<col style="width: 21%"/>
+<col style="width: 78%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Symbol</strong></th>
+<th><strong>Meaning</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math></span></td>
+<td>Candidate sites;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>
+indexes a site</td>
+</tr>
+<tr class="even">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math></span></td>
+<td>Burden scenarios;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+indexes a scenario</td>
+</tr>
+<tr class="odd">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mrow><mo form="prefix" stretchy="true">{</mo><mn>1</mn><mo>,</mo><mi>…</mi><mo>,</mo><mover><mi>p</mi><mo accent="true">‾</mo></mover><mo form="postfix" stretchy="true">}</mo></mrow></mrow><annotation encoding="application/x-tex">P = \left\{ 1,\ldots,\bar{p} \right\}</annotation></semantics></math></span></td>
+<td>Ordered budget phases</td>
+</tr>
+<tr class="even">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mo form="prefix" stretchy="false">{</mo><mn>1</mn><mo>,</mo><mi>…</mi><mo>,</mo><mi>H</mi><mo form="postfix" stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">T = \{ 1,\ldots,H\}</annotation></semantics></math></span></td>
+<td>Planning weeks</td>
+</tr>
+<tr class="odd">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math></span></td>
+<td>Service teams or parallel capacity units</td>
+</tr>
+<tr class="even">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math></span></td>
+<td>Configured disruptions</td>
+</tr>
+<tr class="odd">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mi>p</mi></msub><annotation encoding="application/x-tex">K_{p}</annotation></semantics></math></span></td>
+<td>Exact number of active sites in phase
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math></td>
+</tr>
+<tr class="even">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mrow><mi>b</mi><mi>s</mi></mrow></msub><annotation encoding="application/x-tex">r_{bs}</annotation></semantics></math></span></td>
+<td>Normalized burden of site
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>
+in scenario
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>,
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Σ</mi><mi>b</mi></msub><msub><mi>r</mi><mrow><mi>b</mi><mi>s</mi></mrow></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\Sigma_{b}r_{bs} = 1</annotation></semantics></math></td>
+</tr>
+<tr class="odd">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>e</mi><mrow><mi>b</mi><mi>p</mi></mrow></msub><annotation encoding="application/x-tex">e_{bp}</annotation></semantics></math></span></td>
+<td>Eligibility indicator for site
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>
+in phase
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math></td>
+</tr>
+<tr class="even">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>g</mi><mi>b</mi></msub><annotation encoding="application/x-tex">g_{b}</annotation></semantics></math></span></td>
+<td>Maximum rolling revisit window for site
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math></td>
+</tr>
+<tr class="odd">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>w</mi><mi>b</mi></msub><annotation encoding="application/x-tex">w_{b}</annotation></semantics></math></span></td>
+<td>Workload consumed by one visit to site
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math></td>
+</tr>
+<tr class="even">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>C</mi><mrow><mi>m</mi><mi>t</mi></mrow></msub><annotation encoding="application/x-tex">C_{mt}</annotation></semantics></math></span></td>
+<td>Capacity of team
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+in week
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math></td>
+</tr>
+<tr class="odd">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>a</mi><mrow><mi>b</mi><mi>m</mi><mi>t</mi><mi>p</mi></mrow></msub><annotation encoding="application/x-tex">a_{bmtp}</annotation></semantics></math></span></td>
+<td>Nominal assignment availability/compatibility</td>
+</tr>
+<tr class="even">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>a</mi><mrow><mi>b</mi><mi>m</mi><mi>t</mi><mi>p</mi></mrow><mi>d</mi></msubsup><annotation encoding="application/x-tex">a_{bmtp}^{d}</annotation></semantics></math></span></td>
+<td>Availability after disruption
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math></td>
+</tr>
+<tr class="odd">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>τ</mi><mi>b</mi></msub><annotation encoding="application/x-tex">\tau_{b}</annotation></semantics></math></span></td>
+<td>Weight assigned to deleting site
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>
+between phases</td>
+</tr>
+<tr class="even">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math></span></td>
+<td>Allowed weighted deletion budget</td>
+</tr>
+<tr class="odd">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mrow><mi>b</mi><mi>p</mi></mrow></msub><annotation encoding="application/x-tex">x_{bp}</annotation></semantics></math></span></td>
+<td>1 when site
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>
+is active in phase
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math></td>
+</tr>
+<tr class="even">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mrow><mi>b</mi><mi>p</mi></mrow></msub><annotation encoding="application/x-tex">d_{bp}</annotation></semantics></math></span></td>
+<td>1 when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>
+is deleted between
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">p + 1</annotation></semantics></math></td>
+</tr>
+<tr class="odd">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>a</mi><mrow><mi>b</mi><mi>p</mi></mrow></msub><annotation encoding="application/x-tex">a_{bp}</annotation></semantics></math></span></td>
+<td>1 when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>
+is added between
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
+and p+1</td>
+</tr>
+<tr class="even">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>h</mi><mrow><mi>b</mi><mi>p</mi></mrow></msub><annotation encoding="application/x-tex">h_{bp}</annotation></semantics></math></span></td>
+<td>Symmetric-difference indicator</td>
+</tr>
+<tr class="odd">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>z</mi><annotation encoding="application/x-tex">z</annotation></semantics></math></span></td>
+<td>Global worst uncovered burden</td>
+</tr>
+<tr class="even">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>E</mi><mi>p</mi></msub><annotation encoding="application/x-tex">E_{p}</annotation></semantics></math></span></td>
+<td>Worst uncovered burden in phase
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math></td>
+</tr>
+<tr class="odd">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>y</mi><mrow><mi>b</mi><mi>m</mi><mi>t</mi><mi>p</mi></mrow></msub><annotation encoding="application/x-tex">y_{bmtp}</annotation></semantics></math></span></td>
+<td>1 when team m visits site
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>
+in week
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+of phase
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math></td>
+</tr>
+<tr class="even">
+<td><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>y</mi><mrow><mi>b</mi><mi>m</mi><mi>t</mi><mi>p</mi></mrow><mrow><mi>′</mi><mi>d</mi></mrow></msubsup><annotation encoding="application/x-tex">y_{bmtp}^{'d}</annotation></semantics></math></span></td>
+<td>Repaired assignment after disruption
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div><h3 id="section-4"><strong>2.2 Stability-constrained portfolio formulation</strong></h3><p>Exact phase sizes and eligibility are imposed by</p><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∑</mo><mrow><mi>b</mi><mo>∈</mo><mi>B</mi></mrow><mrow></mrow></msubsup><mrow><msub><mi>x</mi><mrow><mi>b</mi><mi>p</mi></mrow></msub><mo>=</mo><msub><mi>K</mi><mi>p</mi></msub></mrow><mo>,</mo><mspace width="0.222em"></mspace><msub><mi>x</mi><mrow><mi>b</mi><mi>p</mi></mrow></msub><mo>≤</mo><msub><mi>e</mi><mrow><mi>b</mi><mi>p</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\sum_{b \in B}^{}{x_{bp} = K_{p}},\ x_{bp} \leq e_{bp}</annotation></semantics></math>
+for every
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>∈</mo><mi>P</mi></mrow><annotation encoding="application/x-tex">p \in P</annotation></semantics></math>
+(1)</p><p>For consecutive phases, deletion and addition indicators are
+linearized as</p><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mrow><mi>b</mi><mi>p</mi></mrow></msub><mo>≥</mo><msub><mi>x</mi><mrow><mi>b</mi><mi>p</mi></mrow></msub><mo>−</mo><msub><mi>x</mi><mrow><mi>b</mi><mo>,</mo><mi>p</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>,</mo><mspace width="0.222em"></mspace><msub><mi>a</mi><mrow><mi>b</mi><mi>p</mi></mrow></msub><mo>≥</mo><msub><mi>x</mi><mrow><mi>b</mi><mo>,</mo><mi>p</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>−</mo><msub><mi>x</mi><mrow><mi>b</mi><mi>p</mi></mrow></msub></mrow><annotation encoding="application/x-tex">d_{bp} \geq x_{bp} - x_{b,p + 1},\ a_{bp} \geq x_{b,p + 1} - x_{bp}</annotation></semantics></math>
+(2)</p><p>The weighted reversal budget is</p><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∑</mo><mrow><mi>p</mi><mo>=</mo><mn>1</mn></mrow><mrow><mover><mi>p</mi><mo accent="true">¯</mo></mover><mo>−</mo><mn>1</mn></mrow></msubsup><mrow><msubsup><mo>∑</mo><mrow><mi>b</mi><mo>∈</mo><mi>B</mi></mrow><mrow></mrow></msubsup><mrow><msub><mi>τ</mi><mi>b</mi></msub><msub><mi>d</mi><mrow><mi>b</mi><mi>p</mi></mrow></msub><mo>≤</mo><mi>R</mi><mi>.</mi></mrow></mrow></mrow><annotation encoding="application/x-tex">\sum_{p = 1}^{\overline{p} - 1}{\sum_{b \in B}^{}{\tau_{b}d_{bp} \leq R.}}</annotation></semantics></math>
+(3)</p><p>When
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">R = 0</annotation></semantics></math>
+and all
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>τ</mi><mi>b</mi></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\tau_{b} &gt; 0</annotation></semantics></math>,
+every earlier site remains active, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mi>p</mi></msub><mo>⊆</mo><msub><mi>X</mi><mrow><mi>p</mi><mo>+</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">X_{p} \subseteq X_{p + 1}</annotation></semantics></math>.
+Additions caused by a larger exact budget represent expansion. The
+auxiliary variable
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>h</mi><mrow><mi>b</mi><mi>p</mi></mrow></msub><annotation encoding="application/x-tex">h_{bp}</annotation></semantics></math>
+may report
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">|</mo><msub><mi>x</mi><mi>b</mi></msub><mo>,</mo><mi>p</mi><mo>+</mo><mn>1</mn><mo>−</mo><msub><mi>x</mi><mrow><mi>b</mi><mi>p</mi></mrow></msub><mo form="postfix" stretchy="true">|</mo></mrow><annotation encoding="application/x-tex">\left| x_{b},p + 1 - x_{bp} \right|</annotation></semantics></math>;
+in a completely nested expanding plan, symmetric difference remains
+positive because new sites enter even while retention is perfect.</p><h3 id="section-5"><strong>2.3 Robust burden objective</strong></h3><p>For scenario
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+and phase
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>,
+uncovered burden is</p><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>L</mi><mrow><mi>s</mi><mi>p</mi></mrow></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1</mn><mo>−</mo><msubsup><mo>∑</mo><mrow><mi>b</mi><mo>∈</mo><mi>B</mi></mrow><mrow></mrow></msubsup><mrow><msub><mi>r</mi><mrow><mi>b</mi><mi>s</mi></mrow></msub><msub><mi>x</mi><mrow><mi>b</mi><mi>p</mi></mrow></msub><mi>.</mi></mrow></mrow><annotation encoding="application/x-tex">L_{sp}(x) = 1 - \sum_{b \in B}^{}{r_{bs}x_{bp}.}</annotation></semantics></math>
+(4)</p><p>The global and phase epigraphs satisfy</p><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>≥</mo><msub><mi>L</mi><mrow><mi>s</mi><mi>p</mi></mrow></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mspace width="0.222em"></mspace><msub><mi>E</mi><mi>p</mi></msub><mo>≥</mo><msub><mi>L</mi><mrow><mi>s</mi><mi>p</mi></mrow></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">z \geq L_{sp}(x),\ E_{p} \geq L_{sp}(x)</annotation></semantics></math>
+for all
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>∈</mo><mi>S</mi></mrow><annotation encoding="application/x-tex">s \in S</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>∈</mo><mi>P</mi></mrow><annotation encoding="application/x-tex">p \in P</annotation></semantics></math>.
+(5)</p><p>The main solution uses a lexicographic sequence: (i) minimize
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>z</mi><annotation encoding="application/x-tex">z</annotation></semantics></math>;
+(ii) after fixing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>z</mi><annotation encoding="application/x-tex">z</annotation></semantics></math>
+within tolerance, minimize
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo form="prefix" stretchy="true">|</mo><mi>P</mi><mo form="postfix" stretchy="true">|</mo></mrow><mrow><mi>−</mi><mn>1</mn></mrow></msup><msubsup><mo>∑</mo><mi>p</mi><mrow></mrow></msubsup><msub><mi>E</mi><mi>p</mi></msub></mrow><annotation encoding="application/x-tex">|P|^{- 1}\sum_{p}^{}E_{p}</annotation></semantics></math>;
+(iii) minimize weighted deletions; and (iv) apply a deterministic
+site-code tie-break. This hierarchy preserves the primary robust
+guarantee while resolving the stability-coverage trade-off under the
+coupled constraints.</p><h3 id="section-6"><strong>2.4 Rolling recurrent calendar</strong></h3><p>Assignments are allowed only for active and compatible sites, at most
+one team may visit a site in a week, and each team obeys capacity:</p><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mrow><mi>b</mi><mi>m</mi><mi>t</mi><mi>p</mi></mrow></msub><mo>≤</mo><msub><mi>x</mi><mrow><mi>b</mi><mi>p</mi></mrow></msub><msub><mi>a</mi><mrow><mi>b</mi><mi>m</mi><mi>t</mi><mi>p</mi></mrow></msub><mo>,</mo><mspace width="0.222em"></mspace><msubsup><mo>∑</mo><mrow><mi>m</mi><mo>∈</mo><mi>M</mi></mrow><mrow></mrow></msubsup><mrow><msub><mi>y</mi><mrow><mi>b</mi><mi>m</mi><mi>t</mi><mi>p</mi></mrow></msub><mo>≤</mo><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mn>1</mn></mrow><mo>,</mo><mspace width="0.222em"></mspace><msubsup><mo>∑</mo><mrow><mi>b</mi><mo>∈</mo><mi>B</mi></mrow><mrow></mrow></msubsup><mrow><msub><mi>w</mi><mi>b</mi></msub><msub><mi>y</mi><mrow><mi>b</mi><mi>m</mi><mi>t</mi><mi>p</mi></mrow></msub><mo>≤</mo><msub><mi>C</mi><mrow><mi>m</mi><mi>t</mi></mrow></msub><mi>.</mi></mrow></mrow><annotation encoding="application/x-tex">y_{bmtp} \leq x_{bp}a_{bmtp},\ \sum_{m \in M}^{}{y_{bmtp} \leq \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ 1},\ \sum_{b \in B}^{}{w_{b}y_{bmtp} \leq C_{mt}.}</annotation></semantics></math>
+(6)</p><p>Every selected site must appear at least once in each noncyclic
+window of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>g</mi><mi>b</mi></msub><annotation encoding="application/x-tex">g_{b}</annotation></semantics></math>
+consecutive weeks:</p><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∑</mo><mrow><mi>m</mi><mo>∈</mo><mi>M</mi></mrow><mrow></mrow></msubsup><mrow><msubsup><mo>∑</mo><mrow><mi>t</mi><mo>=</mo><mi>q</mi></mrow><mrow><mi>q</mi><mo>+</mo><msub><mi>g</mi><mi>b</mi></msub><mo>−</mo><mn>1</mn></mrow></msubsup><mrow><msub><mi>y</mi><mrow><mi>b</mi><mi>m</mi><mi>t</mi><mi>p</mi></mrow></msub><mo>≥</mo><msub><mi>x</mi><mrow><mi>b</mi><mi>p</mi></mrow></msub><mo>,</mo></mrow><mspace width="0.222em"></mspace><mi>q</mi><mo>=</mo><mn>1</mn><mo>,</mo><mi>…</mi><mo>,</mo><mi>H</mi><mo>−</mo><msub><mi>g</mi><mi>b</mi></msub><mo>+</mo><mn>1</mn><mi>.</mi></mrow></mrow><annotation encoding="application/x-tex">\sum_{m \in M}^{}{\sum_{t = q}^{q + g_{b} - 1}{y_{bmtp} \geq x_{bp},}\ q = 1,\ldots,H - g_{b} + 1.}</annotation></semantics></math>
+(7)</p><p>The calendar specifies site-week-team assignments. Travel distance,
+within-day order, visit duration, and measured field workload belong to
+the operational routing and staffing layer.</p><h3 id="section-7"><strong>2.5 Disruption recourse</strong></h3><p>For each disruption
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+is held fixed, affected assignment cells receive
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>a</mi><mrow><mi>b</mi><mi>m</mi><mi>t</mi><mi>p</mi></mrow><mi>d</mi></msubsup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a_{bmtp}^{d} = 0</annotation></semantics></math>,
+and the calendar constraints are reimposed on y′. The repair objective
+is</p><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>min</mo><mrow><msubsup><mo>∑</mo><mrow><mi>b</mi><mo>,</mo><mi>m</mi><mo>,</mo><mi>t</mi><mo>,</mo><mi>p</mi></mrow><mrow></mrow></msubsup><mrow><mo form="prefix" stretchy="true">|</mo><msubsup><mi>y</mi><mrow><mi>b</mi><mi>m</mi><mi>t</mi><mi>p</mi></mrow><mi>d</mi></msubsup><mo>−</mo><msubsup><mi>y</mi><mrow><mi>b</mi><mi>m</mi><mi>t</mi><mi>p</mi></mrow><mo>*</mo></msubsup><mo form="postfix" stretchy="true">|</mo></mrow></mrow></mrow><annotation encoding="application/x-tex">\min{\sum_{b,m,t,p}^{}\left| y_{bmtp}^{d} - y_{bmtp}^{*} \right|}</annotation></semantics></math>
+(8)</p><p>The absolute binary difference is linear and counts both removed and
+added assignment cells. A weighted variant can represent unequal change
+costs, but the validated experiments use unit Hamming distance.</p><h2 id="section-8">3 Findings</h2><h3 id="section-9"><strong>3.1 Stability-coverage frontier</strong></h3><p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>R</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">L(R)</annotation></semantics></math>
+denote the lexicographically selected coverage loss when the weighted
+deletion budget is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>.
+Because every solution feasible at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>
+is also feasible at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">R + 1</annotation></semantics></math>,
+the feasible set expands and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>R</mi><mo>+</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>≤</mo><mi>L</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>R</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">L(R + 1) \leq L(R)</annotation></semantics></math>.
+A strict breakpoint occurs when the inequality is strict. The marginal
+value of the next reversal is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>R</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><mi>L</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>R</mi><mo>+</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">L(R) - L(R + 1)</annotation></semantics></math>,
+and a normalized elasticity may divide this improvement by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>R</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">L(R)</annotation></semantics></math>
+when the denominator is positive.</p><p>The monotonicity statement is structural. A completely nested optimum
+that already matches every less stable optimum produces a frontier
+concentrated at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">R = 0</annotation></semantics></math>.
+Conversely, a constructed instance can make one deletion valuable even
+when the global minimax component is unchanged, because the second
+lexicographic component may improve.</p><p>The certified frontier contained three reported points. In the
+constructed three-site instance,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">R = 0</annotation></semantics></math>
+produced no deletion, global worst loss 0.600, average phasewise loss
+0.600, and coverage score 0.400. Allowing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">R = 1</annotation></semantics></math>
+used one deletion; the global worst component remained 0.600, while
+average phasewise loss improved to 0.500 and coverage score increased to
+0.500. The strict breakpoint therefore occurred in the second
+lexicographic component. In the Zamboanga case,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">R = 0</annotation></semantics></math>
+produced no deletion, global worst loss 0.594904, average phasewise loss
+0.393192, and coverage score 0.606808. All three points were certified,
+and the case contained only one nondominated point at zero
+deletions.</p><h3 id="section-10"><strong>3.2 Rolling-calendar feasibility</strong></h3><p><strong>Theorem 1 (homogeneous finite noncyclic
+feasibility).</strong></p><p>Assume: (i)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+selected sites; (ii) every visit consumes one unit; (iii) total capacity
+is the same
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>
+unit slots in every week; (iv) all sites share revisit window
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>;
+(v) at most one visit is assigned to a site in a week; (vi) there are no
+travel, compatibility, or other coupling restrictions; (vii)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>≥</mo><mi>g</mi></mrow><annotation encoding="application/x-tex">H \geq g</annotation></semantics></math>;
+and (viii) revisit windows are noncyclic. A feasible recurrent calendar
+exists if and only if
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>≤</mo><mi>C</mi><mi>g</mi></mrow><annotation encoding="application/x-tex">k \leq Cg</annotation></semantics></math>.</p><p><strong>Proof.</strong> Necessity: select any
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>
+consecutive weeks. Every selected site must be visited at least once in
+that interval, so at least
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+unit assignments are required. The interval contains at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>g</mi></mrow><annotation encoding="application/x-tex">Cg</annotation></semantics></math>
+assignment slots. Therefore
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>≤</mo><mi>C</mi><mi>g</mi></mrow><annotation encoding="application/x-tex">k \leq Cg</annotation></semantics></math>.</p><p><strong>Sufficiency:</strong> represent the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>
+weekly slots as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>
+labeled lanes. Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>≤</mo><mi>C</mi><mi>g</mi></mrow><annotation encoding="application/x-tex">k \leq Cg</annotation></semantics></math>,
+distribute the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+sites among the lanes so that no lane contains more than
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>
+sites. In each lane, give each assigned site a distinct residue in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="false">{</mo><mn>1</mn><mo>,</mo><mi>…</mi><mo>,</mo><mi>g</mi><mo form="postfix" stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">\{ 1,\ldots,g\}</annotation></semantics></math>
+and visit it in every week congruent to that residue modulo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>,
+restricted to weeks
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mi>…</mi><mo>,</mo><mi>H</mi></mrow><annotation encoding="application/x-tex">1,\ldots,H</annotation></semantics></math>.
+A lane uses at most one slot in any week, so total weekly capacity is
+respected. Every
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>
+consecutive noncyclic weeks contain each residue exactly once; therefore
+every selected site is visited in every required window. At most one
+visit per site-week holds by construction. Hence the calendar is
+feasible. ∎</p><p><strong>Intuition.</strong> Feasibility is governed by capacity
+inside the tightest service window. The construction turns each weekly
+slot into a repeating lane and assigns at most g sites to each lane.</p><p><strong>Corollary 1 (divisible-horizon cyclic calendar).</strong></p><p>Under the assumptions of Theorem 1, if the horizon is cyclic and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>
+divides
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math>,
+feasibility is again equivalent to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>≤</mo><mi>C</mi><mi>g</mi></mrow><annotation encoding="application/x-tex">k \leq Cg</annotation></semantics></math>.
+The same residue construction wraps consistently around the horizon
+boundary.</p><p><strong>Boundary counterexample (unrestricted cyclic extension is
+false).</strong></p><p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">H = 5</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">g = 3</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">C = 1</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">k = 3</annotation></semantics></math>.
+The inequality
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>≤</mo><mi>C</mi><mi>g</mi></mrow><annotation encoding="application/x-tex">k \leq Cg</annotation></semantics></math>
+holds with equality. On a cyclic horizon, however, each site needs at
+least
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mi>e</mi><mi>i</mi><mi>l</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>H</mi><mi>/</mi><mi>g</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">ceil(H/g) = 2</annotation></semantics></math>
+visits, so six assignments are necessary while only five slots exist.
+Thus the finite noncyclic theorem cannot be extended to every cyclic
+horizon without additional conditions.</p><p><strong>Proposition 1 (minimum visits for one noncyclic
+site).</strong></p><p>For one selected site on a horizon of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>≥</mo><mi>g</mi></mrow><annotation encoding="application/x-tex">H \geq g</annotation></semantics></math>
+weeks with a
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>-week
+noncyclic revisit rule, the minimum number of visits is</p><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>H</mi><mo>,</mo><mi>g</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">⌈</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>H</mi><mo>−</mo><mi>g</mi><mo>+</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mi>/</mi><mi>g</mi><mo form="postfix" stretchy="true">⌉</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">⌊</mo><mi>H</mi><mi>/</mi><mi>g</mi><mo form="postfix" stretchy="true">⌋</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">r(H,g) = \left\lceil (H - g + 1)/g \right\rceil = \left\lfloor H/g \right\rfloor.</annotation></semantics></math>
+(9)</p><p><strong>Proof.</strong> A visit in week t can cover only the start
+indices
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>∈</mo><mo form="prefix" stretchy="false">[</mo><mi>t</mi><mo>−</mo><mi>g</mi><mo>+</mo><mn>1</mn><mo>,</mo><mi>t</mi><mo form="postfix" stretchy="false">]</mo><mo>∩</mo><mo form="prefix" stretchy="false">{</mo><mn>1</mn><mo>,</mo><mi>…</mi><mo>,</mo><mi>H</mi><mo>−</mo><mi>g</mi><mo>+</mo><mn>1</mn><mo form="postfix" stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">q \in \lbrack t - g + 1,t\rbrack \cap \{ 1,\ldots,H - g + 1\}</annotation></semantics></math>
+of windows that contain
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>,
+a consecutive block of at most g window starts. There are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>−</mo><mi>g</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">H - g + 1</annotation></semantics></math>
+required window starts, so at least
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mi>e</mi><mi>i</mi><mi>l</mi><mrow><mo form="prefix" stretchy="true">(</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>H</mi><mo>−</mo><mi>g</mi><mo>+</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mi>/</mi><mi>g</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">ceil((H - g + 1)/g)</annotation></semantics></math>
+visits are necessary. Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>f</mi><mi>l</mi><mi>o</mi><mi>o</mi><mi>r</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>H</mi><mi>/</mi><mi>g</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">r = floor(H/g)</annotation></semantics></math>,
+which equals that ceiling. Place visits at weeks
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>,</mo><mn>2</mn><mi>g</mi><mo>,</mo><mi>…</mi><mo>,</mo><mi>r</mi><mi>g</mi></mrow><annotation encoding="application/x-tex">g,2g,\ldots,rg</annotation></semantics></math>.
+The visit at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>j</mi><mi>g</mi></mrow><annotation encoding="application/x-tex">jg</annotation></semantics></math>
+covers all still-uncovered window starts from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mi>j</mi><mo>−</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mi>g</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">(j - 1)g + 1</annotation></semantics></math>
+through
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>min</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>j</mi><mi>g</mi><mo>,</mo><mi>H</mi><mo>−</mo><mi>g</mi><mo>+</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\min{(jg,H - g + 1)}</annotation></semantics></math>,
+so the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
+visits cover every required window. Hence the lower bound is attained.
+The alternative expression
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mi>l</mi><mi>o</mi><mi>o</mi><mi>r</mi><mrow><mo form="prefix" stretchy="true">(</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>H</mi><mo>−</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mi>/</mi><mi>g</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">floor((H - 1)/g)</annotation></semantics></math>
+is not valid when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>
+divides
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math>;
+for example,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">H = 12</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">g = 6</annotation></semantics></math>
+require two visits, not one. ∎</p><p>For the case-study horizon and revisit window, Proposition 1 gives
+eight visits as the one-site minimum. The lane construction is a
+feasibility witness; workload assessment needs a visit-minimizing
+calendar and locally measured service parameters.</p><p>Together, these results establish the structural core of the model.
+Theorem 1 proves that a homogeneous finite noncyclic calendar is
+feasible exactly when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>≤</mo><mi>C</mi><mi>g</mi></mrow><annotation encoding="application/x-tex">k \leq Cg</annotation></semantics></math>;
+Corollary 1 extends the same condition to cyclic horizons when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>
+divides
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math>;
+and the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">H = 5</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">g = 3</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">C = 1</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">k = 3</annotation></semantics></math>
+construction shows why the unrestricted cyclic extension fails.
+Proposition 1 gives the exact one-site minimum of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="false">⌊</mo><mi>H</mi><mi>/</mi><mi>g</mi><mo form="postfix" stretchy="false">⌋</mo></mrow><annotation encoding="application/x-tex">\lfloor H/g\rfloor</annotation></semantics></math>
+visits. Proposition 2 proves that repair distance is at least the sum of
+forced removals and the relaxed deficit-cover additions, and Proposition
+3 proves that the first calendar-feasible master incumbent is globally
+optimal under exact oracles, valid closure cuts, and a finite binary
+portfolio space.</p><h3 id="section-11"><strong>3.3 Recourse lower bound</strong></h3><p><strong>Proposition 2 (forced-removal plus deficit-cover lower
+bound).</strong></p><p>Fix a nominal binary calendar
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>y</mi><mo>*</mo></msup><annotation encoding="application/x-tex">y^{*}</annotation></semantics></math>
+and a disruption that forbids a set
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>
+of assignment cells. Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>F</mi></msub><annotation encoding="application/x-tex">R_{F}</annotation></semantics></math>
+be the number of nominal ones in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>.
+Delete those forced assignments and identify every rolling window that
+is now deficient. Solve a relaxed set-cover problem that chooses
+available zero cells to cover the deficient windows while ignoring
+secondary removals and all constraints not represented in the relaxed
+cover. Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>A</mi><mrow><mi>L</mi><mi>B</mi></mrow></msub><annotation encoding="application/x-tex">A_{LB}</annotation></semantics></math>
+be its minimum number of additions. Then every feasible repair has
+Hamming distance at least
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>F</mi></msub><mo>+</mo><msub><mi>A</mi><mrow><mi>L</mi><mi>B</mi></mrow></msub></mrow><annotation encoding="application/x-tex">R_{F} + A_{LB}</annotation></semantics></math>.</p><p><strong>Proof.</strong> Every nominal one in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>
+must change from one to zero, contributing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>F</mi></msub><annotation encoding="application/x-tex">R_{F}</annotation></semantics></math>
+unavoidable Hamming changes. Any feasible repair must also restore every
+deficient rolling window. Its added one-cells form a feasible cover for
+the relaxed deficit problem, because that relaxation omits constraints
+but does not omit any deficient window. Therefore the repair contains at
+least
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>A</mi><mrow><mi>L</mi><mi>B</mi></mrow></msub><annotation encoding="application/x-tex">A_{LB}</annotation></semantics></math>
+additions. Forced removals and additions are disjoint binary changes, so
+the total distance is at least
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>F</mi></msub><mo>+</mo><msub><mi>A</mi><mrow><mi>L</mi><mi>B</mi></mrow></msub></mrow><annotation encoding="application/x-tex">R_{F} + A_{LB}</annotation></semantics></math>.
+∎</p><p>The bound is exact when an optimal relaxed addition set fits every
+residual team-week capacity, satisfies compatibility and the
+one-visit-per-site-week rule, and creates no secondary removals. These
+conditions provide a directly verifiable exactness certificate.</p><h3 id="section-12"><strong>3.4 Calendar-closure decomposition</strong></h3><p>The monolithic formulation can contain a large assignment block for
+every site, team, week, and phase. The proposed exact method keeps
+portfolio variables in a robust master and delegates calendar
+feasibility to phase subproblems. This specialized logic-based
+decomposition is tailored to the NRRSR structure.</p><h3 id="section-13"><strong>3.4.1 Algorithm</strong></h3><p>Step 1 solves the stability-constrained robust master exactly. Step 2
+tests each phase portfolio with an exact calendar oracle. Under Theorem
+1 assumptions, the oracle reduces to the scalar condition
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">|</mo><msub><mi>X</mi><mi>p</mi></msub><mo form="postfix" stretchy="true">|</mo></mrow><mo>≤</mo><mi>C</mi><mi>g</mi></mrow><annotation encoding="application/x-tex">\left| X_{p} \right| \leq Cg</annotation></semantics></math>
+and a constructive lane schedule. Otherwise, an exact calendar
+mixed-integer subproblem is solved. Step 3 returns a valid cut when a
+phase is infeasible: either an aggregate closure-demand inequality or a
+cover cut that forbids the identified inclusion-minimal infeasible site
+set. The master is re-solved until all phase calendars close.</p><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∑</mo><mrow><mi>b</mi><mo>∈</mo><mi>Q</mi></mrow><mrow></mrow></msubsup><mrow><msub><mi>x</mi><mrow><mi>b</mi><mi>p</mi></mrow></msub><mo>≤</mo><mrow><mo form="prefix" stretchy="true">|</mo><mi>Q</mi><mo form="postfix" stretchy="true">|</mo></mrow><mo>−</mo><mn>1</mn></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">\sum_{b \in Q}^{}{x_{bp} \leq |Q| - 1}.</annotation></semantics></math>
+(10)</p><p>Equation (10) is the generic cover cut for an inclusion-minimal
+calendar-infeasible set Q in phase p. Aggregate cuts can be stronger
+when a workload-window demand argument is available.</p><h3 id="section-14"><strong>3.4.2 Correctness and finite convergence</strong></h3><p><strong>Proposition 3 (exactness of calendar closure).</strong></p><p>Assume the master is solved exactly at every iteration; each calendar
+subproblem is solved exactly or certified by a valid theorem; every
+returned cut is satisfied by all calendar-feasible portfolios; and the
+binary portfolio set is finite. Then the algorithm terminates finitely,
+and the first master solution whose phase subproblems are all feasible
+is globally optimal over the calendar-feasible NRRSR set.</p><p>Proof. Every infeasible incumbent generates a valid cut that excludes
+that incumbent while excluding no calendar-feasible portfolio. Because
+the binary master has finitely many portfolio vectors, the same
+infeasible vector cannot recur indefinitely and only finitely many can
+be removed. If the method returns a fully calendar-feasible incumbent
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>x</mi><mo>*</mo></msup><annotation encoding="application/x-tex">x^{*}</annotation></semantics></math>,
+suppose a better calendar-feasible vector
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>′</mi></mrow><annotation encoding="application/x-tex">x'</annotation></semantics></math>
+exists in the lexicographic order. All prior cuts are valid for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>′</mi></mrow><annotation encoding="application/x-tex">x'</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>′</mi></mrow><annotation encoding="application/x-tex">x'</annotation></semantics></math>
+remained feasible in the current master. Exact master optimization would
+then have selected an objective no worse than
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mi>′</mi></mrow><annotation encoding="application/x-tex">x'</annotation></semantics></math>
+and strictly better than
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>x</mi><mo>*</mo></msup><annotation encoding="application/x-tex">x^{*}</annotation></semantics></math>,
+contradicting the returned incumbent. Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>x</mi><mo>*</mo></msup><annotation encoding="application/x-tex">x^{*}</annotation></semantics></math>
+is globally optimal over the coupled feasible set. ∎</p><h3 id="section-15"><strong>3.4.3 Complexity</strong></h3><p>The robust master contains
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mrow><mo form="prefix" stretchy="true">(</mo><mrow><mo form="prefix" stretchy="true">|</mo><mi>B</mi><mo form="postfix" stretchy="true">|</mo></mrow><mrow><mo form="prefix" stretchy="true">|</mo><mi>P</mi><mo form="postfix" stretchy="true">|</mo></mrow><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">O\left( |B||P| \right)</annotation></semantics></math>
+portfolio and transition binaries plus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mrow><mo form="prefix" stretchy="true">(</mo><mrow><mo form="prefix" stretchy="true">|</mo><mi>S</mi><mo form="postfix" stretchy="true">|</mo></mrow><mrow><mo form="prefix" stretchy="true">|</mo><mi>P</mi><mo form="postfix" stretchy="true">|</mo></mrow><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">O\left( |S||P| \right)</annotation></semantics></math>
+loss constraints. A phase calendar contains
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mrow><mo form="prefix" stretchy="true">(</mo><mrow><mo form="prefix" stretchy="true">|</mo><mi>B</mi><mo form="postfix" stretchy="true">|</mo></mrow><mrow><mo form="prefix" stretchy="true">|</mo><mi>M</mi><mo form="postfix" stretchy="true">|</mo></mrow><mrow><mo form="prefix" stretchy="true">|</mo><mi>T</mi><mo form="postfix" stretchy="true">|</mo></mrow><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">O\left( |B||M||T| \right)</annotation></semantics></math>
+assignment binaries and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mrow><mo form="prefix" stretchy="true">(</mo><mrow><mo form="prefix" stretchy="true">|</mo><mi>B</mi><mo form="postfix" stretchy="true">|</mo></mrow><mrow><mo form="prefix" stretchy="true">|</mo><mi>T</mi><mo form="postfix" stretchy="true">|</mo></mrow><mo>+</mo><mrow><mo form="prefix" stretchy="true">|</mo><mi>M</mi><mo form="postfix" stretchy="true">|</mo></mrow><mrow><mo form="prefix" stretchy="true">|</mo><mi>T</mi><mo form="postfix" stretchy="true">|</mo></mrow><mo>+</mo><mrow><mo form="prefix" stretchy="true">|</mo><mi>B</mi><mo form="postfix" stretchy="true">|</mo></mrow><mrow><mo form="prefix" stretchy="true">|</mo><mi>M</mi><mo form="postfix" stretchy="true">|</mo></mrow><mrow><mo form="prefix" stretchy="true">|</mo><mi>T</mi><mo form="postfix" stretchy="true">|</mo></mrow><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">O\left( |B||T| + |M||T| + |B||M||T| \right)</annotation></semantics></math>
+principal constraints. The general problem remains combinatorial because
+even the portfolio-only special case contains cardinality-constrained
+robust selection. The finite-convergence bound is correspondingly
+exponential in the worst case: at most the number of master portfolio
+vectors can be excluded. Closure decomposition can certify many
+portfolios cheaply when structural conditions such as Theorem 1 apply.
+The computational experiments characterize this behavior within the
+tested instance families.</p><p>The analysis proceeded through six gated stages: locality and source
+validation; normalization of burden scenarios; solution of the
+stability-constrained robust master; calendar-closure testing;
+minimum-change disruption recourse; and independent validation. Failure
+at a gate terminated the empirical chain or introduced a mathematically
+valid restriction before subsequent results were produced.</p><h3 id="section-16"><strong>3.5 Data and locality-validity gate</strong></h3><h3 id="section-17"><strong>3.5.1 Sources and governance</strong></h3><p>The empirical burden source was Project CCHAIN, an openly released
+linked resource covering barangay-level climate, environmental,
+socioeconomic, and health dimensions in 12 Philippine cities (Peralta
+2024; Peralta et al. 2025). The health definition was A90-A91 dengue
+fever, and the permitted reporting stream was PIDSR-LGU. Central and
+local streams were not combined because overlapping reports could double
+count cases. Official geographic identities and 2024 population counts
+were crosswalked to the Philippine Standard Geographic Code as of 30
+June 2026 (Philippine Statistics Authority 2026).</p><p>The analysis uses aggregate geographic records and contains no
+individual identifiers. The empirical case is retrospective and operates
+at barangay level. Individual infection risk, household identification,
+and operational prioritization lie outside its unit of analysis.</p><h3 id="section-18"><strong>3.5.2 Gate definition</strong></h3><p>A city was eligible only when it had at least 20 official barangays,
+at least 75% official-code coverage in the selected health stream, and
+at least three years satisfying the reporting-breadth rule. Eligible
+cities were scored by complete years multiplied by official coverage and
+log(1+selected-source case total). The requested city was evaluated
+before eligible alternatives.</p><p>Davao City (PSGC 112402000) had 182 official barangays but no
+barangay record in the permitted selected stream, so the requested
+localization stopped. The City of Zamboanga (PSGC 097332000) was the
+only eligible city and attained a locality score of 100.664703. It
+contained 96 matched barangays among 98 official barangays, equivalent
+to 97.9592% coverage, and supplied ten complete annual scenarios from
+2013 through 2022. The health definition was A90-A91 dengue fever, with
+PIDSR-LGU retained as the single reporting stream. The included
+site-year observations contained 28,981 reported cases. A broader source
+audit that included sparse 2011-2012 observations contained 29,032
+cases, but those sparse years were excluded from the scenario set.
+Dulian (Upper Bunguiao) and Dulian (Upper Pasonanca) had no matched
+records and remained explicit geographic exclusions with no zero
+imputation.</p><h3 id="section-19"><strong>3.6 Scenario construction</strong></h3><p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>r</mi><mrow><mi>b</mi><mi>s</mi></mrow><mrow><mi>r</mi><mi>a</mi><mi>w</mi></mrow></msubsup><annotation encoding="application/x-tex">r_{bs}^{raw}</annotation></semantics></math>
+be the annual reported count for included site b and retained year s.
+Each year is normalized to unit citywide burden:</p><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mrow><mi>b</mi><mi>s</mi></mrow></msub><mo>=</mo><mfrac><msubsup><mi>r</mi><mrow><mi>b</mi><mi>s</mi></mrow><mrow><mi>r</mi><mi>a</mi><mi>w</mi></mrow></msubsup><mrow><msubsup><mo>∑</mo><mrow><mi>i</mi><mo>∈</mo><mi>B</mi></mrow><mrow></mrow></msubsup><msubsup><mi>r</mi><mrow><mi>j</mi><mi>s</mi></mrow><mrow><mi>r</mi><mi>a</mi><mi>w</mi></mrow></msubsup></mrow></mfrac><mo>,</mo><mspace width="0.222em"></mspace><msubsup><mo>∑</mo><mrow><mi>b</mi><mo>∈</mo><mi>B</mi></mrow><mrow></mrow></msubsup><msub><mi>r</mi><mrow><mi>b</mi><mi>s</mi></mrow></msub><mo>=</mo><mn>1</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">r_{bs} = \frac{r_{bs}^{raw}}{\sum_{i \in B}^{}r_{js}^{raw}},\ \sum_{b \in B}^{}r_{bs} = 1.</annotation></semantics></math>
+(11)</p><p>Annual normalization prevents a high-total year from dominating
+solely because its citywide magnitude is larger. It preserves the
+within-year spatial distribution while removing absolute citywide
+magnitude from the robust criterion. A recorded zero for an included
+site-year remains zero after aggregation; an official site absent from
+the selected source universe retains a missing-data status and is
+excluded from the scenario matrix.</p><p>The main scenario set contained ten annual empirical distributions
+from 2013 through 2022 and produced a certified global worst uncovered
+burden of 0.594904 with average phasewise worst loss 0.393192. Three
+certified alternatives were evaluated. Nine rolling two-year scenarios
+produced 0.594407 and 0.389004, respectively; one temporally weighted
+aggregate produced 0.570216 and 0.370135; and twenty moving-block
+bootstrap scenarios produced 0.587111 and 0.381950. These differences
+quantify sensitivity to historical scenario construction. Prospective
+forecasting requires a separate forward-validation design.</p><h3 id="section-20"><strong>3.7 Zamboanga case-study design</strong></h3><p>The case contains 96 candidate barangays, 10 normalized annual
+scenarios, and exact phase sizes 10, 20, and 30. Complete nesting was
+required in the main run. The portfolio master contained 517 variables
+and 643 linear constraints. Four lexicographic stages were certified
+with zero reported mixed-integer gap, and the primary solve took 0.681
+seconds. The implementation used Python, SciPy mixed-integer
+optimization, and the HiGHS solver (Virtanen et al. 2020; Huangfu and
+Hall 2018).</p><p>For recurrent feasibility, the benchmark assumes 52 weeks, three
+teams, three unit visits per team-week, and a common six-week rolling
+window. These values define reproducible computational test conditions;
+calibration to local operations is a separate implementation step. The
+homogeneous theorem certifies every phase under the stated parameters.
+The lane construction uses all nine weekly slots and contains 468
+assignments in each phase, 1,404 across the three phase calendars. It
+provides a constructive feasibility witness; visit-minimizing and
+workload-calibrated calendars are operational extensions.</p><p>The case decomposition closed in one iteration without a cut because
+calendar feasibility depended only on portfolio size under homogeneous
+unit workload and a common revisit window. Consequently, scheduling left
+site selection unchanged in this empirical instance. The case
+illustrates the homogeneous boundary, while the heterogeneous benchmark
+tests identity-dependent calendar closure.</p><h3 id="section-21"><strong>3.7.1 Computational experiment design</strong></h3><p>The computational study separated theoretical, algorithmic, and
+empirical claims. The theorem grid exhaustively checked the homogeneous
+calendar boundary over 1,099 small parameter combinations. One certified
+small heterogeneous instance compared the monolithic formulation with
+calendar-closure decomposition and recorded objective agreement and
+runtime. A scaling grid covered 25-1,000 sites, 2-8 phases, and 5-50
+scenarios; exact designs within the campaign limit received
+certification, while the remaining designs were recorded as unevaluated.
+A three-site constructed instance produced two certified frontier points
+and a strict secondary-loss breakpoint. The Zamboanga demonstration used
+96 sites, 10 scenarios, and 3 phases to evaluate complete nesting,
+recourse, and sensitivity.</p><p>Empirical experiments included reversal-budget ablations, objective
+variants, exact phasewise comparators, portfolio-size sensitivity,
+capacity-window feasibility margins, reporting-breadth thresholds,
+alternative temporal scenarios, leave-one-year-out evaluation, and three
+disruptions in each phase. Throughout the analysis, certified optima,
+observed equalities, heuristic outcomes, infeasible cases, and
+unevaluated designs were reported as distinct result classes.</p><h3 id="section-22"><strong>3.7.2 Baselines and ablations</strong></h3><p>The main comparator was an independently optimized phase portfolio
+without cross-phase stability. P1 and P3 comparators were certified. The
+P2 objective matched the nested phase, but its independent certification
+flag was false, so its zero price remains an observed equality. Under
+the minimax objective, complete nesting at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">R = 0</annotation></semantics></math>,
+bounded reversals at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">R = 2</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">R = 5</annotation></semantics></math>,
+and a near-unrestricted setting at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">R = 30</annotation></semantics></math>
+all used zero actual deletions and returned the same certified reported
+objective and global worst value of 0.594904. Replacing minimax loss
+with mean loss produced a certified objective of 0.366736 and global
+worst loss 0.615185. The certified conditional-value-at-risk variant
+produced objective 0.391589 and global worst loss 0.594904. Scheduling
+and recourse exclusions were also recorded to identify components that
+can affect portfolio selection outside the homogeneous case.</p><h3 id="section-23"><strong>3.8 Theoretical verification</strong></h3><p>All 1,099 exhaustive small-parameter calendar checks agreed with
+Theorem 1 and its boundary logic. The validation included feasible and
+infeasible finite noncyclic cases and the explicit cyclic
+counterexample. No computational disagreement was retained as a theorem
+exception.</p><p>The recourse lower bound was valid in every one of the nine exact
+repairs. It was attained in eight cases. The only positive gap occurred
+for the P3 citywide-week cancellation: nine forced removals plus a
+relaxed three-addition cover produced lower bound 12, while the exact
+repair required 15 changes because the relaxed additions could not
+satisfy the complete assignment structure without additional
+changes.</p><p>The decomposition proof is independent of the empirical one-iteration
+result. Finite exactness follows from the validity of the cuts and the
+finiteness of the binary master space. The experiments verify objective
+agreement on one small heterogeneous benchmark; performance over wider
+instance families remains an open computational question.</p><h3 id="section-24"><strong>3.9 Algorithmic results</strong></h3><h3 id="section-25"><strong>3.9.1 Exact small benchmark</strong></h3><p>On the certified heterogeneous benchmark, the monolithic MILP and
+calendar-closure decomposition returned the same objective, 0.844178799.
+The monolithic model required 1.866931 seconds, one iteration, and no
+cuts, and terminated with certified OPTIMAL status. The decomposition
+required 0.126704 seconds, one iteration, and no cuts, and terminated as
+certified OPTIMAL_CALENDAR_FEASIBLE, corresponding to a 14.73-fold
+runtime ratio on this single instance. The portfolio master without
+scheduling also returned the certified objective 0.844178799 in 0.110379
+seconds because the selected portfolio happened to be calendar-feasible.
+The portfolio-first heuristic returned 0.749010482 in 0.000161 seconds,
+but it was explicitly uncertified and retained HEURISTIC status, so it
+was not treated as an exact optimality comparator.</p><h3 id="section-26"><strong>3.9.2 Scaling limits</strong></h3><p>The broader campaign establishes the current scope of exact scaling
+evidence. A 25-site complete-nesting design was the only certified exact
+scaling row; bounded-reversal and decomposition rows lacked
+certification, and the remaining exact designs were outside the
+experiment limit. The heuristic generated portfolios through 1,000 sites
+in sub-millisecond recorded times, but calendar feasibility failed at
+200, 500, and 1,000 sites for both primary seeds. These results show
+that computational speed must be evaluated together with calendar
+closure.</p><p>The scaling summary reports unevaluated designs, feasible incumbents,
+and certified optima separately. Future benchmarks can extend the
+campaign through controlled time limits, memory tracking, optimality
+gaps, heterogeneous workloads, compatibility matrices, and instances
+that provoke closure cuts.</p><h3 id="section-27"><strong>3.10 Empirical case-study results</strong></h3><h3 id="section-28"><strong>3.10.1 Portfolios and robust burden</strong></h3><p>The complete-nesting solution achieved global worst uncovered burden
+0.594903796. The maximum occurs in P1. Phase-specific worst uncovered
+burdens were 0.594904 at 10 sites, 0.363495 at 20 sites, and 0.221176 at
+30 sites. Mean covered shares were 0.423182, 0.660109, and 0.799010. The
+worst scenario was 2018 for P1 and P2 and 2019 for P3.</p><p>The complete activation sequence retained every earlier selection and
+added ten barangays at each expansion. P1 comprised Baliwasan, Calarian,
+Mercedes, Pasonanca, Putik, San Roque, Santa Maria, Talon-talon, Tetuan,
+and Tumaga. P2 added Ayala, Cabatangan, Canelar, Culianan, Divisoria,
+Guiwan, San Jose Gusu, Sangali, Santa Catalina, and Tugbungan. P3 added
+Boalan, Cabaluay, Campo Islam, Lunzuran, Mampang, Recodo, San Jose
+Cawa-cawa, Sinunoc, Tulungatung, and Zambowood. No selected barangay was
+deleted. Within the initial phase, Tetuan had the largest retained case
+total and mean normalized burden (1,593 cases; 0.05647), followed by
+Calarian (1,402; 0.05024) and Talon-talon (1,362; 0.05012). The planning
+instrument retains the complete sequence with PSGC codes, 2013-2022 case
+totals, 2024 population, and mean normalized burden.</p><p><strong>Table 2.</strong> Zamboanga portfolio and recurrent-calendar
+results.</p><div class="table-scroll"><table>
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Phase</strong></th>
+<th>P1</th>
+<th>P2</th>
+<th>P3</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Sites</strong></td>
+<td>10</td>
+<td>20</td>
+<td>30</td>
+</tr>
+<tr class="even">
+<td><strong>Worst uncovered</strong></td>
+<td>0.594904</td>
+<td>0.363495</td>
+<td>0.221176</td>
+</tr>
+<tr class="odd">
+<td><strong>Mean covered</strong></td>
+<td>0.423182</td>
+<td>0.660109</td>
+<td>0.79901</td>
+</tr>
+<tr class="even">
+<td><strong>Worst year</strong></td>
+<td>2018</td>
+<td>2018</td>
+<td>2019</td>
+</tr>
+<tr class="odd">
+<td><strong>Constructive assignments</strong></td>
+<td>468</td>
+<td>468</td>
+<td>468</td>
+</tr>
+<tr class="even">
+<td><strong>Status</strong></td>
+<td>Certified</td>
+<td>Certified</td>
+<td>Certified</td>
+</tr>
+</tbody>
+</table></div><h3 id="section-29"><strong>3.10.2 Stability price and frontier</strong></h3><p>The nested and independently optimized phase values were numerically
+equal at all three sizes. For P1, both values were 0.594904 and both
+solutions were certified; for P2, both values were 0.363495, but only
+the nested solution was certified; and for P3, both values were 0.221176
+and both solutions were certified. The observed phasewise price was
+therefore 0.000000 in all three phases, with the P2 result retained only
+as observed equality. Across reversal budgets 0, 1, 2, 5, 10, and 20,
+the certified case solution used zero deletions and retained the same
+global objective. The case stability frontier consequently reduced to
+one nondominated zero-reversal point.</p><h3 id="section-30"><strong>3.10.3 Recurrent feasibility and capacity
+sensitivity</strong></h3><p>Theorem 1 certifies all three case portfolios under the benchmark
+assumptions. For the largest phase, the margin
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>g</mi><mo>−</mo><mi>k</mi></mrow><annotation encoding="application/x-tex">Cg - k</annotation></semantics></math>
+equals 54-30=24 sites. Capacity sensitivity confirms the sharp boundary:
+two teams with two unit slots and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">g = 6</annotation></semantics></math>
+give margin -6 and are infeasible, whereas the same weekly capacity with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">g = 8</annotation></semantics></math>
+gives margin 2 and is feasible. Reporting-breadth thresholds 0.45, 0.55,
+and 0.65 retained the same 96-site, ten-scenario instance and the same
+primary objective. Figure 1 summarizes the full interaction among team
+count, per-team capacity, and revisit-window length; nonnegative margins
+are feasible only under the homogeneous assumptions of Theorem 1.</p><p>The construction cycles every capacity lane and fills all available
+team-week slots. Proposition 1 shows that lower assignment density can
+be sufficient. The construction is therefore an existence certificate;
+practical contact frequencies depend on workload and service policy.</p><p><img alt="Theorem-based feasibility margins for the 30-site phase under alternative team counts, weekly capacities, and rolling revisit-window lengths." src="media/media/image4.png" style="width:3.41175in;height:1.88527in" title="Capacity sensitivity"/></p><p><strong>Figure 1.</strong> Feasibility margin for the 30-site phase
+under alternative team counts, per-team capacities, and revisit
+windows.</p><h3 id="section-31"><strong>3.10.4 Minimum-change recourse</strong></h3><p>Every configured disruption was solved exactly for each phase, giving
+nine certified repairs. The busiest-team-week unavailability forced
+three removals and required exactly three changes in every phase. A
+citywide one-week cancellation required 9, 9, and 15 changes in P1, P2,
+and P3. The P1 and P2 lower bounds were 9 and were attained. In P3, nine
+forced removals and three relaxed additions yielded lower bound 12,
+while the exact repair distance was 15, giving the only positive gap of
+3. Canceling one planned visit required one change in every phase
+because the dense feasibility witness retained sufficient redundant
+coverage after removal. Table 3 reports all forced removals, relaxed
+additions, lower bounds, exact distances, gaps, and runtimes; every
+runtime was below 0.53 seconds.</p><p><strong>Table 3.</strong> Recourse lower-bound performance.</p><div class="table-scroll"><table style="width:100%;">
+<colgroup>
+<col style="width: 10%"/>
+<col style="width: 15%"/>
+<col style="width: 13%"/>
+<col style="width: 13%"/>
+<col style="width: 10%"/>
+<col style="width: 14%"/>
+<col style="width: 8%"/>
+<col style="width: 12%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Phase</strong></th>
+<th><strong>Disruption</strong></th>
+<th><strong>Forced removals</strong></th>
+<th><strong>Relaxed additions</strong></th>
+<th><strong>Lower bound</strong></th>
+<th><strong>Optimum</strong></th>
+<th><strong>Gap</strong></th>
+<th><strong>Seconds</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>P1</td>
+<td>Busiest team-week unavailable</td>
+<td>3</td>
+<td>0</td>
+<td>3</td>
+<td>3</td>
+<td>0</td>
+<td>0.079</td>
+</tr>
+<tr class="even">
+<td>P1</td>
+<td>Citywide one-week cancellation</td>
+<td>9</td>
+<td>0</td>
+<td>9</td>
+<td>9</td>
+<td>0</td>
+<td>0.079</td>
+</tr>
+<tr class="odd">
+<td>P1</td>
+<td>One planned visit cancelled</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0.081</td>
+</tr>
+<tr class="even">
+<td>P2</td>
+<td>Busiest team-week unavailable</td>
+<td>3</td>
+<td>0</td>
+<td>3</td>
+<td>3</td>
+<td>0</td>
+<td>0.111</td>
+</tr>
+<tr class="odd">
+<td>P2</td>
+<td>Citywide one-week cancellation</td>
+<td>9</td>
+<td>0</td>
+<td>9</td>
+<td>9</td>
+<td>0</td>
+<td>0.109</td>
+</tr>
+<tr class="even">
+<td>P2</td>
+<td>One planned visit cancelled</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0.111</td>
+</tr>
+<tr class="odd">
+<td>P3</td>
+<td>Busiest team-week unavailable</td>
+<td>3</td>
+<td>0</td>
+<td>3</td>
+<td>3</td>
+<td>0</td>
+<td>0.147</td>
+</tr>
+<tr class="even">
+<td>P3</td>
+<td>Citywide one-week cancellation</td>
+<td>9</td>
+<td>3</td>
+<td>12</td>
+<td>15</td>
+<td>3</td>
+<td>0.522</td>
+</tr>
+<tr class="odd">
+<td>P3</td>
+<td>One planned visit cancelled</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0.136</td>
+</tr>
+</tbody>
+</table></div><h3 id="section-32"><strong>3.10.5 Held-out-year evaluation</strong></h3><p>Leave-one-year-out optimization produced 30 certified phase-year
+evaluations, with all ten runs certified in each phase. P1 had mean
+held-out uncovered burden 0.578846, standard deviation 0.018418, minimum
+0.553914, maximum 0.615185, and one exceedance. The exceedance occurred
+when 2018 was held out: uncovered burden reached 0.615185 against a
+training global worst of 0.584637, an excess of 0.030548. P2 had mean
+0.344758, standard deviation 0.030070, minimum 0.284801, maximum
+0.375824, and no exceedance. P3 had mean 0.203090, standard deviation
+0.024963, minimum 0.152699, maximum 0.240568, and no exceedance. This
+exercise measures historical stability across years; prospective
+forecast validation requires forward data.</p><h3 id="section-33"><strong>3.10.6 Independent validation</strong></h3><p>All 24 mandatory independent checks passed. The portfolio-master
+family passed 5/5 checks covering the general schema, certified vector,
+objective recomputation, exact phase sizes, and complete nesting. The
+nominal-calendar family passed 12/12 checks covering shapes, activation,
+one-visit-per-site-week rules, team-week capacities, and rolling windows
+for P1-P3. Theory and recourse passed 3/3 checks covering the 1,099
+theorem evaluations, nine feasible repairs, and valid lower bounds.
+Frontier and algorithms passed 2/2 checks covering the strict
+constructed frontier and exact objective agreement on the small
+benchmark. Locality and governance passed 2/2 checks covering the
+selected locality and guardrail consistency. These results confirm
+internal computational consistency; operational validation still
+requires locally verified authority, staff capacity, current task-force
+lists, and prospective outcome data.</p><h3 id="section-34"><strong>3.11 Interpretation of findings</strong></h3><p>Independent ranking and phase-by-phase optimization omit the
+implementation cost of changing priorities. A recurrent schedule alone
+leaves stable portfolio selection unresolved. Robust selection without
+calendar closure can produce portfolios that exceed service capacity,
+while post-disruption feasibility without a distance objective can
+replace large portions of a calendar without measuring instability.
+NRRSR joins these decisions and exposes deletion budget, coverage loss,
+closure, and repair distance as separate auditable quantities.</p><p>The coupled NRRSR formulation defines a stability-coverage frontier
+for expanding recurrent portfolios. Its original mathematical results
+are structural and general: the exact finite noncyclic homogeneous
+feasibility boundary, the corrected one-site minimum-visit formula, the
+cyclic boundary counterexample, the repair lower bound with an exactness
+certificate, and the finite exactness argument for calendar closure.
+Standard robust optimization, mixed-integer programming, Hamming
+distance, lexicographic solution, and logic-based Benders principles
+provide the established foundation for these results.</p><p>The exact benchmark establishes objective agreement between
+decomposition and the monolithic model and records a lower runtime on
+one small heterogeneous instance. The homogeneous theorem explains the
+one-iteration case result. Larger exact designs were outside the
+certification limit, and the fast heuristic lost feasibility at larger
+site counts. Wider benchmark campaigns are therefore the next step in
+evaluating cut strength and scaling.</p><p>The locality gate is essential to the scientific validity of the
+case. It prevented a barangay-level Davao conclusion from being built on
+absent barangay observations and made the empirical substitution
+explicit. Zamboanga supplies a sufficiently longitudinal, geographically
+crosswalked demonstration, while the mathematical framework remains
+general.</p><p>The zero-cost complete-nesting result is specific to the tested main
+case. The constructed instance has a strict stability-coverage
+breakpoint, and other empirical burdens or eligibility rules may make
+deletions valuable. Within the case, P2 phasewise equality with the
+independent comparator remains an observed equality because its
+independent certification flag was false. The certified Zamboanga
+frontier is therefore a case result, while the constructed instance
+establishes the possibility of a strict trade-off.</p><p>The dense lane calendar also changes the interpretation of recourse.
+Redundant visits make single-cell removal easy and can reduce repair
+distances. The construction demonstrates feasibility and the mechanics
+of the lower bound. A workload-oriented implementation would minimize or
+price visits, incorporate service duration and travel, and estimate
+realistic redundancy.</p><p>Historical reported cases are used as planning weights for portfolio
+coverage. The empirical analysis estimates selection stability,
+recurrent feasibility, and repair performance under historical scenarios
+and benchmark capacities. It does not estimate the effect of
+surveillance activity on dengue transmission; that question requires
+prospective outcome data and a separate evaluation design.</p><h3 id="section-35"><strong>3.12 Reproducibility and planning instrument</strong></h3><p>The companion planning workbook presents the locality decision,
+assumptions, selected portfolio sequence, phase metrics, constructive
+calendars, disruption repairs, lower-bound certificates, sensitivity
+summaries, and validation results. The reproducibility package retains
+the complete 30-barangay activation sequence with PSGC codes, 2013-2022
+case totals, 2024 population, and mean normalized burden; all nine
+phase-specific repair certificates; all 30 held-out-year results; the 24
+individual validation records; three 52-week team-assignment witnesses
+and their contingency changes; the ten annual unit-sum scenario matrix;
+the 1,099 theorem checks and cyclic boundary case; the exact benchmark
+and scaling-status records; source checksums; software versions;
+configuration; and the execution record. Historical inputs and benchmark
+capacities can be updated after confirming the current reporting stream,
+official crosswalk, eligible service universe, visit meaning, team
+roster, workload, compatibility, and revisit policy.</p><p>Implementation proceeds through four stages. First, refresh and
+authorize current surveillance data. Second, verify operational
+parameters with local personnel. Third, add travel, duration, and
+district constraints and rerun exact closure tests. Fourth, conduct
+prospective governance and outcome evaluation. This sequence converts
+the research-stage model into a locally calibrated decision-support
+system.</p><h2 id="section-36">4 Conclusions</h2><p>NRRSR answers the research question by coupling stable portfolio
+expansion, recurrent calendar feasibility, and disruption repair in one
+optimization structure. The formulation measures deletions explicitly,
+protects coverage across empirical scenarios, and repairs disrupted
+calendars by minimum Hamming distance. Its principal mathematical
+results are the exact homogeneous finite noncyclic feasibility boundary,
+the divisible-horizon cyclic corollary and boundary counterexample, the
+one-site minimum-visit formula, the forced-removal plus deficit-cover
+repair bound, and finite exactness of calendar closure under exact
+oracles and valid cuts.</p><p>The computational evidence is consistent with those results. All
+1,099 small-parameter theorem checks agreed with the derived boundary.
+On the certified heterogeneous benchmark, the monolithic and decomposed
+models returned the same objective, and the decomposed solve was faster
+on that single instance. The Zamboanga demonstration retained every
+earlier selection as the portfolio expanded from 10 to 20 to 30
+barangays, achieved global worst uncovered burden 0.594904, produced
+nine feasible exact disruption repairs with eight attaining the lower
+bound, completed 30 certified held-out-year evaluations, and passed all
+24 independent checks.</p><p>The empirical interpretation is bounded by the data and benchmark
+design. Historical reported spatial shares can reflect reporting
+intensity and surveillance practice, and unmatched official barangays
+remain excluded because missingness cannot be separated from true zero
+incidence. The calendar assumes unit visit workload, a common six-week
+revisit window, universal team-site compatibility, constant capacity,
+and no travel or within-day routing. Exact algorithmic comparison
+currently rests on one small heterogeneous benchmark, while larger exact
+designs were outside the certification limit and the heuristic has no
+approximation guarantee.</p><p>The case uses aggregate openly released barangay-level records and
+contains no individual identifiers. The locality gate prevents
+unsupported geographic substitution, while the planning outputs remain
+barangay-level decision variables. Any use of restricted records,
+prospective field data, or intervention outcomes requires the
+corresponding institutional, local-government, health-sector, and
+data-governance approvals.</p><p>The next methodological step is identity-dependent calendar closure
+with sparse operational schedules calibrated to verified staffing, visit
+duration, travel, compatibility, and current surveillance information.
+Those extensions would test whether the theoretical closure results and
+minimum-change recourse remain useful under more realistic service
+constraints.</p><h2 id="section-37">5 References</h2><ol class="scholarly-references"><li>Bertsimas, D., and M. Sim. 2004. “The Price of Robustness.”
+<em>Operations Research</em> 52 (1): 35-53.
+https://doi.org/10.1287/opre.1030.0065</li><li>Christofides, N., and J. E. Beasley. 1984. “The Period Routing
+Problem.” <em>Networks</em> 14 (2): 237-256.
+https://doi.org/10.1002/net.3230140205</li><li>Church, R., and C. R. ReVelle. 1974. “The Maximal Covering Location
+Problem.” <em>Papers in Regional Science</em> 32 (1): 101-118.
+https://doi.org/10.1111/j.1435-5597.1974.tb00902.x</li><li>Daskin, M. S. 1983. “A Maximum Expected Covering Location Model:
+Formulation, Properties and Heuristic Solution.” <em>Transportation
+Science</em> 17 (1): 48-70. https://doi.org/10.1287/trsc.17.1.48</li><li>Holme, P. 2018. “Objective Measures for Sentinel Surveillance in
+Network Epidemiology.” <em>Physical Review E</em> 98 (2): 022313.
+https://doi.org/10.1103/PhysRevE.98.022313</li><li>Hooker, J. N., and G. Ottosson. 2003. “Logic-Based Benders
+Decomposition.” <em>Mathematical Programming</em> 96 (1): 33-60.
+https://doi.org/10.1007/s10107-003-0375-9</li><li>Huangfu, Q., and J. A. J. Hall. 2018. “Parallelizing the Dual Revised
+Simplex Method.” <em>Mathematical Programming Computation</em> 10:
+119-142. https://doi.org/10.1007/s12532-017-0130-5</li><li>Liebchen, C., M. Lübbecke, R. Möhring, and S. Stiller. 2009. “The
+Concept of Recoverable Robustness, Linear Programming Recovery, and
+Railway Applications.” In <em>Robust and Online Large-Scale
+Optimization</em>, edited by R. K. Ahuja, R. H. Möhring, and C. D.
+Zaroliagis, 1-27. Lecture Notes in Computer Science 5868. Springer.
+https://doi.org/10.1007/978-3-642-05465-5_1</li><li>McGarvey, R. G., and A. Thorsen. 2022. “Nested-Solution Facility
+Location Models.” <em>Optimization Letters</em> 16 (2): 497-514.
+https://doi.org/10.1007/s11590-021-01759-4</li><li>Mulvey, J. M., R. J. Vanderbei, and S. A. Zenios. 1995. “Robust
+Optimization of Large-Scale Systems.” <em>Operations Research</em> 43
+(2): 264-281. https://doi.org/10.1287/opre.43.2.264</li><li>Peralta, J. C. A. 2024. <em>Philippines - Open, Validated Health,
+Climate, Environment and Socioeconomic Data (Project CCHAIN, Version
+1)</em> [Data set]. https://doi.org/10.34740/kaggle/ds/4918229</li><li>Peralta, J. C. A., D. C. Bajaro, A. Moreno, V. M. Araneta, A. K.
+Baladad, L. P. Tonga, L. A. Desquitado, et al. 2025. “Project CCHAIN
+Dataset: Linking Village-Level Data on Climate, Environment, and
+Socioeconomic Conditions to Health Impacts across 12 Philippine Cities.”
+<em>Philippine Journal of Science</em> 154 (5): 1079-1089.</li><li>Philippine Statistics Authority. 2026. <em>Philippine Standard
+Geographic Code as of 30 June 2026</em>. Philippine Statistics
+Authority.</li><li>Virtanen, P., R. Gommers, T. E. Oliphant, et al. 2020. “SciPy 1.0:
+Fundamental Algorithms for Scientific Computing in Python.” <em>Nature
+Methods</em> 17: 261-272. https://doi.org/10.1038/s41592-019-0686-2</li></ol></div><section class="paper-cite"><h2>How to cite</h2><p>Antipala, D. E., &amp; Gicale, A. K. L. (2026). Nested robust recurrent surveillance under expanding budgets and disruptions. <i>Tanglaw: Philippine Journal of Student and Teacher Research, 1</i>, Article 0005. <a href="https://padadanhs.github.io/tanglaw/articles/volume-1/nested-robust-recurrent-surveillance/">https://padadanhs.github.io/tanglaw/articles/volume-1/nested-robust-recurrent-surveillance/</a></p></section></article></main><footer class="journal-footer" id="footer"><div class="container footer-columns"><section><h2>Publisher</h2><p><a href="https://padadanhs.github.io/">Padada National High School</a><br/>Northern Paligue, Padada<br/>Davao del Sur 8007, Philippines</p><p><a href="mailto:samueljohn.parreno@deped.gov.ph">samueljohn.parreno@deped.gov.ph</a></p></section><section><h2>Journal</h2><ul><li><a href="/tanglaw/about/">About the Journal</a></li><li><a href="/tanglaw/editorial-board/">Editorial Board</a></li><li><a href="/tanglaw/archive/">Archives</a></li><li><a href="/tanglaw/for-authors/">Author Guidelines</a></li></ul></section><section><h2>Information</h2><ul><li><a href="/tanglaw/for-readers/">For Readers</a></li><li><a href="/tanglaw/for-librarians/">For Librarians</a></li><li><a href="/tanglaw/ethics-policy/">Publication Ethics</a></li><li><a href="/tanglaw/privacy-statement/">Privacy Statement</a></li></ul></section></div><div class="container footer-small">© 2026 Tanglaw. All articles are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>.</div></footer></body></html>

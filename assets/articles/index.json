@@ -1,0 +1,246 @@
+[
+  {
+    "slug": "discovery-of-genetic-subgroups-in-dyslexia",
+    "title": "GENDIMENIX: Discovery of Candidate Genetic Subgroups in Dyslexia Using Principal Components Analysis, Uniform Manifold Approximation and Projection, and Hierarchical Density-Based Spatial Clustering of Applications with Noise, with Permutation-Calibrated Single Nucleotide Polymorphism Ranking",
+    "authors": [
+      "Prince Niño V. Baltolore",
+      "Perie T. Miego",
+      "Maeru L. Sardido"
+    ],
+    "date": "2026-03-24",
+    "url": "https://padadanhs.github.io/tanglaw/articles/volume-1/discovery-of-genetic-subgroups-in-dyslexia/",
+    "number": 1,
+    "affiliations": [
+      "Padada National High School, Northern Paligue, Padada, Davao del Sur, Philippines"
+    ],
+    "abstract": "Dyslexia is a widespread learning difficulty that affects reading and writing even when instruction and general intelligence are sufficient. Research has long suggested that hereditary factors play an important role, yet most studies treat individuals with dyslexia as if they belong to a single group. Learners show diverse strengths, challenges, and responses to support, raising the possibility that their genetic backgrounds may also differ in meaningful ways. This study explores whether individuals who share a dyslexia diagnosis also share smaller patterns in their genetic profiles. Using openly available genetic information, the research applies an approach that groups individuals based on natural similarities rather than predefined categories. The goal is to determine whether hidden subgroup patterns can be detected even in a small collection of cases. Here we show that the individuals examined form several distinct genetic subgroups rather than one uniform group. These patterns remain recognizable across repeated analyses and are linked to subtle genetic differences that can guide future investigation. These findings suggest that dyslexia may arise through multiple genetic pathways. By demonstrating this, the study offers a framework that future research can build upon to understand learning differences with greater precision and to inform more responsive educational support.",
+    "keywords": "dyslexia; genetics; unsupervised learning; clustering; subgroup discovery; openSNP",
+    "issue": "1",
+    "license": "CC BY 4.0",
+    "received": "January 10, 2026",
+    "revised": "February 1, 2026",
+    "accepted": "March 19, 2026",
+    "apa_citation": "Baltolore, P. N. V., Miego, P. T., & Sardido, M. L. (2026). GENDIMENIX: Discovery of candidate genetic subgroups in dyslexia using principal components analysis, uniform manifold approximation and projection, and hierarchical density-based spatial clustering of applications with noise, with permutation-calibrated single nucleotide polymorphism ranking. Tanglaw: Philippine Journal of Student and Teacher Research, 1(1), Article 0001. https://padadanhs.github.io/tanglaw/articles/volume-1/discovery-of-genetic-subgroups-in-dyslexia/",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "slug": "sars-cov-2-topological-characterization",
+    "title": "Topological Characterization and Phylogenetic Analysis of SARS-CoV-2 Genomic RNA Using Chaos Geometry and Persistent Homology",
+    "authors": [
+      "Jun Nathaniel G. Ratilla",
+      "Perie T. Miego",
+      "Nilmae Love P. Ngujo"
+    ],
+    "date": "2026-03-24",
+    "url": "https://padadanhs.github.io/tanglaw/articles/volume-1/sars-cov-2-topological-characterization/",
+    "number": 2,
+    "affiliations": [
+      "Senior High School Department, Padada National High School, Padada, Davao del Sur, 8007, Philippines"
+    ],
+    "abstract": "The SARS-CoV-2 pandemic produced multiple Variants of Concern that continue to complicate surveillance and control. While sequence-based pipelines identify mutations with precision, they may miss mesoscopic structural patterns along the genome. This study applies topological data analysis to evaluate whether topology-derived features add complementary information for distinguishing variants. Complete RNA sequences for Alpha, Beta, Gamma, Delta, and Omicron were retrieved from GenBank and embedded as four-dimensional point clouds using a chaos-geometry mapping. Persistent homology was computed on these point clouds to obtain persistence diagrams that summarize zero- and one-dimensional topological features, and pairwise Wasserstein distances between diagrams were used to quantify structural similarity. A topology-informed phylogeny derived from the distance matrix was compared with a tree produced by a standard alignment method. The topology-based analysis grouped B.1.351 (Beta) with B.1.617.2 (Delta), indicating substantial structural similarity, and suggested that B.1.1.7 (Alpha) diverged earliest; several branching orders differed from the alignment-based tree, implying that topology captures geometric and correlation structure not reflected by character-wise alignments. These findings show that topological data analysis provides a complementary lens on genomic organization, with potential to inform vaccine design, guide variant-specific diagnostics, and enhance genomic surveillance when integrated with conventional sequence analytics.",
+    "keywords": "SARS-CoV-2; persistent homology; chaos geometry; phylogenetic analysis; variants of concern",
+    "issue": "1",
+    "license": "CC BY 4.0",
+    "received": "May 13, 2025",
+    "revised": "July 24, 2025",
+    "accepted": "August 1, 2025",
+    "apa_citation": "Ratilla, J. N. G., Miego, P. T., & Ngujo, N. L. P. (2026). Topological characterization and phylogenetic analysis of SARS-CoV-2 genomic RNA using chaos geometry and persistent homology. Tanglaw: Philippine Journal of Student and Teacher Research, 1(1), Article 0002. https://padadanhs.github.io/tanglaw/articles/volume-1/sars-cov-2-topological-characterization/",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "slug": "mount-apo-feral-cat-prioritization",
+    "title": "Scenario-Robust Spectral Prioritization of Candidate Zones for Feral-Cat Verification and Humane-Trap Planning in Mount Apo Natural Park",
+    "authors": [
+      "Jessa M. Rasonable",
+      "Shayna Margaret P. Pasculado",
+      "Mary Claire Z. Lipaopao"
+    ],
+    "affiliations": [
+      "Padada National High School, Northern Paligue, Padada, Davao del Sur, Philippines"
+    ],
+    "abstract": "Feral cats pose risks to native wildlife, but Mount Apo Natural Park lacks park-wide measurements of cat occurrence, movement, and trapping response for direct site selection. This study develops a scenario-robust mathematical framework for prioritizing candidate zones for field verification and humane-trap planning. Archived boundary, terrain, land-cover, administrative, and mapped-route data were converted into a directed landscape network of 68 candidate zones and 788 modeled links. A positive-system model varied growth, redistribution, habitat response, terrain resistance, and planning-unit response across finite ecological scenarios; the principal moderate tier contained 97 scenarios. Fixed budgets were allocated to exactly 10, 20, or 30 eligible zones, with one to three units per selected zone, and each retained allocation was evaluated across the complete scenario tier. The uncontrolled worst-case spectral radius was 1.326682. The 10-zone network reduced it to 1.312212, while the 20-zone network reached 1.303380. Expanding to 30 zones yielded the same value to six decimal places, showing that nearly all modeled spectral improvement occurred by the 20-zone scale. Sensitivity analyses showed that scenario tier and mapped-access screening affected both objective values and selected locations. The resulting coordinates provide an auditable starting network for field verification and planning. Local detections, route checks, welfare procedures, and management approval are required before field deployment.",
+    "keywords": "",
+    "number": 3,
+    "url": "https://padadanhs.github.io/tanglaw/articles/volume-1/mount-apo-feral-cat-prioritization/",
+    "received": "2026-01-19",
+    "revised": "2026-04-23",
+    "accepted": "2026-05-18",
+    "apa_citation": "Rasonable, J. M., Pasculado, S. M. P., & Lipaopao, M. C. Z. (2026). Scenario-robust spectral prioritization of candidate zones for feral-cat verification and humane-trap planning in Mount Apo Natural Park. Tanglaw: Philippine Journal of Student and Teacher Research, 1, Article 0003. https://padadanhs.github.io/tanglaw/articles/volume-1/mount-apo-feral-cat-prioritization/",
+    "date": "2026-12-02",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "slug": "philippine-freshwater-fish-endemism",
+    "title": "Ecological Traits Associated with Endemism in Philippine Freshwater Fishes",
+    "authors": [
+      "Kate C. Narboada",
+      "Syl Jean D. Sarona",
+      "Samantha Faith Putong",
+      "Catleah B. Zamora"
+    ],
+    "affiliations": [
+      "Padada National High School, Northern Paligue, Padada, Davao del Sur, Philippines"
+    ],
+    "abstract": "Philippine freshwater fishes include a substantial endemic component, but national-scale comparisons of ecological traits between endemic and native non-endemic species remain limited. This study tested whether Philippine country-level endemism in FishBase is associated with maximum body length, trophic level, environmental breadth, body shape, trait completeness, and multivariate trait structure. A versioned FishBase 26.06 snapshot yielded 355 qualifying freshwater species: 88 endemic and 267 native non-endemic. Numeric traits were compared using Mann-Whitney tests, Holm-adjusted p-values, rank-biserial effects, and family-stratified permutations. Body shape and trait missingness were assessed with exact or Monte Carlo procedures. Complete four-trait profiles were analyzed using Gower dissimilarity, principal coordinates analysis, and PERMANOVA. Endemic fishes were smaller in maximum length (medians 8.75 vs. 20.0 cm; rank-biserial = -0.557; Holm p < .001) and had narrower environmental breadth (medians 1 vs. 3; rank-biserial = -0.788; Holm p < .001). Body-shape composition was associated with endemism (p = .0001; Cramer’s V = 0.280), while trophic level showed no adjusted evidence of a difference. Maximum-length differences persisted within mixed families (p = .0006). Four-trait multivariate centroids differed (pseudo-F = 10.791, R² = .0756, p = .0001), with no evidence of a dispersion difference in the primary diagnostic (p = .1272). Trait coverage was lower among endemics, especially for trophic level. The findings identify body size, morphology, environmental use, and trait documentation as important dimensions of endemism-associated variation in Philippine freshwater fishes.",
+    "keywords": "Philippine freshwater fishes; endemism; ecological traits; FishBase; body size; environmental breadth; multivariate trait space; trait completeness",
+    "number": 4,
+    "url": "https://padadanhs.github.io/tanglaw/articles/volume-1/philippine-freshwater-fish-endemism/",
+    "received": "2026-02-06",
+    "revised": "2026-05-14",
+    "accepted": "2026-06-09",
+    "apa_citation": "Narboada, K. C., Sarona, S. J. D., Putong, S. F., & Zamora, C. B. (2026). Ecological traits associated with endemism in Philippine freshwater fishes. Tanglaw: Philippine Journal of Student and Teacher Research, 1, Article 0004. https://padadanhs.github.io/tanglaw/articles/volume-1/philippine-freshwater-fish-endemism/",
+    "date": "2026-12-02",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "slug": "nested-robust-recurrent-surveillance",
+    "title": "Nested Robust Recurrent Surveillance under Expanding Budgets and Disruptions",
+    "authors": [
+      "Desiree E. Antipala",
+      "Alleander Kate L. Gicale"
+    ],
+    "affiliations": [
+      "Padada National High School, Northern Paligue, Padada, Davao del Sur, Philippines"
+    ],
+    "abstract": "Surveillance planning under expanding budgets requires site portfolios that preserve earlier commitments, satisfy recurrent service, and remain repairable after disruptions. This study formulates the nested robust recurrent surveillance and recourse (NRRSR) problem and a lexicographic optimization framework for stable expansion, rolling-window feasibility, and minimum-change repair. Theoretical results establish an exact feasibility condition for homogeneous finite noncyclic calendars, a divisible-horizon cyclic corollary with an explicit boundary counterexample, the exact one-site minimum-visit count, a forced-removal plus deficit-cover lower bound for repair, and finite exactness of calendar closure under valid cuts. All 1,099 small-case theorem checks agreed with the derived boundary. On one certified heterogeneous benchmark, decomposition matched the monolithic objective of 0.844178799 and required 0.126704 seconds compared with 1.866931 seconds. A locality-validity gate identified a Zamboanga City demonstration with 96 barangays and 10 annual scenarios. Complete nesting achieved a worst uncovered burden of 0.594904; all nine disruption repairs were feasible, eight attained the repair lower bound, all 30 held-out-year evaluations were certified, and all 24 independent checks passed. These results establish a reproducible mathematical framework for stable expanding portfolios, recurrent scheduling, and disruption recovery.",
+    "keywords": "robust optimization; nested portfolios; recurrent scheduling; schedule repair; dengue surveillance",
+    "number": 5,
+    "url": "https://padadanhs.github.io/tanglaw/articles/volume-1/nested-robust-recurrent-surveillance/",
+    "received": "2026-02-25",
+    "revised": "2026-06-17",
+    "accepted": "2026-07-06",
+    "apa_citation": "Antipala, D. E., & Gicale, A. K. L. (2026). Nested robust recurrent surveillance under expanding budgets and disruptions. Tanglaw: Philippine Journal of Student and Teacher Research, 1, Article 0005. https://padadanhs.github.io/tanglaw/articles/volume-1/nested-robust-recurrent-surveillance/",
+    "date": "2026-12-02",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "slug": "relative-graceful-stability",
+    "title": "Relative Graceful-Stability of Caterpillars and Cycles",
+    "authors": [
+      "Princess Nicole G. Mainit",
+      "Alleander Kate L. Gicale"
+    ],
+    "affiliations": [
+      "Padada National High School, Northern Paligue, Padada, Davao del Sur, Philippines"
+    ],
+    "abstract": "Graceful labeling assigns distinct integers to graph vertices so that the induced edge differences use every value from 1 through the number of edges. This study introduced relative graceful-stability, a worst-case measure of how many vertices may be deleted from a prescribed allowed set while guaranteeing that the remaining graph is still graceful. Minimal graceful-deletion obstructions were used to characterize the first deletion sets that cause failure. Structural proofs were developed for caterpillar trees and graceful cycles, and an exhaustive Python/NetworkX search was used for verification and small-graph discovery. For every caterpillar of order at least two, an allowed set consisting only of original leaves has full-budget stability, while any allowed nonleaf forces stability zero. For every graceful cycle of order at least four, adjacent allowed pairs have stability two, whereas every other nonempty allowed set has stability one. Exhaustive search of all 996 connected nonisomorphic graphs with at most seven vertices found 953 graceful graphs, 880 of which have at least one intermediate allowed set; the first intermediate examples occur at order four. A separate enumeration of 559 nonisomorphic caterpillars through order 12 reproduced 65,300 leaf-deletion cases and 2,769 nonleaf singleton obstructions. The results show that both the size and placement of deletion obstructions govern graceful-stability and provide a framework for studying additional graceful graph families.",
+    "keywords": "",
+    "number": 6,
+    "url": "https://padadanhs.github.io/tanglaw/articles/volume-1/relative-graceful-stability/",
+    "received": "2026-03-12",
+    "revised": "2026-06-29",
+    "accepted": "2026-08-14",
+    "apa_citation": "Mainit, P. N. G., & Gicale, A. K. L. (2026). Relative graceful-stability of caterpillars and cycles. Tanglaw: Philippine Journal of Student and Teacher Research, 1, Article 0006. https://padadanhs.github.io/tanglaw/articles/volume-1/relative-graceful-stability/",
+    "date": "2026-12-02",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "slug": "fractal-predictability-threshold",
+    "title": "Fractal Predictability Threshold for Noisy Chaotic Systems",
+    "authors": [
+      "Rhyza Mae S. Relampago"
+    ],
+    "affiliations": [
+      "Padada National High School, Northern Paligue, Padada, Davao del Sur, Philippines"
+    ],
+    "abstract": "Chaotic systems are deterministic yet notoriously difficult to predict in the presence of noise. This study introduces the Fractal Predictability Threshold (PT), an operational noise amplitude at which a chaotic time series becomes statistically indistinguishable from pure noise when viewed through fractal and recurrence-based diagnostics. Using the logistic and Hénon maps as canonical testbeds, we contaminate trajectories with additive Gaussian noise spanning six orders of magnitude and compute two complementary measures: the Grassberger-Procaccia correlation dimension D 2 D_{2} and the recurrence quantification determinism DET. For each noise level, we compare map statistics to noise-only baselines with matched length and embedding dimension, and define ε PT \\varepsilon_{\\text{PT}} as the smallest noise amplitude at which both ∣ D 2 ( ε ) − D 2 noise ∣ \\mid D_{2}(\\varepsilon) - D_{2}^{\\text{noise}} \\mid and ∣ DET ( ε ) − DET noise ∣ \\mid \\text{DET}(\\varepsilon) - \\text{DET}^{\\text{noise}} \\mid fall within pre-specified tolerance bands derived from ensemble variability. Numerical results show a robust plateau-collapse behavior: for ε ≲ 10 − 3 \\varepsilon \\lesssim 10^{- 3} , both maps retain low-dimensional fractal structure and elevated determinism, whereas around ε ≈ 10 − 1 \\varepsilon \\approx 10^{- 1} their effective dimension inflates toward the embedding dimension and DET converges to its noise baseline. Remarkably, the estimated PT is of the same order for the one-dimensional logistic and two-dimensional Hénon maps, suggesting that predictability loss in noisy low-dimensional chaos may obey a universal noise scale linked to coarse dynamical properties rather than detailed attractor geometry.",
+    "keywords": "chaotic systems; predictability threshold; correlation dimension; recurrence analysis; additive noise",
+    "number": 7,
+    "url": "https://padadanhs.github.io/tanglaw/articles/volume-1/fractal-predictability-threshold/",
+    "received": "2026-04-08",
+    "revised": "2026-08-03",
+    "accepted": "2026-09-17",
+    "apa_citation": "Relampago, R. M. S. (2026). Fractal predictability threshold for noisy chaotic systems. Tanglaw: Philippine Journal of Student and Teacher Research, 1, Article 0007. https://padadanhs.github.io/tanglaw/articles/volume-1/fractal-predictability-threshold/",
+    "date": "2026-12-02",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "slug": "neurospectra-eeg-seizure-detection",
+    "title": "NeuroSpectra: Advanced Time-Frequency Analysis of Electroencephalogram Signals Using Empirical Mode Decomposition and the Hilbert-Huang Transform for Feature Extraction and Automatic Epileptic Seizure Detection",
+    "authors": [
+      "Perie T. Miego"
+    ],
+    "affiliations": [
+      "Padada National High School, Northern Paligue, Padada, Davao del Sur"
+    ],
+    "abstract": "Background. Epileptic seizures produce nonlinear, non-stationary EEG dynamics that challenge fixed-basis analyses. This study asks whether an adaptive time-frequency pipeline, Empirical Mode Decomposition (EMD) with the Hilbert–Huang Transform (HHT), can improve window-level seizure detection in pediatric scalp EEG. Methods. EEG windows from the CHB-MIT pediatric database were preprocessed (60 Hz notch, 0.5-40 Hz band-pass, anti-aliased decimation to 128 Hz, per-window z-scoring). Each channel was decomposed into up to five intrinsic mode functions (IMFs), from which instantaneous amplitude/frequency statistics, spectral entropy, and HHT band-occupancy features were computed and concatenated with Welch bandpowers. After stratified 80/20 splitting and standardization, logistic regression and XGBoost were trained; the best model was selected by test AUC. Evaluation included ROC/PR curves, Brier score, calibration, and thresholded operating points (Youden’s J J , best F 1 F_{1} ). Results. The XGBoost classifier achieved AUC = 0.985, Average Precision = 0.990, and Brier = 0.069, indicating excellent discrimination and well-calibrated probabilities. Operating points yielded Youden’s J J accuracy = 94.7 % and best F 1 F_{1} = 0.902, with calibration closely following the ideal line for p ≥ 0.4 p \\geq 0.4 . Visualizations of IMFs and instantaneous frequency confirmed physiologically plausible energy shifts (alpha–beta to low-gamma) during ictal segments. Conclusions. Adaptive EMD-HHT features coupled with a lightweight gradient-boosted classifier provide accurate, interpretable, and reliably calibrated seizure detection at the window level, supporting future translation to portable or bedside pediatric monitoring systems.",
+    "keywords": "electroencephalogram (EEG); Empirical Mode Decomposition; Hilbert-Huang Transform; instantaneous frequency; seizure detection; pediatric epilepsy; time-frequency analysis; XGBoost.",
+    "number": 8,
+    "url": "https://padadanhs.github.io/tanglaw/articles/volume-1/neurospectra-eeg-seizure-detection/",
+    "received": "2026-05-21",
+    "revised": "2026-09-09",
+    "accepted": "2026-10-05",
+    "apa_citation": "Miego, P. T. (2026). NeuroSpectra: Advanced time-frequency analysis of electroencephalogram signals using empirical mode decomposition and the Hilbert-Huang transform for feature extraction and automatic epileptic seizure detection. Tanglaw: Philippine Journal of Student and Teacher Research, 1, Article 0008. https://padadanhs.github.io/tanglaw/articles/volume-1/neurospectra-eeg-seizure-detection/",
+    "date": "2026-12-02",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "slug": "reverseomix-triple-negative-breast-cancer",
+    "title": "REVERSEOMiX: Transcriptomic Signature Reversal-Based In-Silico Repurposing to Oppose Non-Coding RNA-Orchestrated Epigenetic Circuitry Underlying Cancer Stem-Like States and Treatment Refractoriness in Triple-Negative Breast Cancer Using LINCS L1000 and DepMap PRISM",
+    "authors": [
+      "Jessa Rasonable",
+      "Desiree Antipala",
+      "Kristine Reprosar"
+    ],
+    "affiliations": [
+      "Padada National High School, Northern Paligue, Padada, Davao del Sur"
+    ],
+    "abstract": "Background. Triple-negative breast cancer (TNBC) remains highly aggressive due to cancer stem-like (CSC) plasticity and non-coding RNA (ncRNA)-driven epigenetic circuitry promoting resistance. This study aimed to identify repurposable drugs that could reverse the residual-disease (RD) transcriptomic program linked to therapy refractoriness. Methods. Differential expression between pathologic complete response (pCR) and RD TNBC tumors from GSE25066 defined a response-anchored gene-expression signature. Each compound in the LINCS L1000 perturbation library was scored for signature reversal, and top candidates were cross-validated with DepMap PRISM drug-sensitivity data. Mechanistic annotations included molecular targets, blood-brain-barrier (BBB) permeability, and clinical status. Results. Reversal magnitude strongly correlated with enrichment significance (Pearson ≈ 0.75). Fifteen compounds achieved FDR ≤ 0.05, led by sertraline, niclosamide, metformin, lapatinib, and vorinostat. These agents converge on AMPK activation, Wnt/STAT3 inhibition, receptor-tyrosine-kinase blockade, and chromatin remodeling, processes central to CSC plasticity. Conclusions. The REVERSEOMiX framework successfully prioritized clinically plausible compounds predicted to counter ncRNA-epigenetic resistance circuits in TNBC. By anchoring reversal to therapeutic response rather than tumor presence, this approach advances outcome-driven drug repurposing and provides a practical shortlist for experimental validation.",
+    "keywords": "triple-negative breast cancer; transcriptomic signature reversal; drug repurposing; LINCS L1000; DepMap PRISM; epigenetics; cancer stem-like cells",
+    "number": 9,
+    "url": "https://padadanhs.github.io/tanglaw/articles/volume-1/reverseomix-triple-negative-breast-cancer/",
+    "received": "2026-06-15",
+    "revised": "2026-10-12",
+    "accepted": "2026-11-11",
+    "apa_citation": "Rasonable, J., Antipala, D., & Reprosar, K. (2026). REVERSEOMiX: Transcriptomic signature reversal-based in-silico repurposing to oppose non-coding RNA-orchestrated epigenetic circuitry underlying cancer stem-like states and treatment refractoriness in triple-negative breast cancer using LINCS L1000 and DepMap PRISM. Tanglaw: Philippine Journal of Student and Teacher Research, 1, Article 0009. https://padadanhs.github.io/tanglaw/articles/volume-1/reverseomix-triple-negative-breast-cancer/",
+    "date": "2026-12-02",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "slug": "chronofusion-tuberculosis-forecasting",
+    "title": "ChronoFusion: A Novel Hybridization of Takens’ Embedding Theorem for Phase Space Reconstruction and Long Short-Term Memory Networks with Grid Search Optimization for Enhanced Time Series Forecasting: A Case Study on Tuberculosis in the Philippines (2016-2023)",
+    "authors": [
+      "Maeru L. Sardido"
+    ],
+    "affiliations": [
+      "Padada National High School, Northern Paligue, Padada, Davao del Sur"
+    ],
+    "abstract": "Background. Accurate forecasting is crucial across various sectors, but it becomes particularly challenging with limited univariate time series data. This paper focuses on integrating Takens’ embedding theorem into machine learning to improve forecasting accuracy using limited datasets, with a particular emphasis on TB cases in the Philippines. Methods. This work introduces the use of machine learning model, specifically, Long Short-Term Memory Networks, which is extended by the application of Takens’ embedding for a transformation of one-dimensional data on TB cases into a multidimensional phase space. This enriched input is compared to the predictions of the standard LSTM model and the baseline SARIMA model in a thorough evaluation of the error metrics. Results. The LSTM model, improved with Takens’ embedding theorem, outperformed other standard approaches in predictive accuracy. Furthermore, the final Takens’‑LSTM generated a 24‑month ahead forecast (January 2024 to December 2025) projecting a gradual decrease from approximately 38,387 cases in January 2024 to 29,470 by December 2025, with diminishing seasonal fluctuations that illustrate its strength in capturing sustained downward trends. The enhanced model attains lower values for error metrics, which highlights its capability to uncover and utilize the hidden dynamics in the data. Conclusions. The integration of Takens’ embedding theorem into LSTM networks significantly boosts the forecasting accuracy and hence presents the potential of Takens’ embedding theorem in enriching machine learning models. This is valuable, particularly when there are restrictions regarding data. Further research could investigate if the presented approach is applicable in other domains and with other types of time series data.",
+    "keywords": "Takens’ embedding theorem, machine learning, time series forecasting, LSTM networks, data science",
+    "number": 10,
+    "url": "https://padadanhs.github.io/tanglaw/articles/volume-1/chronofusion-tuberculosis-forecasting/",
+    "received": "2026-07-07",
+    "revised": "2026-11-04",
+    "accepted": "2026-11-27",
+    "apa_citation": "Sardido, M. L. (2026). ChronoFusion: A novel hybridization of Takens’ embedding theorem for phase space reconstruction and long short-term memory networks with grid search optimization for enhanced time series forecasting: A case study on tuberculosis in the Philippines (2016-2023). Tanglaw: Philippine Journal of Student and Teacher Research, 1, Article 0010. https://padadanhs.github.io/tanglaw/articles/volume-1/chronofusion-tuberculosis-forecasting/",
+    "date": "2026-12-02",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "slug": "research-in-basic-education-editorial",
+    "title": "Research in Basic Education: The Inaugural Volume of Tanglaw",
+    "authors": [
+      "Samuel John E. Parreño"
+    ],
+    "affiliations": [
+      "Padada National High School, Northern Paligue, Padada, Davao del Sur, Philippines"
+    ],
+    "abstract": "Tanglaw began publication in March 2026 at Padada National High School. The first two articles dealt with genetic subgroup analysis in dyslexia and the topological characterization of SARS-CoV-2. With the additional studies in this volume, the journal brings together ten research articles by students and teachers, covering questions in mathematics, computational science, ecology, and public health.",
+    "keywords": "editorial; basic education; school research",
+    "number": 11,
+    "url": "https://padadanhs.github.io/tanglaw/articles/volume-1/research-in-basic-education-editorial/",
+    "date": "2026-12-02",
+    "type": "Editorial",
+    "apa_citation": "Parreño, S. J. E. (2026). Research in basic education: The inaugural volume of Tanglaw [Editorial]. Tanglaw: Philippine Journal of Student and Teacher Research, 1, Article 0011. https://padadanhs.github.io/tanglaw/articles/volume-1/research-in-basic-education-editorial/",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  }
+]

@@ -1,0 +1,1835 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>ChronoFusion: A Novel Hybridization of Takens’ Embedding Theorem for Phase Space Reconstruction and Long Short-Term Memory Networks with Grid Search Optimization for Enhanced Time Series Forecasting: A Case Study on Tuberculosis in the Philippines (2016-2023) | Tanglaw: Philippine Journal of Student and Teacher Research</title><meta content="Background. Accurate forecasting is crucial across various sectors, but it becomes particularly challenging with limited univariate time series data. This paper focuses on integrating…" name="description"/>
+<!-- Social sharing metadata -->
+<meta property="og:title" content="ChronoFusion: A Novel Hybridization of Takens’ Embedding Theorem for Phase Space Reconstruction and Long Short-Term Memory Networks with Grid Search Optimization for Enhanced Time Series Forecasting: A Case Study on Tuberculosis in the Philippines (2016-2023)"/>
+<meta property="og:description" content="This study combines Takens’ embedding and long short-term memory networks for time-series forecasting of tuberculosis in the Philippines (2016–2023)."/>
+<meta property="og:type" content="article"/>
+<meta property="og:url" content="https://padadanhs.github.io/tanglaw/articles/volume-1/chronofusion-tuberculosis-forecasting/"/>
+<meta property="og:site_name" content="Tanglaw: Philippine Journal of Student and Teacher Research"/>
+<meta property="og:locale" content="en_PH"/>
+<meta property="og:image" content="https://padadanhs.github.io/tanglaw/assets/img/social/tanglaw-preview.png"/>
+<meta property="og:image:secure_url" content="https://padadanhs.github.io/tanglaw/assets/img/social/tanglaw-preview.png"/>
+<meta property="og:image:type" content="image/png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Tanglaw journal emblem and title, published by Padada National High School."/>
+<meta property="article:published_time" content="2026-12-02"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="ChronoFusion: A Novel Hybridization of Takens’ Embedding Theorem for Phase Space Reconstruction and Long Short-Term Memory Networks with Grid Search Optimization for Enhanced Time Series Forecasting: A Case Study on Tuberculosis in the Philippines (2016-2023)"/>
+<meta name="twitter:description" content="This study combines Takens’ embedding and long short-term memory networks for time-series forecasting of tuberculosis in the Philippines (2016–2023)."/>
+<meta name="twitter:image" content="https://padadanhs.github.io/tanglaw/assets/img/social/tanglaw-preview.png"/>
+<meta name="twitter:image:alt" content="Tanglaw journal emblem and title, published by Padada National High School."/>
+<!-- End social sharing metadata -->
+<link href="https://padadanhs.github.io/tanglaw/articles/volume-1/chronofusion-tuberculosis-forecasting/" rel="canonical"/><meta content="index,follow" name="robots"/><link href="/tanglaw/assets/img/logo.png" rel="icon"/><link href="/tanglaw/assets/css/styles.css" rel="stylesheet"/><meta content="ChronoFusion: A Novel Hybridization of Takens’ Embedding Theorem for Phase Space Reconstruction and Long Short-Term Memory Networks with Grid Search Optimization for Enhanced Time Series Forecasting: A Case Study on Tuberculosis in the Philippines (2016-2023)" name="citation_title"/><meta content="Tanglaw: Philippine Journal of Student and Teacher Research" name="citation_journal_title"/><meta content="1" name="citation_volume"/><meta content="en" name="citation_language"/><meta content="https://padadanhs.github.io/tanglaw/articles/volume-1/chronofusion-tuberculosis-forecasting/article.pdf" name="citation_pdf_url"/><meta content="https://padadanhs.github.io/tanglaw/articles/volume-1/chronofusion-tuberculosis-forecasting/" name="citation_abstract_html_url"/><meta content="https://padadanhs.github.io/tanglaw/articles/volume-1/chronofusion-tuberculosis-forecasting/" name="citation_fulltext_html_url"/><meta content="Maeru L. Sardido" name="citation_author"/><meta content="Padada National High School, Northern Paligue, Padada, Davao del Sur" name="citation_author_institution"/><meta content="Takens’ embedding theorem, machine learning, time series forecasting, LSTM networks, data science" name="citation_keywords"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "ChronoFusion: A Novel Hybridization of Takens’ Embedding Theorem for Phase Space Reconstruction and Long Short-Term Memory Networks with Grid Search Optimization for Enhanced Time Series Forecasting: A Case Study on Tuberculosis in the Philippines (2016-2023)", "author": [{"@type": "Person", "name": "Maeru L. Sardido", "affiliation": {"@type": "Organization", "name": "Padada National High School, Northern Paligue, Padada, Davao del Sur"}}], "abstract": "Background. Accurate forecasting is crucial across various sectors, but it becomes particularly challenging with limited univariate time series data. This paper focuses on integrating Takens’ embedding theorem into machine learning to improve forecasting accuracy using limited datasets, with a particular emphasis on TB cases in the Philippines. Methods. This work introduces the use of machine learning model, specifically, Long Short-Term Memory Networks, which is extended by the application of Takens’ embedding for a transformation of one-dimensional data on TB cases into a multidimensional phase space. This enriched input is compared to the predictions of the standard LSTM model and the baseline SARIMA model in a thorough evaluation of the error metrics. Results. The LSTM model, improved with Takens’ embedding theorem, outperformed other standard approaches in predictive accuracy. Furthermore, the final Takens’‑LSTM generated a 24‑month ahead forecast (January 2024 to December 2025) projecting a gradual decrease from approximately 38,387 cases in January 2024 to 29,470 by December 2025, with diminishing seasonal fluctuations that illustrate its strength in capturing sustained downward trends. The enhanced model attains lower values for error metrics, which highlights its capability to uncover and utilize the hidden dynamics in the data. Conclusions. The integration of Takens’ embedding theorem into LSTM networks significantly boosts the forecasting accuracy and hence presents the potential of Takens’ embedding theorem in enriching machine learning models. This is valuable, particularly when there are restrictions regarding data. Further research could investigate if the presented approach is applicable in other domains and with other types of time series data.", "url": "https://padadanhs.github.io/tanglaw/articles/volume-1/chronofusion-tuberculosis-forecasting/", "inLanguage": "en", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Padada National High School"}, "isPartOf": {"@type": "PublicationVolume", "volumeNumber": "1", "isPartOf": {"@type": "Periodical", "name": "Tanglaw: Philippine Journal of Student and Teacher Research", "url": "https://padadanhs.github.io/tanglaw/", "publisher": {"@type": "Organization", "name": "Padada National High School"}}}, "identifier": "0010", "encoding": {"@type": "MediaObject", "contentUrl": "https://padadanhs.github.io/tanglaw/articles/volume-1/chronofusion-tuberculosis-forecasting/article.pdf", "encodingFormat": "application/pdf"}, "datePublished": "2026-12-02", "name": "ChronoFusion: A Novel Hybridization of Takens’ Embedding Theorem for Phase Space Reconstruction and Long Short-Term Memory Networks with Grid Search Optimization for Enhanced Time Series Forecasting: A Case Study on Tuberculosis in the Philippines (2016-2023)", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://padadanhs.github.io/tanglaw/articles/volume-1/chronofusion-tuberculosis-forecasting/"}, "description": "Background. Accurate forecasting is crucial across various sectors, but it becomes particularly challenging with limited univariate time series data. This paper focuses on integrating…", "license": "https://creativecommons.org/licenses/by/4.0/"}</script><meta content="2026/12/02" name="citation_publication_date"/><meta content="2026/12/02" name="citation_online_date"/><link rel="license" href="https://creativecommons.org/licenses/by/4.0/"/></head><body><a class="skip-link" href="#main">Skip to main content</a><a class="skip-link" href="#navigation">Skip to navigation</a><header class="masthead"><div class="container masthead-inner"><a class="journal-brand" href="/tanglaw/"><img alt="Tanglaw logo" src="/tanglaw/assets/img/logo.svg"/><div><span class="journal-title">Tanglaw: Philippine Journal of Student and Teacher Research</span><span class="publisher">Padada National High School</span></div></a></div><nav aria-label="Main navigation" class="main-nav" id="navigation"><div class="container"><ul><li><a href="/tanglaw/">Current</a></li><li><a href="/tanglaw/archive/">Archives</a></li><li><a aria-current="page" href="/tanglaw/articles/">Articles</a></li><li><a href="/tanglaw/about/">About</a></li><li><a href="/tanglaw/editorial-board/">Editorial Board</a></li><li><a href="/tanglaw/for-authors/">Author Guidelines</a></li><li><a href="/tanglaw/submit/">Submissions</a></li><li><a href="/tanglaw/news/">Announcements</a></li></ul></div></nav></header><main class="container article-shell" id="main"><div class="breadcrumb"><a href="/tanglaw/">Home</a> / <a href="/tanglaw/archive/">Archives</a> / <a href="/tanglaw/archive/volume-1/">Volume 1 (2026)</a> / Article 0010</div><div class="breadcrumb"><a href="/tanglaw/archive/volume-1/">Volume 1 (2026)</a> / Article 10</div><article class="paper"><header class="paper-head"><p class="article-type">Research Article · Volume 1 · Article 0010</p><h1>ChronoFusion: A Novel Hybridization of Takens’ Embedding Theorem for Phase Space Reconstruction and Long Short-Term Memory Networks with Grid Search Optimization for Enhanced Time Series Forecasting: A Case Study on Tuberculosis in the Philippines (2016-2023)</h1><p class="paper-authors">Maeru L. Sardido</p><p class="paper-affiliation">Padada National High School, Northern Paligue, Padada, Davao del Sur</p><div class="article-history"><span><strong>Received:</strong> <span data-history="received">July 7, 2026</span></span><span><strong>Revised:</strong> <span data-history="revised">November 4, 2026</span></span><span><strong>Accepted:</strong> <span data-history="accepted">November 27, 2026</span></span><span><strong>Published:</strong> <span class="publication-date" data-article="chronofusion-tuberculosis-forecasting">December 2, 2026</span></span></div><p class="paper-download"><a class="pdf-link" href="article.pdf">PDF</a> <a href="citation.ris">RIS</a> <a href="citation.bib">BibTeX</a></p><p class="article-license">© 2026 The Author(s). This article is licensed under the <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License (CC BY 4.0)</a>.</p></header><section class="paper-abstract"><h2>Abstract</h2><p><strong>Background.</strong> Accurate forecasting is crucial across
+various sectors, but it becomes particularly challenging with limited
+univariate time series data. This paper focuses on integrating Takens’
+embedding theorem into machine learning to improve forecasting accuracy
+using limited datasets, with a particular emphasis on TB cases in the
+Philippines.</p><p><strong>Methods.</strong> This work introduces the use of machine
+learning model, specifically, Long Short-Term Memory Networks, which is
+extended by the application of Takens’ embedding for a transformation of
+one-dimensional data on TB cases into a multidimensional phase space.
+This enriched input is compared to the predictions of the standard LSTM
+model and the baseline SARIMA model in a thorough evaluation of the
+error metrics.</p><p><strong>Results.</strong> The LSTM model, improved with Takens’
+embedding theorem, outperformed other standard approaches in predictive
+accuracy. Furthermore, the final Takens’‑LSTM generated a 24‑month ahead
+forecast (January 2024 to December 2025) projecting a gradual decrease
+from approximately 38,387 cases in January 2024 to 29,470 by
+December 2025, with diminishing seasonal fluctuations that illustrate
+its strength in capturing sustained downward trends. The enhanced model
+attains lower values for error metrics, which highlights its capability
+to uncover and utilize the hidden dynamics in the data.</p><p><strong>Conclusions.</strong> The integration of Takens’ embedding
+theorem into LSTM networks significantly boosts the forecasting accuracy
+and hence presents the potential of Takens’ embedding theorem in
+enriching machine learning models. This is valuable, particularly when
+there are restrictions regarding data. Further research could
+investigate if the presented approach is applicable in other domains and
+with other types of time series data.</p><p><strong>Keywords:</strong> Takens’ embedding theorem, machine learning, time series forecasting, LSTM networks, data science</p></section><nav aria-label="Article contents" class="article-contents"><strong>Contents</strong><ul><li><a href="#section-1">1 Introduction</a></li><li><a href="#section-2">2 Framework</a></li><li><a href="#section-14">3 Findings</a></li><li><a href="#section-15">4 Conclusions</a></li></ul></nav><div class="paper-body"><h2 id="section-1">1 Introduction</h2><p>Forecasting is widely applicable across various disciplines such as
+economics, environmental science, and public health. These fields share
+the common need to make accurate predictions for decision-making,
+resource management, and strategic planning (Soyiri &amp; Reidpath,
+2013). However, forecasting is complex, especially when analysts must
+rely on limited data, usually in the form of univariate time series
+(Petropoulos &amp; Spiliotis, 2021). This problem arises in most
+real-world situations, where in many cases, multiple factors combine to
+lead to an outcome, yet comprehensive data including all these
+influences is often missing (Edwards et al., 2013). Tuberculosis (TB)
+cases in the Philippines, where population density, socioeconomic
+status, healthcare infrastructure, and environmental conditions affect
+disease patterns, are but one example where data integrating all these
+variables is scarce (Lansang et al., 2021).</p><p>In this background, this paper presents a new approach: integrating
+chaos theory into the machine learning framework to improve the
+forecasting accuracy on small data source settings. Takens’ embedding
+theorem (Takens, 1981), represents a powerful method for rebuilding the
+phase space of univariate time series. This theorem enables the
+transformation of one-dimensional time series data into a
+multidimensional phase space and thereby uncovers the underlying
+dynamics affecting the observed data (Weber &amp; Oehrn, 2022).</p><p>The reconstructed phase space with inferred dynamics provides context
+for machine learning models, potentially allowing for higher accuracy
+(Raubitzek &amp; Neubauer, 2022). This is of prime importance,
+particularly for cases in which it is impossible to directly measure the
+influence of factors (Maletić et al., 2016). By using this, we attempt
+to bridge the gap between univariate data limitations and multivariate
+influences of real-world phenomena.</p><p>To validate our proposed methodology, we used the dataset for
+tuberculosis cases from the Philippines. Affected by population density,
+socioeconomic status, healthcare infrastructure, and environmental
+conditions, this dataset often exists in a univariate format: TB cases
+over time (Lansang et al., 2021; Corpuz, 2024). For this reason, the
+reconstruction of the phase space using Takens’ embedding theorem can
+artificially expand this dataset by adding dimensions for other
+influencing factors, though in an indirect manner.</p><p>This study uses Long Short‑Term Memory (LSTM) networks, which are
+specifically designed to manage complex data structures and capture
+long‑range dependencies in time series data (Bolboacă &amp; Haller,
+2023). To assess the benefit of integrating Takens’ embedding theorem
+into machine learning, we compare the error metrics of three models: an
+LSTM with Takens’ embedding, a standard LSTM without embedding, and a
+baseline SARIMA model. Through this comparative analysis of TB case
+data, we examine whether Takens’ embedding can improve forecast accuracy
+under data constraints, potentially establishing a new benchmark for
+decision‑making in all sectors. We also generate a 24‑month ahead
+forecast (January 2024 to December 2025) using the Takens’‑LSTM model to
+demonstrate its long‑term predictive capability.</p><h2 id="section-2">2 Framework</h2><h3 id="section-3"><em><strong>2.1 Definition of Terms</strong></em></h3><blockquote>
+<p><strong>Time series data</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝐗</mi><mrow><mo form="prefix" mathvariant="bold" stretchy="true">(</mo><mi>𝐭</mi><mo form="postfix" mathvariant="bold" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\mathbf{X(t)}</annotation></semantics></math><strong>.</strong>
+A time series is a sequence of data points measured at regular time
+intervals. In our context,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>t</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">X(t)</annotation></semantics></math>
+represents the monthly tuberculosis cases in the Philippines, recorded
+from January 2016 to December 2023.</p>
+<p><strong>Embedding Dimension.</strong> The number of independent
+coordinates needed to describe the state of a system. In the context of
+this study, it refers to the number of previous observations needed to
+forecast future states effectively (Allaoui et al., 2023).</p>
+<p><strong>Machine Learning (ML)</strong>. It is a subset of artificial
+intelligence that strives to devise algorithms which, given a dataset,
+can learn from it and make predictions or decisions. Machine learning
+models adaptively improve their performance as the number of samples
+available for learning increases (Rebala et al., 2019). In the context
+of this study, the LSTM is used.</p>
+<p><strong>Hyperparameters.</strong> These are pre-set parameters or
+settings that are set up before the learning process begins. Examples of
+hyperparameters include the learning rate, number of epochs, and batch
+size (Arnold et al., 2023).</p>
+</blockquote><h3 id="section-4"><em><strong>2.2 Takens’ delay embedding theorem</strong></em></h3><p>One of the central concepts in chaos theory and dynamical systems is
+Takens’ delay embedding theorem; it provides a robust method to
+reconstruct the phase space from a series of observations (Takens, 1981;
+Deyle et al., 2011). In this respect, the theorem is crucial for the
+nonlinear dynamic analysis within the time series of TB cases. It means
+that the complex dynamics of the system, influenced by different unseen
+factors, can be effectively represented in a reconstructed phase space
+using just one observable variable.</p><p><strong>Takens’ Theorem.</strong></p><p><em>Let</em>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>
+<em>be a compact manifold of dimension</em>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math><em>.
+Consider a dynamical system on</em>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>
+<em>described by a smooth diffeomorphism</em>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo>:</mo><mi>M</mi><mo>→</mo><mi>M</mi></mrow><annotation encoding="application/x-tex">\phi:M \rightarrow M</annotation></semantics></math>
+<em>and a smooth observation function</em>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>:</mo><mi>M</mi><mrow><mo mathvariant="double-struck">→</mo><mi>ℝ</mi></mrow></mrow><annotation encoding="application/x-tex">y:M\mathbb{\rightarrow R}</annotation></semantics></math><em>,
+where “smooth” means at least</em>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>C</mi><mn>2</mn></msup><annotation encoding="application/x-tex">C^{2}</annotation></semantics></math><em>.
+It is a generic property that for any given time delay</em>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>
+<em>and an embedding dimension</em>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>≥</mo><mn>2</mn><mi>d</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">m \geq 2d + 1</annotation></semantics></math><em>,
+the map</em>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Φ</mi><mo>:</mo><mi>M</mi><mo>→</mo><msup><mi>ℝ</mi><mi>d</mi></msup></mrow><annotation encoding="application/x-tex">\Phi:M \rightarrow \mathbb{R}^{d}</annotation></semantics></math><em>,
+defined by</em></p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Φ</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>y</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mi>y</mi><mrow><mo form="prefix" stretchy="true">(</mo><msup><mi>ϕ</mi><mi>τ</mi></msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">)</mo></mrow><mo>,</mo><mi>…</mi><mo>,</mo><mi>y</mi><mrow><mo form="prefix" stretchy="true">(</mo><msup><mi>ϕ</mi><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mi>m</mi><mo>−</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mi>τ</mi></mrow></msup><mrow><mo form="prefix" stretchy="true">(</mo><mi>x</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">)</mo></mrow><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\Phi(x) = \left( y(x),y\left( \phi^{\tau}(x) \right),\ldots,y\left( \phi^{(m - 1)\tau}(x) \right) \right)</annotation></semantics></math></span></p><p><em>is an embedding.</em></p><p>Floris Takens has shown that for almost any arbitrary
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>
+and sufficiently large
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>,
+the reconstructed attractor will be topologically equivalent to the
+original attractor under certain conditions. This equivalence suggests
+that the dynamical characteristics of the system can be analyzed from
+the reconstructed phase space, allowing for a deeper understanding of
+the underlying dynamics that govern the TB cases time series.</p><h3 id="section-5"><em><strong>2.2.1 Selection of Time Delay</strong></em>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" mathvariant="bold" stretchy="true">(</mo><mi>𝛕</mi><mo form="postfix" mathvariant="bold" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">\mathbf{(\tau)}</annotation></semantics></math></h3><p>Choosing the appropriate time delay
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>is
+essential for accurately reconstructing the phase space. If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>
+is too small, the resulting vectors may be parallel, providing minimal
+new information. Conversely, a large
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>
+may spread the vectors too far apart, obscuring the system’s intrinsic
+dynamics. In our analysis, we use the mutual information method to
+determine the optimal
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>,
+focusing on the initial minimum of the mutual information function. This
+minimum helps balance between redundancy and irrelevance in consecutive
+observations. The mutual information function is described as:</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>τ</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>−</mi><munderover><mo>∑</mo><mrow><mi>h</mi><mo>=</mo><mn>1</mn></mrow><mrow><mi>n</mi><mi>B</mi><mi>i</mi><mi>n</mi><mi>s</mi></mrow></munderover><mrow><munderover><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><mrow><mi>n</mi><mi>B</mi><mi>i</mi><mi>n</mi><mi>s</mi></mrow></munderover><mrow><msub><mi>P</mi><mrow><mi>h</mi><mo>,</mo><mi>k</mi></mrow></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>τ</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>log</mo><mfrac><mrow><msub><mi>P</mi><mrow><mi>h</mi><mo>,</mo><mi>k</mi></mrow></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>τ</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><mrow><msub><mi>P</mi><mi>h</mi></msub><msub><mi>P</mi><mi>k</mi></msub></mrow></mfrac></mrow></mrow></mrow><annotation encoding="application/x-tex">I(\tau) = - \sum_{h = 1}^{nBins}{\sum_{k = 1}^{nBins}{P_{h,k}(\tau)\log\frac{P_{h,k}(\tau)}{P_{h}P_{k}}}}</annotation></semantics></math></span></p><p>Here,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>P</mi><mi>k</mi></msub><annotation encoding="application/x-tex">P_{k}</annotation></semantics></math>
+is the probability of an element falling into the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>th
+bin of the
+interval<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">[</mo><msub><mi>x</mi><mo>min</mo></msub><mo>,</mo><msub><mi>x</mi><mo>max</mo></msub><mo form="postfix" stretchy="true">]</mo></mrow><annotation encoding="application/x-tex">\left\lbrack x_{\min},x_{\max} \right\rbrack</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mrow><mi>h</mi><mo>,</mo><mi>k</mi></mrow></msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>τ</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">P_{h,k}(\tau)</annotation></semantics></math>is
+the probability of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mi>i</mi></msub><annotation encoding="application/x-tex">x_{i}</annotation></semantics></math>
+being in the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>th
+bin while
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mrow><mi>i</mi><mo>+</mo><mi>τ</mi></mrow></msub><annotation encoding="application/x-tex">x_{i + \tau}</annotation></semantics></math>
+is in the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>th
+bin (Wallot &amp; Mønster, 2018).</p><h3 id="section-6"><em><strong>2.2.2 Determination of Embedding Dimension</strong></em>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" mathvariant="bold" stretchy="true">(</mo><mi>𝐦</mi><mo form="postfix" mathvariant="bold" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">\mathbf{(m)}</annotation></semantics></math></h3><p>The embedding dimension
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+is critical for properly unfolding the attractor, ensuring that
+trajectories in the reconstructed phase space do not intersect in ways
+that contradict the original system dynamics. We ascertain
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+using the method of false nearest neighbors (FNN), gradually increasing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+until the percentage of FNN falls below a specific threshold (Hegger
+&amp; Kantz, 1999). For any pair of points
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>i</mi></msub><annotation encoding="application/x-tex">p_{i}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>j</mi></msub><annotation encoding="application/x-tex">p_{j}</annotation></semantics></math>that
+are close in the <em>m</em>-dimensional space (distance less than
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϵ</mi><annotation encoding="application/x-tex">\epsilon</annotation></semantics></math>),
+we assess if they remain neighbors in the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mi>m</mi><mo>+</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(m + 1)</annotation></semantics></math>-dimensional
+space. This relationship is evaluated through the normalized distance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>i</mi></msub><annotation encoding="application/x-tex">R_{i}</annotation></semantics></math>,
+calculated as:</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>i</mi></msub><mo>=</mo><mfrac><mrow><mo form="prefix" stretchy="true">|</mo><msub><mi>x</mi><mrow><mi>i</mi><mo>+</mo><mi>m</mi><mi>τ</mi></mrow></msub><mo>−</mo><msub><mi>x</mi><mrow><mi>j</mi><mo>+</mo><mi>m</mi><mi>τ</mi></mrow></msub><mo form="postfix" stretchy="true">|</mo></mrow><mrow><mo form="prefix" stretchy="true">∥</mo><msub><mi>p</mi><mi>i</mi></msub><mo>−</mo><msub><mi>p</mi><mi>j</mi></msub><mo form="postfix" stretchy="true">∥</mo></mrow></mfrac><mo>&gt;</mo><msub><mi>R</mi><mrow><mi>t</mi><mi>r</mi></mrow></msub></mrow><annotation encoding="application/x-tex">R_{i} = \frac{\left| x_{i + m\tau} - x_{j + m\tau} \right|}{\left\| p_{i} - p_{j} \right\|} &gt; R_{tr}</annotation></semantics></math></span></p><p>If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>i</mi></msub><annotation encoding="application/x-tex">R_{i}</annotation></semantics></math>
+exceeds a predetermined threshold
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mrow><mi>t</mi><mi>r</mi></mrow></msub><annotation encoding="application/x-tex">R_{tr}</annotation></semantics></math>,
+indicating a significant distance increase with the addition of a
+dimension, the points are considered false neighbors. This method
+ensures that the chosen embedding dimension is adequate to represent the
+complexity of the dynamical system without being excessively high, which
+could complicate analysis and increase computational demands (Chelidze,
+2017). In this paper, we use the default threshold value of 0.95
+(Garcia, 2018).</p><h3 id="section-7"><em><strong>2.3 Long Short-Term Memory Network</strong></em></h3><p>The Long Short-Term Memory Network, an advanced form of Recurrent
+Neural Networks in machine learning, excels in handling the challenge of
+capturing long-term dependencies in sequence data. Central to the LSTM
+architecture are its memory cells, designed to store and manage
+information over such a long period. The operations in an LSTM cell are
+controlled by distinct gating mechanisms: the forget gate, the input
+gate, and the output gate, which all play critical roles in controlling
+the flow of information (Hochreiter &amp; Schmidhuber, 1997).</p><p>The purpose of the forget gate is to decide how much of the prior
+cell state
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>C</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">C_{t - 1}</annotation></semantics></math>
+to retain or throw away in the current cell state
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>C</mi><mi>t</mi></msub><annotation encoding="application/x-tex">C_{t}</annotation></semantics></math>.
+This operation is mathematically expressed as:</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>t</mi></msub><mo>=</mo><mi>σ</mi><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>W</mi><mi>f</mi></msub><mo>⋅</mo><mrow><mo form="prefix" stretchy="true">[</mo><msub><mi>h</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>x</mi><mi>t</mi></msub><mo form="postfix" stretchy="true">]</mo></mrow><mo>+</mo><msub><mi>b</mi><mi>f</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">f_{t} = \sigma\left( W_{f} \cdot \left\lbrack h_{t - 1},x_{t} \right\rbrack + b_{f} \right)</annotation></semantics></math></span></p><p>Here,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>f</mi><mi>t</mi></msub><annotation encoding="application/x-tex">f_{t}</annotation></semantics></math>
+is the activation vector of the forget gate at time
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>
+is the sigmoid function,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>W</mi><mi>f</mi></msub><annotation encoding="application/x-tex">W_{f}</annotation></semantics></math>
+is the weight matrix for the forget gate,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>h</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">h_{t - 1}</annotation></semantics></math>
+is the previous hidden state,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mi>t</mi></msub><annotation encoding="application/x-tex">x_{t}</annotation></semantics></math>
+is the current input, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>b</mi><mi>f</mi></msub><annotation encoding="application/x-tex">b_{f}</annotation></semantics></math>
+is the bias.</p><p>The input gate decides what new information to store in the cell
+state, consisting of a sigmoid gate that selects values to update and a
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>tanh</mo><annotation encoding="application/x-tex">\tanh</annotation></semantics></math>
+layer that generates a vector of new candidate values
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mover><mi>C</mi><mo accent="true">̃</mo></mover><mi>t</mi></msub><annotation encoding="application/x-tex">{\widetilde{C}}_{t}</annotation></semantics></math>.
+These operations are defined as:</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>i</mi><mi>t</mi></msub><mo>=</mo><mi>σ</mi><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>W</mi><mi>i</mi></msub><mo>⋅</mo><mrow><mo form="prefix" stretchy="true">[</mo><msub><mi>h</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>x</mi><mi>t</mi></msub><mo form="postfix" stretchy="true">]</mo></mrow><mo>+</mo><msub><mi>b</mi><mi>i</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">i_{t} = \sigma\left( W_{i} \cdot \left\lbrack h_{t - 1},x_{t} \right\rbrack + b_{i} \right)</annotation></semantics></math></span></p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>C</mi><mo accent="true">̃</mo></mover><mi>t</mi></msub><mo>=</mo><mo>tanh</mo><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>W</mi><mi>C</mi></msub><mo>⋅</mo><mrow><mo form="prefix" stretchy="true">[</mo><msub><mi>h</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>x</mi><mi>t</mi></msub><mo form="postfix" stretchy="true">]</mo></mrow><mo>+</mo><msub><mi>b</mi><mi>C</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">{\widetilde{C}}_{t} = \tanh\left( W_{C} \cdot \left\lbrack h_{t - 1},x_{t} \right\rbrack + b_{C} \right)</annotation></semantics></math></span></p><p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>i</mi><mi>t</mi></msub><annotation encoding="application/x-tex">i_{t}</annotation></semantics></math>
+represents the activation vector of the input gate, with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>W</mi><mi>i</mi></msub><annotation encoding="application/x-tex">W_{i}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>b</mi><mi>i</mi></msub><annotation encoding="application/x-tex">b_{i}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>W</mi><mi>C</mi></msub><annotation encoding="application/x-tex">W_{C}</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>b</mi><mi>C</mi></msub><annotation encoding="application/x-tex">b_{C}</annotation></semantics></math>
+being the respective weights and biases for the input gate and candidate
+value generation.</p><p>The cell state is updated by integrating the past state
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>C</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">C_{t - 1}</annotation></semantics></math>,
+the output from the forget gate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>f</mi><mi>t</mi></msub><annotation encoding="application/x-tex">f_{t}</annotation></semantics></math>,
+the input gate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>i</mi><mi>t</mi></msub><annotation encoding="application/x-tex">i_{t}</annotation></semantics></math>,
+and the new candidate values
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>C</mi><mi>t</mi></msub><annotation encoding="application/x-tex">C_{t}</annotation></semantics></math>
+as follows:</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mi>t</mi></msub><mo>=</mo><msub><mi>f</mi><mi>t</mi></msub><mo>⋅</mo><msub><mi>C</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>i</mi><mi>t</mi></msub><mo>⋅</mo><msub><mover><mi>C</mi><mo accent="true">̃</mo></mover><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">C_{t} = f_{t} \cdot C_{t - 1} + i_{t} \cdot {\widetilde{C}}_{t}</annotation></semantics></math></span></p><p>This formula ensures the cell state incorporates relevant historical
+information along with new, significant data.</p><p>Finally, the output gate is given by how much of the cell state
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>C</mi><mi>t</mi></msub><annotation encoding="application/x-tex">C_{t}</annotation></semantics></math>
+the current hidden state
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>h</mi><mi>t</mi></msub><annotation encoding="application/x-tex">h_{t}</annotation></semantics></math>
+is influenced by, which in turn impacts the network’s output at time
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>.
+It is formulated by:</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>o</mi><mi>t</mi></msub><mo>=</mo><mi>σ</mi><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>W</mi><mi>o</mi></msub><mo>⋅</mo><mrow><mo form="prefix" stretchy="true">[</mo><msub><mi>h</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>x</mi><mi>t</mi></msub><mo form="postfix" stretchy="true">]</mo></mrow><mo>+</mo><msub><mi>b</mi><mi>o</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">o_{t} = \sigma\left( W_{o} \cdot \left\lbrack h_{t - 1},x_{t} \right\rbrack + b_{o} \right)</annotation></semantics></math></span></p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mi>t</mi></msub><mo>=</mo><msub><mi>o</mi><mi>t</mi></msub><mo>⋅</mo><mo>tanh</mo><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>C</mi><mi>t</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">h_{t} = o_{t} \cdot \tanh{(C_{t})}</annotation></semantics></math></span></p><p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>o</mi><mi>t</mi></msub><annotation encoding="application/x-tex">o_{t}</annotation></semantics></math>
+is the activation vector of the output gate,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>W</mi><mi>o</mi></msub><annotation encoding="application/x-tex">W_{o}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>b</mi><mi>o</mi></msub><annotation encoding="application/x-tex">b_{o}</annotation></semantics></math>
+are the weights and biases of the output gate, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>h</mi><mi>t</mi></msub><annotation encoding="application/x-tex">h_{t}</annotation></semantics></math>
+is the current hidden state.</p><h3 id="section-8"><em><strong>2.4 Theoretical Justification</strong></em></h3><p>Takens’ theorem emphasizes that through the careful selection of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>,
+based on a sufficient number of observations
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>y</mi><mi>t</mi></msub><annotation encoding="application/x-tex">y_{t}</annotation></semantics></math>,
+one can construct an embedding
+vector<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mspace width="0.222em"></mspace><mo>=</mo><mspace width="0.222em"></mspace><msup><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>y</mi><mi>t</mi></msub><mo>,</mo><mspace width="0.222em"></mspace><msub><mi>y</mi><mrow><mi>t</mi><mo>−</mo><mi>τ</mi></mrow></msub><mo>,</mo><mspace width="0.222em"></mspace><msub><mi>y</mi><mrow><mi>t</mi><mo>−</mo><mn>2</mn><mi>τ</mi></mrow></msub><mo>,</mo><mi>…</mi><mo>,</mo><mspace width="0.222em"></mspace><msub><mi>y</mi><mrow><mi>t</mi><mo>−</mo><mrow><mo form="prefix" stretchy="true">(</mo><mi>m</mi><mo>−</mo><mn>1</mn><mo form="postfix" stretchy="true">)</mo></mrow><mi>τ</mi></mrow></msub><mo form="postfix" stretchy="true">)</mo></mrow><mi>T</mi></msup></mrow><annotation encoding="application/x-tex">Y_{t}\  = \ \left( y_{t},\ y_{t - \tau},\ y_{t - 2\tau},\ldots,\ y_{t - (m - 1)\tau} \right)^{T}</annotation></semantics></math>.
+This vector facilitates the reconstruction of the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mi>m</mi></msup><annotation encoding="application/x-tex">\mathbb{R}^{m}</annotation></semantics></math>
+state space of the dynamical system. We exploit the continuous and
+injective properties of the embedding
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Φ</mi><annotation encoding="application/x-tex">\Phi</annotation></semantics></math>
+and the smoothness of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math>.
+This sets the foundation for a continuous composite map
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>Φ</mi><mo accent="true">̃</mo></mover><mrow><mi>f</mi><mo>,</mo><mi>ϕ</mi></mrow></msub><mo>=</mo><msub><mi>Φ</mi><mrow><mi>f</mi><mo>,</mo><mi>ϕ</mi></mrow></msub><mo>∘</mo><mi>ϕ</mi><mo>∘</mo><msubsup><mi>Φ</mi><mrow><mi>f</mi><mo>,</mo><mi>ϕ</mi></mrow><mrow><mi>−</mi><mn>1</mn></mrow></msubsup></mrow><annotation encoding="application/x-tex">{\widetilde{\Phi}}_{f,\phi} = \Phi_{f,\phi} \circ \phi \circ \Phi_{f,\phi}^{- 1}</annotation></semantics></math>,
+enabling the progression from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mi>t</mi></msub><annotation encoding="application/x-tex">Y_{t}</annotation></semantics></math>
+to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">Y_{t + 1}</annotation></semantics></math>.
+Additionally, the continuity of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math>
+allows the creation of another continuous map
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>ϕ</mi><mo accent="true">̃</mo></mover><mo>=</mo><mi>ϕ</mi><mo>∘</mo><msubsup><mi>Φ</mi><mrow><mi>f</mi><mo>,</mo><mi>ϕ</mi></mrow><mrow><mi>−</mi><mn>1</mn></mrow></msubsup></mrow><annotation encoding="application/x-tex">\widetilde{\phi} = \phi \circ \Phi_{f,\phi}^{- 1}</annotation></semantics></math>,
+which maps
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mi>t</mi></msub><annotation encoding="application/x-tex">Y_{t}</annotation></semantics></math>
+to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>y</mi><mi>t</mi></msub><annotation encoding="application/x-tex">y_{t}</annotation></semantics></math>.
+These mappings combine to form a third continuous function
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>Φ</mi><mo>*</mo></msup><mo>=</mo><mover><mi>ϕ</mi><mo accent="true">̃</mo></mover><mo>∘</mo><msub><mover><mi>Φ</mi><mo accent="true">̃</mo></mover><mrow><mi>f</mi><mo>,</mo><mi>ϕ</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\Phi^{*} = \widetilde{\phi} \circ {\widetilde{\Phi}}_{f,\phi}</annotation></semantics></math>
+that projects
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mi>t</mi></msub><annotation encoding="application/x-tex">Y_{t}</annotation></semantics></math>
+onto
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>y</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">y_{t + 1}</annotation></semantics></math>.
+Given our understanding of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>Φ</mi><mo>*</mo></msup><annotation encoding="application/x-tex">\Phi^{*}</annotation></semantics></math>,
+we can now use the embedding vector
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mi>t</mi></msub><annotation encoding="application/x-tex">Y_{t}</annotation></semantics></math>
+to make a prediction for the next observation,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>y</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">y_{t + 1}</annotation></semantics></math>,.
+While the form of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>Φ</mi><mo>*</mo></msup><annotation encoding="application/x-tex">\Phi^{*}</annotation></semantics></math>
+is intractable, we must approximate.</p><p>Given the inherent ability of LSTM networks to deal with sequential
+data and to hold information over long time horizons through its unique
+architecture with memory cells and gates, they are particularly
+well-suited to approximate the functions necessary to model dynamical
+systems described by Takens’ theorem. The structure of an LSTM allows it
+to approximate the needed dynamics captured in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>Φ</mi><mo>*</mo></msup><annotation encoding="application/x-tex">\Phi^{*}</annotation></semantics></math>
+and provides a firm theoretical ground for using LSTM networks to
+predict
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>y</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">y_{t + 1}</annotation></semantics></math>
+from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mi>t</mi></msub><annotation encoding="application/x-tex">Y_{t}</annotation></semantics></math>.
+This adaptation harnesses the ability of the LSTM to manage the
+sequences effectively, aligning with the continuity and dependency
+traits required by the dynamical systems derived from Takens’
+theorem.</p><h3 id="section-9"><em><strong>2.5 Baseline Seasonal Autoregressive Integrated Moving
+Average Model</strong></em></h3><p>The Seasonal Autoregressive Integrated Moving Average (SARIMA) model
+serves as our baseline model for comparative forecasting analysis. The
+SARIMA model extends the Autoregressive Integrated Moving Average
+(ARIMA) framework by incorporating seasonal components, which are
+crucial for datasets exhibiting seasonal variations, such as TB cases
+data that varies with seasons (Willis et al., 2012).</p><p>A SARIMA model is characterized by several parameters:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo form="prefix" stretchy="true">(</mo><mi>p</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>d</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>q</mi><mo form="postfix" stretchy="true">)</mo></mrow><msub><mrow><mo form="prefix" stretchy="true">(</mo><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>D</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>Q</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>s</mi></msub></mrow><annotation encoding="application/x-tex">(p,\ d,\ q)(P,\ D,\ Q)_{s}</annotation></semantics></math>.
+Here,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>
+denote the number of autoregressive terms for the non-seasonal and
+seasonal components, respectively;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>
+refer to the order of differencing required to achieve stationarity for
+the non-seasonal and seasonal parts;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math>
+indicate the number of moving average terms for the non-seasonal and
+seasonal factors; and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+represents the length of the seasonal cycle (Montgomery et al.,
+2011).</p><p>The model can be mathematically expressed through the combination of
+its non-seasonal and seasonal components:</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>B</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>Φ</mi><mrow><mo form="prefix" stretchy="true">(</mo><msup><mi>B</mi><mi>s</mi></msup><mo form="postfix" stretchy="true">)</mo></mrow><msup><mi>Δ</mi><mi>d</mi></msup><msubsup><mi>Δ</mi><mi>s</mi><mi>D</mi></msubsup><mspace width="0.222em"></mspace><msub><mi>y</mi><mi>t</mi></msub><mspace width="0.222em"></mspace><mo>=</mo><mi>θ</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>B</mi><mo form="postfix" stretchy="true">)</mo></mrow><mi>Θ</mi><mrow><mo form="prefix" stretchy="true">(</mo><msup><mi>B</mi><mi>s</mi></msup><mo form="postfix" stretchy="true">)</mo></mrow><msub><mi>ϵ</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">\phi(B)\Phi\left( B^{s} \right)\Delta^{d}\Delta_{s}^{D}\ y_{t}\  = \theta(B)\Theta\left( B^{s} \right)\epsilon_{t}</annotation></semantics></math></span></p><p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+is the backshift operator,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>B</mi><mi>k</mi></msup><msub><mi>y</mi><mi>t</mi></msub><mo>=</mo><msub><mi>y</mi><mrow><mi>t</mi><mo>−</mo><mi>k</mi></mrow></msub></mrow><annotation encoding="application/x-tex">B^{k}y_{t} = y_{t - k}</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>B</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1</mn><mo>−</mo><msub><mi>ϕ</mi><mn>1</mn></msub><mi>B</mi><mo>−</mo><msub><mi>ϕ</mi><mn>2</mn></msub><msup><mi>B</mi><mn>2</mn></msup><mo>−</mo><mi>⋯</mi><mo>−</mo><msub><mi>ϕ</mi><mi>p</mi></msub><msup><mi>B</mi><mi>p</mi></msup></mrow><annotation encoding="application/x-tex">\phi(B) = 1 - \phi_{1}B - \phi_{2}B^{2} - \cdots - \phi_{p}B^{p}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Φ</mi><mrow><mo form="prefix" stretchy="true">(</mo><msup><mi>B</mi><mi>s</mi></msup><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1</mn><mo>−</mo><msub><mi>Φ</mi><mn>1</mn></msub><msup><mi>B</mi><mi>s</mi></msup><mo>−</mo><msub><mi>Φ</mi><mn>2</mn></msub><msup><mi>B</mi><mrow><mn>2</mn><mi>s</mi></mrow></msup><mo>−</mo><mi>⋯</mi><mo>−</mo><msub><mi>Φ</mi><mi>P</mi></msub><msup><mi>B</mi><mrow><mi>P</mi><mi>s</mi></mrow></msup></mrow><annotation encoding="application/x-tex">\Phi\left( B^{s} \right) = 1 - \Phi_{1}B^{s} - \Phi_{2}B^{2s} - \cdots - \Phi_{P}B^{Ps}</annotation></semantics></math>
+are the non-seasonal and seasonal autoregressive
+polynomials;<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mrow><mo form="prefix" stretchy="true">(</mo><mi>B</mi><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1</mn><mo>+</mo><msub><mi>θ</mi><mn>1</mn></msub><mi>B</mi><mo>+</mo><msub><mi>θ</mi><mn>2</mn></msub><msup><mi>B</mi><mn>2</mn></msup><mo>+</mo><mi>⋯</mi><msub><mi>θ</mi><mi>q</mi></msub><msup><mi>B</mi><mi>q</mi></msup></mrow><annotation encoding="application/x-tex">\theta(B) = 1 + \theta_{1}B + \theta_{2}B^{2} + \cdots\theta_{q}B^{q}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Θ</mi><mrow><mo form="prefix" stretchy="true">(</mo><msup><mi>B</mi><mi>s</mi></msup><mo form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>1</mn><mo>+</mo><msub><mi>Θ</mi><mn>1</mn></msub><msup><mi>B</mi><mi>s</mi></msup><mo>+</mo><msub><mi>Θ</mi><mn>2</mn></msub><msup><mi>B</mi><mrow><mn>2</mn><mi>s</mi></mrow></msup><mo>+</mo><mi>⋯</mi><mo>+</mo><msub><mi>Θ</mi><mi>Q</mi></msub><msup><mi>B</mi><mrow><mi>Q</mi><mi>s</mi></mrow></msup></mrow><annotation encoding="application/x-tex">\Theta\left( B^{s} \right) = 1 + \Theta_{1}B^{s} + \Theta_{2}B^{2s} + \cdots + \Theta_{Q}B^{Qs}</annotation></semantics></math>
+are the non-seasonal and seasonal moving average polynomials;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>Δ</mi><mi>d</mi></msup><annotation encoding="application/x-tex">\Delta^{d}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>Δ</mi><mi>s</mi><mi>D</mi></msubsup><mspace width="0.222em"></mspace></mrow><annotation encoding="application/x-tex">\Delta_{s}^{D}\ </annotation></semantics></math>
+represent the non-seasonal and seasonal differencing operators,
+respectively; and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ϵ</mi><mi>t</mi></msub><annotation encoding="application/x-tex">\epsilon_{t}</annotation></semantics></math>
+is the error term at time
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+(Montgomery et al., 2011).</p><p>The following are the steps in developing the SARIMA model (Box and
+Jenkins, 1976; Hyndman, 2001; Parreño, 2023):</p><ol type="1">
+<li><p><strong>Identification:</strong> The values of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>d</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>q</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>D</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>Q</mi></mrow><annotation encoding="application/x-tex">p,\ d,\ q,\ P,\ D,\ Q</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>will
+be determined using the autocorrelation and partial autocorrelation
+plots along with the extended sample autocorrelation function for the
+seasonal components. The values of the Akaike information criterion
+(AIC) for each tentative model are calculated, and the best model is
+selected based on the least AIC value.</p></li>
+<li><p><strong>Estimation:</strong> Once the parameters are identified,
+the conditional sums of squares will be used to estimate the
+coefficients of the model. Then, a coefficient <em>z</em>-test will be
+carried on estimating the parameters of this model.</p></li>
+<li><p><strong>Diagnostic Checking:</strong> After fitting the model,
+the residuals are checked to ensure there are no patterns (meaning
+residuals appear as white noise), which implies that the model does not
+suffer from specification errors and captures the dynamics in the data
+effectively. To accomplish this, the Ljung-Box test is employed to check
+if the model demonstrates an adequate fit.</p></li>
+<li><p><strong>Forecasting:</strong> Using the finalized model, the
+future values will be forecasted. The accuracy of these forecasts will
+be assessed through error metrics.</p></li>
+</ol><p>Using the SARIMA model as a baseline, it will be possible to assess
+the enhancement in performance achieved by LSTM models and LSTM with
+Takens’ embedding, with respect to the performance in capturing and
+predicting the complex dynamics in time series data.</p><h3 id="section-10"><em><strong>2.6 Error Metrics for Model Evaluation</strong></em></h3><p>To be able to critically compare the performance of the models and
+set a comprehensive benchmark for forecasting accuracy, we use the three
+main error metrics—mean absolute error, root mean squared error, and
+mean absolute percentage error.</p><p><strong>Mean Absolute Error (MAE).</strong> It measures the average
+magnitude of the errors in predictions and provides a clear view of real
+prediction errors on the same scale as the data. Mathematically, MAE is
+defined as:</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mi>A</mi><mi>E</mi><mspace width="0.222em"></mspace><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><mrow><mo form="prefix" stretchy="true">|</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><msub><mover><mi>y</mi><mo accent="true">̂</mo></mover><mi>i</mi></msub><mo form="postfix" stretchy="true">|</mo></mrow></mrow><annotation encoding="application/x-tex">MAE\  = \sum_{i = 1}^{n}\left| y_{i} - {\widehat{y}}_{i} \right|</annotation></semantics></math></span></p><p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>y</mi><mi>i</mi></msub><annotation encoding="application/x-tex">y_{i}</annotation></semantics></math>
+are the actual observations and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mover><mi>y</mi><mo accent="true">̂</mo></mover><mi>i</mi></msub><annotation encoding="application/x-tex">{\widehat{y}}_{i}</annotation></semantics></math>
+are the predictions.</p><p><strong>Root Mean Squared Error (RMSE).</strong> It offers a measure
+of the average magnitude of the error, giving a higher weight to large
+errors. This makes RMSE particularly useful in contexts where large
+errors are undesirable. RMSE is calculated as:</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>M</mi><mi>S</mi><mi>E</mi><mo>=</mo><msqrt><mrow><mfrac><mn>1</mn><mi>n</mi></mfrac><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msup><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><msub><mover><mi>y</mi><mo accent="true">̂</mo></mover><mi>i</mi></msub><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">RMSE = \sqrt{\frac{1}{n}\sum_{i = 1}^{n}\left( y_{i} - {\widehat{y}}_{i} \right)^{2}}</annotation></semantics></math></span></p><p><strong>Mean Absolute Percentage Error (MAPE).</strong> It is used to
+measure the accuracy of forecasted values in terms of percentage, which
+is especially useful when comparing the performance of forecasting
+across different data scales. MAPE is expressed as:</p><p><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mi>A</mi><mi>P</mi><mi>E</mi><mo>=</mo><mfrac><mrow><mn>100</mn><mi>%</mi></mrow><mi>n</mi></mfrac><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><mrow><mo form="prefix" stretchy="true">|</mo><mfrac><mrow><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><msub><mover><mi>y</mi><mo accent="true">̂</mo></mover><mi>i</mi></msub></mrow><msub><mi>y</mi><mi>i</mi></msub></mfrac><mo form="postfix" stretchy="true">|</mo></mrow></mrow><annotation encoding="application/x-tex">MAPE = \frac{100\%}{n}\sum_{i = 1}^{n}\left| \frac{y_{i} - {\widehat{y}}_{i}}{y_{i}} \right|</annotation></semantics></math></span></p><p>These metrics will be calculated for each model’s predictions against
+the validation set from the actual TB cases data (Willmott and Matsuura,
+2005; Hyndman and Koehler, 2006).</p><h3 id="section-11"><em><strong>2.7 Dataset</strong></em></h3><p>The dataset utilized in this study was provided by the Department of
+Health (DOH) sent to the researchers through the electronic Freedom of
+Information platform (eFOI). It consists of monthly TB cases in the
+Philippines, recorded from January 2016 to December 2023. Over this
+8-year span, the dataset comprises a total of ninety-six
+observations.</p><h3 id="section-12"><em><strong>2.8 Research Methodology Overview</strong></em></h3><p>This research is structured into three distinct phases to develop,
+evaluate, and compare forecasting models using a dataset comprising TB
+cases in the Philippines. Each phase is designed to build upon the
+previous.</p><p><em><strong>Phase 1: Data Preparation and Model
+Training</strong></em></p><p>The initial phase focuses on preparing the dataset for modeling. In
+line with the procedures proposed by Hyndman and Athanasopoulos (2018),
+the data was partitioned into two segments: the initial 80%
+(seventy-seven data points) was designated for model training, while the
+remaining 20% (nineteen data points) was reserved for model
+validation.</p><p>For the LSTM models (Takens’-LSTM and Univariate LSTM):</p><p><strong>Standardization:</strong> The training data is standardized
+to have a zero mean and unit variance. The standardization parameters
+(mean and standard deviation) are computed from the entire dataset (for
+the Takens’-LSTM model) and from the training data and then applied to
+the validation data (for the Univariate LSTM model).</p><p><strong>Takens’-LSTM Model:</strong> The standardized training data
+undergoes Takens’ delay embedding to transform it into a
+higher-dimensional phase space. The optimal values for the embedding
+dimension
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+time delay
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>
+are determined through preliminary analysis. The transformed data,
+consisting of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">m - 1</annotation></semantics></math>
+lagged entries are used as features and the <em>m</em>-th entry as the
+target, are used to train the LSTM.</p><p><strong>Univariate LSTM Model:</strong> This model is trained
+directly on the standardized training data without the embedding step,
+serving as a direct comparison to assess the impact of the Takens’
+embedding.</p><p><strong>For the SARIMA model:</strong></p><p>We used the <em>auto.arima</em> function from the <em>forecast</em>
+package in R to automatically fit the best SARIMA model according to the
+AIC value. We also set the <em>seasonal</em> and <em>stationary</em>
+arguments to <em>TRUE</em> to restrict the search to seasonal and
+stationary models, respectively. Furthermore, the <em>allowmean</em> and
+<em>allowdrift</em> arguments to <em>TRUE</em> so that models with drift
+terms and non-zero mean are also considered.</p><p><em><strong>Phase 2: Model Validation and Error
+Analysis</strong></em></p><p>In the second phase, each model generates forecasts corresponding to
+the validation set. This phase is crucial for testing the models’
+ability to generalize and effectively predict new, unseen data. It also
+allows for the evaluation of each model’s practical utility.</p><p>The performance of each model is quantitatively assessed using the
+following metrics, calculated based on the predictions and actual data
+from the validation set:</p><p>MAE</p><p>RMSE</p><p>MAPE</p><p><em><strong>Phase 3: Comparative Analysis, Model Selection, and
+Forecasting.</strong></em></p><p>The last step is to make a comparative analysis of the results
+obtained from the three forecasting models. Such analysis will be useful
+in determining which of the models gives the most accurate and reliable
+forecasts. Once the best model is identified, it will be used to
+generate a 24‑month ahead forecast. In this regard, an attempt would be
+made to see whether the application of Takens’ embedding theorem
+improves the ability to forecast with the LSTM model in comparison with
+the baseline model of SARIMA and the univariate LSTM.</p><h3 id="section-13"><em><strong>2.9 Software</strong></em></h3><p>The analysis is done using R version 4.2.3, which is a powerful tool
+for conducting statistical analysis, manipulating data, and applying
+machine learning techniques (Caporin, 2022). The R packages used in this
+research are:</p><p><em>nonlinearTseries.</em> Contains functions for nonlinear time
+series analysis, such as computing time delays and embedding dimensions
+in phase space reconstruction in accordance with Takens’ delay embedding
+theorem (Garcia, 2018).</p><p><em>keras.</em> Provides an R interface to Keras, a deep learning
+library built on TensorFlow, and is used for training and evaluating
+LSTM models (Hodnett &amp; Wiley, 2018).</p><p><em>forecast.</em> Offers functions for forecasting time series data,
+especially through ARIMA and SARIMA models (Hyndman &amp; Khandakar,
+2008).</p><p><em>lmtest.</em> Provides tools for hypothesis testing in linear
+models, enabling diagnostic checks for the SARIMA models (Hothorn et
+al., 2015).</p><p><em>Metrics</em>. Provides tools for performance metrics, including
+MAE, RMSE, and MAPE (Hamner et al., 2018).</p><h2 id="section-14">3 Findings</h2><p><em><strong>Takens’-LSTM Model</strong></em></p><p>The Takens’-LSTM model utilizes Takens’ embedding theorem to
+transform a univariate time series into a higher-dimensional phase
+space, enriching the input data. To reconstruct the phase space, we need
+to find the optimal values for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>.
+Figure 1 shows the AMI for various time delays in the TB cases time
+series. The optimal time delay is determined at the point where the AMI
+reaches its initial lowest value, it is calculated to be one. This delay
+signifies the time gap between consecutive observations in the phase
+space that best maximizes coordinate independence, thus effectively
+capturing the key dynamics without repetitive information (Tan et al.,
+2023).</p><p><img alt="A graph showing the average mutual information Description automatically generated" src="media/media/image4.jpg" style="width:2.78214in;height:2in"/></p><p><strong>Figure 1.</strong> Average Mutual Information for determining
+optimal time lag
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>.</p><p>Figure 2 demonstrates the calculation of the embedding dimension.
+According to the figure, the embedding dimension
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="true">(</mo><mi>m</mi><mo form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">(m)</annotation></semantics></math>
+is estimated at seven. This dimension ensures that the reconstructed
+attractor comprehensively captures the system’s dynamics (Kantz and
+Schreiber, 2004).</p><p><img alt="A graph of a computerized embedding dimension Description automatically generated" src="media/media/image5.jpg" style="width:2.86328in;height:2.05833in"/></p><p><strong>Figure 2.</strong> Visual representation of the computation
+for the embedding dimension
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>
+using FNN.</p><p>After determining the optimal values for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>,
+we then implemented the phase space reconstruction. The resulting
+Takens’ embedding matrix has seven columns of which the first six
+columns were used as features while the seventh column was used as
+target. The Takens’ embedding matrix can be found in Table 1 (Appendix
+A).</p><p>Table 2 presents the hyperparameters tested along with their
+respective values used for training and optimizing the Takens’-LSTM
+model.</p><p><strong>Table 2.</strong> List of Hyperparameters for Takens’-LSTM
+Model.</p><div class="table-scroll"><table>
+<colgroup>
+<col style="width: 49%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Hyperparameter</th>
+<th>Range of Values</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Units</td>
+<td>50, 100, 150, 200, 250, 300, 350</td>
+</tr>
+<tr class="even">
+<td>Optimizer</td>
+<td>adam, rmsprop</td>
+</tr>
+<tr class="odd">
+<td>Dropout rate</td>
+<td>0.1, 0.2, 0.3, 0.4, 0.5</td>
+</tr>
+<tr class="even">
+<td>Epochs</td>
+<td>50, 100, 150, 200, 250</td>
+</tr>
+<tr class="odd">
+<td>Batch size</td>
+<td>16, 32, 64</td>
+</tr>
+</tbody>
+</table></div><p>The grid search was implemented to determine the optimal
+hyperparameters, yielding a model with 250 units, using an <em>adam</em>
+optimizer, a dropout rate of 0.4, spanning 150 epochs, and a batch size
+of sixty-four. The training and evaluation were conducted on a split
+dataset, and the model’s predictions were rescaled (reversing the
+standardization) and compared against actual TB cases. The evaluation
+metrics were presented in Table 3.</p><p><strong>Table 3.</strong> Takens’-LSTM Model Evaluation Metrics.</p><div class="table-scroll"><table>
+<colgroup>
+<col style="width: 49%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>MAE</td>
+<td>8939.02</td>
+</tr>
+<tr class="even">
+<td>RMSE</td>
+<td>10466.4</td>
+</tr>
+<tr class="odd">
+<td>MAPE</td>
+<td>18.65%</td>
+</tr>
+</tbody>
+</table></div><p><strong>Univariate LSTM Model</strong></p><p>The univariate LSTM model was configured similarly to evaluate a
+standard approach’s effectiveness without the complexity of Takens’
+embedding. Table 4 lists the hyperparameters evaluated for training and
+optimizing the univariate LSTM model.</p><p><strong>Table 4.</strong> List of Hyperparameters for Univariate LSTM
+Model.</p><div class="table-scroll"><table>
+<colgroup>
+<col style="width: 49%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Hyperparameter</th>
+<th>Range of Values</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Units</td>
+<td>50, 100, 150, 200, 250, 300, 350</td>
+</tr>
+<tr class="even">
+<td>Optimizer</td>
+<td>adam, rmsprop</td>
+</tr>
+<tr class="odd">
+<td>Dropout rate</td>
+<td>0.1, 0.2, 0.3, 0.4, 0.5</td>
+</tr>
+<tr class="even">
+<td>Epochs</td>
+<td>50, 100, 150, 200, 250</td>
+</tr>
+<tr class="odd">
+<td>Batch size</td>
+<td>16, 32, 64</td>
+</tr>
+</tbody>
+</table></div><p>After tuning, the model’s configuration was set at 250 units, an
+<em>adam</em> optimizer, a dropout rate of 0.1, 150 epochs, and a batch
+size of sixty-four. A look-back value of six was used, which means the
+model was trained on sequences of six previous time steps to predict the
+next value. This value was chosen to coincide with the six columns used
+as features in the Takens’-LSTM model. Then, the model was trained and
+tested on the standardized univariate dataset. The performance metrics
+recorded were presented in Table 5.</p><p><strong>Table 5.</strong> Univariate LSTM Model Evaluation
+Metrics</p><div class="table-scroll"><table>
+<colgroup>
+<col style="width: 49%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>MAE</td>
+<td>13679.78</td>
+</tr>
+<tr class="even">
+<td>RMSE</td>
+<td>16483.47</td>
+</tr>
+<tr class="odd">
+<td>MAPE</td>
+<td>28.20%</td>
+</tr>
+</tbody>
+</table></div><p><strong>Baseline SARIMA Model</strong></p><p>For a traditional approach, a SARIMA model was developed using
+automatic model selection based on the AIC in R, resulting in
+SARIMA(1,0,0)(1,0,0)<sub>12</sub> with non-zero mean configuration. We
+analyzed the coefficients and the residuals of the model. As seen, the
+SARIMA model presented significant coefficients, since the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>-values
+from the <em>z</em>-test of coefficients were smaller than 0.05 (Table
+6). Moreover, in the Ljung-Box test, the evidence was not enough to
+consider that the model was inadequate
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>-value
+= 0.5779).</p><p><strong>Table 6.</strong> Coefficient Estimate of the SARIMA
+Model</p><div class="table-scroll"><table>
+<colgroup>
+<col style="width: 19%"/>
+<col style="width: 23%"/>
+<col style="width: 23%"/>
+<col style="width: 17%"/>
+<col style="width: 15%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Metric</th>
+<th>Estimate</th>
+<th>Std. Error</th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>𝐳</mi><annotation encoding="application/x-tex">\mathbf{z}</annotation></semantics></math>-value</th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>𝐩</mi><annotation encoding="application/x-tex">\mathbf{p}</annotation></semantics></math>-value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>AR (1)</td>
+<td>7.8121e-01</td>
+<td>7.1366e-02</td>
+<td>10.9466</td>
+<td>&lt;0.05</td>
+</tr>
+<tr class="even">
+<td>SAR (1)</td>
+<td>4.6287e-01</td>
+<td>1.0279e-01</td>
+<td>4.5030</td>
+<td>&lt;0.05</td>
+</tr>
+<tr class="odd">
+<td>Intercept</td>
+<td>2.9352e+04</td>
+<td>3.2950e+03</td>
+<td>8.9081</td>
+<td>&lt;0.05</td>
+</tr>
+</tbody>
+</table></div><p>With the objective of appraising the model’s performance, the error
+metrics are presented in Table 7 using the test data. Further, the
+Shapiro-Wilk normality test was implemented on the forecast errors and
+found that they were normally distributed
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mspace width="0.222em"></mspace><mn>0.8939</mn></mrow><annotation encoding="application/x-tex">p = \ 0.8939</annotation></semantics></math>).
+The ACF and PACF plots of the forecast errors were shown in Figure 3 and
+Figure 4, respectively. It can be observed that the lags are within the
+acceptable limits indicating that the correlations are close to zero.
+Hence, the SARIMA(1,0,0)(1,0,0)<sub>12</sub> model found is a perfect
+fit.</p><p><strong>Table 7.</strong> SARIMA Model Evaluation Metrics</p><div class="table-scroll"><table>
+<colgroup>
+<col style="width: 49%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>MAE</td>
+<td>14054.37</td>
+</tr>
+<tr class="even">
+<td>RMSE</td>
+<td>15512.68</td>
+</tr>
+<tr class="odd">
+<td>MAPE</td>
+<td>29.67%</td>
+</tr>
+</tbody>
+</table></div><p><img alt="Figure 3. ACF plot of the forecast errors of the SARIMA model." src="media/media/image6.jpg" style="width:2.82309in;height:2.25833in"/></p><p><strong>Figure 3.</strong> ACF plot of the forecast errors of the
+SARIMA model.</p><p><img alt="Figure 4. PACF plot of the forecast errors of the SARIMA model." src="media/media/image7.jpg" style="width:2.88819in;height:2.31042in"/></p><p><strong>Figure 4.</strong> PACF plot of the forecast errors of the
+SARIMA model.</p><p><strong>Comparative Analysis</strong></p><p>It is evident from Table 8 and Figure 5 that the Takens’-LSTM model
+outperformed the other models across all key metrics, shown by smaller
+error metrics, with the Takens’-LSTM model metrics being lower than
+those of the other models. Furthermore, the MAPE Takens’-LSTM model
+indicates a good forecasting accuracy whereas the rest of the models
+have reasonable forecasting accuracies (Lewis, 1982). This highlights
+the advantage of integrating Takens’ embedding theorem into machine
+learning frameworks. This integration allows the model to capture more
+complex dynamics within the data, improving predictive accuracy
+significantly. The univariate LSTM model, while useful for capturing
+long-term dependencies, did not perform as well as the Takens’-LSTM
+model, highlighting the added value of the Takens’ embedding in handling
+complex temporal patterns.</p><p><strong>Table 8.</strong> Model Performance Comparison.</p><div class="table-scroll"><table>
+<colgroup>
+<col style="width: 27%"/>
+<col style="width: 28%"/>
+<col style="width: 24%"/>
+<col style="width: 20%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Model</th>
+<th>MAE</th>
+<th>RMSE</th>
+<th>MAPE</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Takens’-LSTM</td>
+<td>8939.02</td>
+<td>10466.4</td>
+<td>18.65%</td>
+</tr>
+<tr class="even">
+<td>Univariate LSTM</td>
+<td>13679.78</td>
+<td>16483.47</td>
+<td>28.20%</td>
+</tr>
+<tr class="odd">
+<td>SARIMA</td>
+<td>14054.37</td>
+<td>15512.68</td>
+<td>29.67%</td>
+</tr>
+</tbody>
+</table></div><p><img alt="Figure 5. Model Performance Comparison Based on MAPE." src="media/media/image8.jpg" style="width:2.88819in;height:2.31042in"/></p><p><strong>Figure 5.</strong> Model Performance Comparison Based on
+MAPE.</p><p>The problem with a SARIMA model, though very useful for seasonal data
+predictions, lay in its linearity assumptions (Wheelwright et al., 1998)
+and was not able to pick up the nonlinear intricacies the Takens’-LSTM
+could model. This comparative analysis showed that newer machine
+learning models, especially when integrating Takens’ embedding theorem,
+can show massive improvements over traditional statistical methods for
+forecasting tasks.</p><p>These results indicate that the further exploration of Takens’
+embedding theorem across other machine learning models and a variety of
+datasets may extend the understanding and application of this new
+method, moving toward revamping forecasting models in epidemiology and
+beyond.</p><p><strong>Forecast Application</strong></p><p>To demonstrate real‑world utility, the Takens’‑LSTM model was then
+used to produce a 24‑month ahead forecast (January 2024 to
+December 2025). Table 9 shows these projected monthly TB cases. The
+results reveal a gradual, consistent decline in case numbers with
+increasingly muted seasonal peaks. This suggests that, under current
+dynamics, TB incidence in the Philippines may stabilize at lower levels
+by late 2025.</p><p><strong>Table 9.</strong> Takens’‑LSTM 24‑Month Ahead Forecast.</p><div class="table-scroll"><table>
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 27%"/>
+<col style="width: 22%"/>
+<col style="width: 24%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>2024 Month</strong></th>
+<th><strong>Cases</strong></th>
+<th><strong>2025 Month</strong></th>
+<th><strong>Cases</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Jan</td>
+<td>38 896.95</td>
+<td>Jan</td>
+<td>30 882.73</td>
+</tr>
+<tr class="even">
+<td>Feb</td>
+<td>37 394.90</td>
+<td>Feb</td>
+<td>30 668.76</td>
+</tr>
+<tr class="odd">
+<td>Mar</td>
+<td>36 055.97</td>
+<td>Mar</td>
+<td>30 479.77</td>
+</tr>
+<tr class="even">
+<td>Apr</td>
+<td>35 021.44</td>
+<td>Apr</td>
+<td>30 311.62</td>
+</tr>
+<tr class="odd">
+<td>May</td>
+<td>34 169.77</td>
+<td>May</td>
+<td>30 161.77</td>
+</tr>
+<tr class="even">
+<td>Jun</td>
+<td>33 514.99</td>
+<td>Jun</td>
+<td>30 027.95</td>
+</tr>
+<tr class="odd">
+<td>Jul</td>
+<td>32 995.81</td>
+<td>Jul</td>
+<td>29 908.23</td>
+</tr>
+<tr class="even">
+<td>Aug</td>
+<td>32 485.41</td>
+<td>Aug</td>
+<td>29 800.95</td>
+</tr>
+<tr class="odd">
+<td>Sep</td>
+<td>32 069.97</td>
+<td>Sep</td>
+<td>29 704.66</td>
+</tr>
+<tr class="even">
+<td>Oct</td>
+<td>31 711.69</td>
+<td>Oct</td>
+<td>29 618.10</td>
+</tr>
+<tr class="odd">
+<td>Nov</td>
+<td>31 399.15</td>
+<td>Nov</td>
+<td>29 540.20</td>
+</tr>
+<tr class="even">
+<td>Dec</td>
+<td>31 124.87</td>
+<td>Dec</td>
+<td>29 470.02</td>
+</tr>
+</tbody>
+</table></div><h2 id="section-15">4 Conclusions</h2><p><em><strong>Summary of Findings</strong></em></p><p>The current study evaluated whether Takens’ embedding
+theorem-enhanced ML could improve the forecasting of TB cases in the
+Philippines, hence marking an important advance over the traditional
+forecasting method. Combining Takens’ embedding theorem with LSTM
+networks yielded higher forecast accuracy than univariate LSTM models
+and traditional SARIMA models.</p><p>Our results showed that the high-dimensional phase space
+reconstruction, proposed in the Takens’-LSTM model, is significantly
+better than the other benchmarked models. It implies that the
+application of the theory of chaos in machine learning may capture some
+complex dynamics not realized by conventional approaches. In detail, the
+Takens’ LSTM model performed better with a MAPE of 18.65%, outperforming
+the univariate LSTM and SARIMA with 28.20% and 29.67%, respectively. The
+results thus underline the potential of the integration of theoretical
+mathematical approaches with practical machine learning techniques for
+improvement in predictive accuracy in complex systems such as
+epidemiological forecasting. Furthermore, the 24‑month ahead forecast
+produced by the Takens’‑LSTM projects a steady decline, from
+approximately 38,897 cases in January  2024 to about 29,470 by
+December 2025, demonstrating its utility for long‑term planning.</p><p><em><strong>Limitations of the Study</strong></em></p><p>The research has its limitations. The intricacy of phase space
+reconstruction requires the fine adjustment of parameters such as the
+embedding dimension and time delay, which is time-consuming and
+parameter value sensitive. Besides, although results are encouraging,
+the models’ performance might change with other datasets or under other
+epidemiological conditions, which suggests potential variability
+regarding the applicability of Takens’-LSTM models.</p><p>Several challenges are presented in extending these results to other
+diseases or other forecasting applications. On the other hand, for
+diseases with less regular reporting or of lower incidence, there may
+not be enough data to afford effective model training without
+overfitting. Moreover, the success of the Takens’ embedding relies
+primarily on the underlying dynamics of the dataset, which might not
+always exhibit clear or detectable chaotic properties.</p><p><em><strong>Implications and Applications</strong></em></p><p>Despite these challenges, our findings show potential applications
+for public health monitoring. For example, health agencies can integrate
+this Takens’ embedding theorem-enhanced LSTM model into their current
+digital health platforms to receive more accurate forecasts of TB
+incidence. Such integration may provide timely resource allocation for
+vaccines and medical personnel. That further shows the utility of the
+model in collaborative pilot studies with local health departments for
+validation in a real-world setting.</p><p><strong>Data Availability Statement.</strong></p><p>The data will be shared by the researchers upon reasonable request,
+subject to permission from the Epidemiology Bureau of the DOH.</p><h2 id="references">References</h2><ol class="scholarly-references"><li>Allaoui, M., Kherfi, M. L., Cheriet, A., &amp; Bouchachia, A. (2023).
+Unified embedding and clustering. <em>Expert Systems with
+Applications</em>, 121923.</li><li>Arnold, C., Biedebach, L., Küpfer, A., &amp; Neunhoeffer, M. (2023).
+The role of hyperparameters in machine learning models and how to tune
+them. <em>Political Science Research and Methods</em>, 1-8.</li><li>Bolboacă, R., &amp; Haller, P. (2023). Performance analysis of long
+short-term memory predictive neural networks on time series
+data. <em>Mathematics</em>, <em>11</em>(6), 1432.</li><li>Box, G., &amp; Jenkins, G. (1976). <em>Time Series Analysis,
+Forecasting and Control</em>, San Francisco: Holden-Day.</li><li>Caporin, M. (2022). <em>Statistical Analysis of Financial Data: with
+Examples in R</em>.</li><li>Chelidze, D. (2017). Reliable estimation of minimum embedding
+dimension through statistical analysis of nearest neighbors. <em>Journal
+of Computational and Nonlinear Dynamics, 12</em>(5), 051024.</li><li>Corpuz, J. C. G. (2024). Tuberculosis cases in the Philippines: A new
+public health crisis?. <em>Journal of Public Health</em>, fdae043.</li><li>Deyle, E. R., &amp; Sugihara, G. (2011). Generalized theorems for
+nonlinear state space reconstruction. <em>Plos One, 6</em>(3),
+e18295.</li><li>Edwards, R. T., Charles, J. M., &amp; Lloyd-Williams, H. (2013).
+Public health economics: a systematic review of guidance for the
+economic evaluation of public health interventions and discussion of key
+methodological issues. <em>BMC public health</em>, <em>13</em>,
+1-13.</li><li>Garcia, C. A. (2018). NonlinearTseries: nonlinear time series
+analysis. <em>URL https://CRAN. R-project. org/package=
+nonlinearTseries. R package version 0.2</em>, <em>6</em>, 233.</li><li>Hamner, B., Frasco, M., &amp; LeDell, E. (2018). Package
+‘Metrics’. <em>R Foundation for Statistical Computing</em>.</li><li>Hegger, R., &amp; Kantz, H. (1999). Improved false nearest neighbor
+method to detect determinism in time series data. <em>Physical Review E,
+60</em>(4), 4970.</li><li>Hochreiter, S., &amp; Schmidhuber, J. (1997). Long short-term memory.
+Neural computation, 9(8), 1735-1780.</li><li>Hodnett, M., &amp; Wiley, J. F. (2018). <em>R Deep Learning
+Essentials: A step-by-step guide to building deep learning models using
+TensorFlow, Keras, and MXNet</em>. Packt Publishing Ltd.</li><li>Hothorn, T., Zeileis, A., Farebrother, R. W., Cummins, C., Millo, G.,
+Mitchell, D., &amp; Zeileis, M. A. (2015). Package ‘lmtest’. <em>Testing
+linear regression models. https://cran. r-project.
+org/web/packages/lmtest/lmtest. pdf. Accessed</em>, <em>6</em>.</li><li>Hyndman, R. (2001). Box-Jenkins modeling. <em>In Regional Symposium
+on Environment and Natural Resources.</em></li><li>Hyndman, R. J., &amp; Khandakar, Y. (2008). Automatic time series
+forecasting: the forecast package for R. <em>Journal of statistical
+software</em>, <em>27</em>, 1-22.</li><li>Hyndman, R. J., &amp; Koehler, A. B. (2006). Another look at measures
+of forecast accuracy. <em>International journal of
+forecasting</em>, <em>22</em>(4), 679-688.</li><li>Kantz, H., &amp; Schreiber, T. (2004). <em>Nonlinear time series
+analysis</em> (2nd ed.). Cambridge, UK: Cambridge University Press.</li><li>Lansang, M. A. D., Alejandria, M. M., Law, I., Juban, N. R.,
+Amarillo, M. L. E., Sison, O. T., ... &amp; Philippine NTPS 2016 Group.
+(2021). High TB burden and low notification rates in the Philippines:
+The 2016 national TB prevalence survey. <em>PloS
+one</em>, <em>16</em>(6), e0252240.</li><li>Lewis, C. (1982). <em>Industrial and business forecasting
+methods.</em> London: Butterworths.</li><li>Maletić, S., Zhao, Y., &amp; Rajković, M. (2016). Persistent
+topological features of dynamical systems. <em>Chaos: An
+Interdisciplinary Journal of Nonlinear Science</em>, <em>26</em>(5).</li><li>Montgomery, D., Jennings, C., &amp; Kulachi, M. (2011). Introduction
+to time series analysis and forecasting (2nd ed.). Wiley.</li><li>Parreño, S. J. (2023). Forecasting the total non-coincidental monthly
+system peak demand in the Philippines: a comparison of seasonal
+autoregressive integrated moving average models and artificial neural
+networks. <em>International Journal of Energy Economics and Policy,
+13</em>(5), 544-552.</li><li>Petropoulos, F., &amp; Spiliotis, E. (2021). The wisdom of the data:
+Getting the most out of univariate time series
+forecasting. <em>Forecasting</em>, <em>3</em>(3), 478-497.</li><li>Raubitzek, S., &amp; Neubauer, T. (2022). Reconstructed Phase Spaces
+and LSTM Neural Network Ensemble Predictions. <em>Engineering
+Proceedings</em>, <em>18</em>(1), 40.</li><li>Rebala, G., Ravi, A., Churiwala, S., Rebala, G., Ravi, A., &amp;
+Churiwala, S. (2019). Machine learning definition and basics. <em>An
+introduction to machine learning</em>, 1-17.</li><li>Soyiri, I. N., &amp; Reidpath, D. D. (2013). An overview of health
+forecasting. <em>Environmental health and preventive
+medicine</em>, <em>18</em>, 1-9.</li><li>Takens, F. (1981). <em>Dynamical Systems and Turbulence. Detecting
+Strange Attractors in Turbulence.</em> Berlin, Springer.</li><li>Tan, E., Algar, S., Corrêa, D., Small, M., Stemler, T., &amp; Walker,
+D. (2023). Selecting embedding delays: An overview of embedding
+techniques and a new method using persistent homology. <em>Chaos: An
+Interdisciplinary Journal of Nonlinear Science</em>, <em>33</em>(3).</li><li>Wallot, S., &amp; Mønster, D. (2018). Calculation of average mutual
+information (AMI) and false-nearest neighbors (FNN) for the estimation
+of embedding parameters of multidimensional time series in matlab.
+<em>Frontiers in Psychology, 9</em>, 365315.</li><li>Weber, I., &amp; Oehrn, C. R. (2022). NoLiTiA: an open-source toolbox
+for non-linear time series analysis. <em>Frontiers in
+Neuroinformatics</em>, <em>16</em>, 876012.</li><li>Wheelwright, S., Makridakis, S., &amp; Hyndman, R. J.
+(1998). <em>Forecasting: methods and applications</em>. John Wiley &amp;
+Sons.</li><li>Willis, M. D., Winston, C. A., Heilig, C. M., Cain, K. P., Walter, N.
+D., &amp; Mac Kenzie, W. R. (2012). Seasonality of tuberculosis in the
+United States, 1993–2008. <em>Clinical infectious diseases, 54</em>(11),
+1553-1560.</li><li>Willmott, C. J., &amp; Matsuura, K. (2005). Advantages of the mean
+absolute error (MAE) over the root mean square error (RMSE) in assessing
+average model performance. <em>Climate research</em>, <em>30</em>(1),
+79-82</li></ol><div class="table-scroll"><table style="width:100%;">
+<colgroup>
+<col style="width: 14%"/>
+<col style="width: 14%"/>
+<col style="width: 14%"/>
+<col style="width: 14%"/>
+<col style="width: 14%"/>
+<col style="width: 14%"/>
+<col style="width: 14%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>𝐭</mi><annotation encoding="application/x-tex">\mathbf{t}</annotation></semantics></math></span></th>
+<th><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝐭</mi><mo mathvariant="bold">−</mo><mn>𝟏</mn></mrow><annotation encoding="application/x-tex">\mathbf{t - 1}</annotation></semantics></math></span></th>
+<th><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝐭</mi><mo mathvariant="bold">−</mo><mn>𝟐</mn></mrow><annotation encoding="application/x-tex">\mathbf{t - 2}</annotation></semantics></math></span></th>
+<th><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝐭</mi><mo mathvariant="bold">−</mo><mn>𝟑</mn></mrow><annotation encoding="application/x-tex">\mathbf{t - 3}</annotation></semantics></math></span></th>
+<th><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝐭</mi><mo mathvariant="bold">−</mo><mn>𝟒</mn></mrow><annotation encoding="application/x-tex">\mathbf{t - 4}</annotation></semantics></math></span></th>
+<th><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝐭</mi><mo mathvariant="bold">−</mo><mn>𝟓</mn></mrow><annotation encoding="application/x-tex">\mathbf{t - 5}</annotation></semantics></math></span></th>
+<th><span class="math-scroll"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝐭</mi><mo mathvariant="bold">−</mo><mn>𝟔</mn></mrow><annotation encoding="application/x-tex">\mathbf{t - 6}</annotation></semantics></math></span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>-0.57102041</td>
+<td>-0.25692276</td>
+<td>-0.20985273</td>
+<td>-0.40538298</td>
+<td>-0.5300851</td>
+<td>-0.43482964</td>
+<td>-0.61440961</td>
+</tr>
+<tr class="even">
+<td>-0.25692276</td>
+<td>-0.20985273</td>
+<td>-0.40538298</td>
+<td>-0.5300851</td>
+<td>-0.43482964</td>
+<td>-0.61440961</td>
+<td>-0.27934237</td>
+</tr>
+<tr class="odd">
+<td>-0.20985273</td>
+<td>-0.40538298</td>
+<td>-0.5300851</td>
+<td>-0.43482964</td>
+<td>-0.61440961</td>
+<td>-0.27934237</td>
+<td>-0.28090394</td>
+</tr>
+<tr class="even">
+<td>-0.40538298</td>
+<td>-0.5300851</td>
+<td>-0.43482964</td>
+<td>-0.61440961</td>
+<td>-0.27934237</td>
+<td>-0.28090394</td>
+<td>-0.25391117</td>
+</tr>
+<tr class="odd">
+<td>-0.5300851</td>
+<td>-0.43482964</td>
+<td>-0.61440961</td>
+<td>-0.27934237</td>
+<td>-0.28090394</td>
+<td>-0.25391117</td>
+<td>-0.40393296</td>
+</tr>
+<tr class="even">
+<td>-0.43482964</td>
+<td>-0.61440961</td>
+<td>-0.27934237</td>
+<td>-0.28090394</td>
+<td>-0.25391117</td>
+<td>-0.40393296</td>
+<td>-0.88054491</td>
+</tr>
+<tr class="odd">
+<td>-0.61440961</td>
+<td>-0.27934237</td>
+<td>-0.28090394</td>
+<td>-0.25391117</td>
+<td>-0.40393296</td>
+<td>-0.88054491</td>
+<td>-0.43739506</td>
+</tr>
+<tr class="even">
+<td>-0.27934237</td>
+<td>-0.28090394</td>
+<td>-0.25391117</td>
+<td>-0.40393296</td>
+<td>-0.88054491</td>
+<td>-0.43739506</td>
+<td>-0.37437476</td>
+</tr>
+<tr class="odd">
+<td>-0.28090394</td>
+<td>-0.25391117</td>
+<td>-0.40393296</td>
+<td>-0.88054491</td>
+<td>-0.43739506</td>
+<td>-0.37437476</td>
+<td>-0.12898597</td>
+</tr>
+<tr class="even">
+<td>-0.25391117</td>
+<td>-0.40393296</td>
+<td>-0.88054491</td>
+<td>-0.43739506</td>
+<td>-0.37437476</td>
+<td>-0.12898597</td>
+<td>-1.04584773</td>
+</tr>
+<tr class="odd">
+<td>-0.40393296</td>
+<td>-0.88054491</td>
+<td>-0.43739506</td>
+<td>-0.37437476</td>
+<td>-0.12898597</td>
+<td>-1.04584773</td>
+<td>-0.51123478</td>
+</tr>
+<tr class="even">
+<td>-0.88054491</td>
+<td>-0.43739506</td>
+<td>-0.37437476</td>
+<td>-0.12898597</td>
+<td>-1.04584773</td>
+<td>-0.51123478</td>
+<td>-0.74424259</td>
+</tr>
+<tr class="odd">
+<td>-0.43739506</td>
+<td>-0.37437476</td>
+<td>-0.12898597</td>
+<td>-1.04584773</td>
+<td>-0.51123478</td>
+<td>-0.74424259</td>
+<td>-0.63805617</td>
+</tr>
+<tr class="even">
+<td>-0.37437476</td>
+<td>-0.12898597</td>
+<td>-1.04584773</td>
+<td>-0.51123478</td>
+<td>-0.74424259</td>
+<td>-0.63805617</td>
+<td>-0.40716763</td>
+</tr>
+<tr class="odd">
+<td>-0.12898597</td>
+<td>-1.04584773</td>
+<td>-0.51123478</td>
+<td>-0.74424259</td>
+<td>-0.63805617</td>
+<td>-0.40716763</td>
+<td>-0.64430243</td>
+</tr>
+<tr class="even">
+<td>-1.04584773</td>
+<td>-0.51123478</td>
+<td>-0.74424259</td>
+<td>-0.63805617</td>
+<td>-0.40716763</td>
+<td>-0.64430243</td>
+<td>-0.52461962</td>
+</tr>
+<tr class="odd">
+<td>-0.51123478</td>
+<td>-0.74424259</td>
+<td>-0.63805617</td>
+<td>-0.40716763</td>
+<td>-0.64430243</td>
+<td>-0.52461962</td>
+<td>-0.5364429</td>
+</tr>
+<tr class="even">
+<td>-0.74424259</td>
+<td>-0.63805617</td>
+<td>-0.40716763</td>
+<td>-0.64430243</td>
+<td>-0.52461962</td>
+<td>-0.5364429</td>
+<td>-0.91924942</td>
+</tr>
+<tr class="odd">
+<td>-0.63805617</td>
+<td>-0.40716763</td>
+<td>-0.64430243</td>
+<td>-0.52461962</td>
+<td>-0.5364429</td>
+<td>-0.91924942</td>
+<td>-0.07723124</td>
+</tr>
+<tr class="even">
+<td>-0.40716763</td>
+<td>-0.64430243</td>
+<td>-0.52461962</td>
+<td>-0.5364429</td>
+<td>-0.91924942</td>
+<td>-0.07723124</td>
+<td>-0.04800767</td>
+</tr>
+<tr class="odd">
+<td>-0.64430243</td>
+<td>-0.52461962</td>
+<td>-0.5364429</td>
+<td>-0.91924942</td>
+<td>-0.07723124</td>
+<td>-0.04800767</td>
+<td>-0.14683243</td>
+</tr>
+<tr class="even">
+<td>-0.52461962</td>
+<td>-0.5364429</td>
+<td>-0.91924942</td>
+<td>-0.07723124</td>
+<td>-0.04800767</td>
+<td>-0.14683243</td>
+<td>-0.23662242</td>
+</tr>
+<tr class="odd">
+<td>-0.5364429</td>
+<td>-0.91924942</td>
+<td>-0.07723124</td>
+<td>-0.04800767</td>
+<td>-0.14683243</td>
+<td>-0.23662242</td>
+<td>-0.11515496</td>
+</tr>
+<tr class="even">
+<td>-0.91924942</td>
+<td>-0.07723124</td>
+<td>-0.04800767</td>
+<td>-0.14683243</td>
+<td>-0.23662242</td>
+<td>-0.11515496</td>
+<td>-0.31191216</td>
+</tr>
+<tr class="odd">
+<td>-0.07723124</td>
+<td>-0.04800767</td>
+<td>-0.14683243</td>
+<td>-0.23662242</td>
+<td>-0.11515496</td>
+<td>-0.31191216</td>
+<td>0.06353269</td>
+</tr>
+<tr class="even">
+<td>-0.04800767</td>
+<td>-0.14683243</td>
+<td>-0.23662242</td>
+<td>-0.11515496</td>
+<td>-0.31191216</td>
+<td>0.06353269</td>
+<td>0.13503006</td>
+</tr>
+<tr class="odd">
+<td>-0.14683243</td>
+<td>-0.23662242</td>
+<td>-0.11515496</td>
+<td>-0.31191216</td>
+<td>0.06353269</td>
+<td>0.13503006</td>
+<td>-0.09518924</td>
+</tr>
+<tr class="even">
+<td>-0.23662242</td>
+<td>-0.11515496</td>
+<td>-0.31191216</td>
+<td>0.06353269</td>
+<td>0.13503006</td>
+<td>-0.09518924</td>
+<td>0.60338803</td>
+</tr>
+<tr class="odd">
+<td>-0.11515496</td>
+<td>-0.31191216</td>
+<td>0.06353269</td>
+<td>0.13503006</td>
+<td>-0.09518924</td>
+<td>0.60338803</td>
+<td>-0.04599994</td>
+</tr>
+<tr class="even">
+<td>-0.31191216</td>
+<td>0.06353269</td>
+<td>0.13503006</td>
+<td>-0.09518924</td>
+<td>0.60338803</td>
+<td>-0.04599994</td>
+<td>-0.84496354</td>
+</tr>
+<tr class="odd">
+<td>0.06353269</td>
+<td>0.13503006</td>
+<td>-0.09518924</td>
+<td>0.60338803</td>
+<td>-0.04599994</td>
+<td>-0.84496354</td>
+<td>0.57784529</td>
+</tr>
+<tr class="even">
+<td>0.13503006</td>
+<td>-0.09518924</td>
+<td>0.60338803</td>
+<td>-0.04599994</td>
+<td>-0.84496354</td>
+<td>0.57784529</td>
+<td>0.34539518</td>
+</tr>
+<tr class="odd">
+<td>-0.09518924</td>
+<td>0.60338803</td>
+<td>-0.04599994</td>
+<td>-0.84496354</td>
+<td>0.57784529</td>
+<td>0.34539518</td>
+<td>0.64242716</td>
+</tr>
+<tr class="even">
+<td>0.60338803</td>
+<td>-0.04599994</td>
+<td>-0.84496354</td>
+<td>0.57784529</td>
+<td>0.34539518</td>
+<td>0.64242716</td>
+<td>0.11863363</td>
+</tr>
+<tr class="odd">
+<td>-0.04599994</td>
+<td>-0.84496354</td>
+<td>0.57784529</td>
+<td>0.34539518</td>
+<td>0.64242716</td>
+<td>0.11863363</td>
+<td>0.33736427</td>
+</tr>
+<tr class="even">
+<td>-0.84496354</td>
+<td>0.57784529</td>
+<td>0.34539518</td>
+<td>0.64242716</td>
+<td>0.11863363</td>
+<td>0.33736427</td>
+<td>-0.21018735</td>
+</tr>
+<tr class="odd">
+<td>0.57784529</td>
+<td>0.34539518</td>
+<td>0.64242716</td>
+<td>0.11863363</td>
+<td>0.33736427</td>
+<td>-0.21018735</td>
+<td>0.37629186</td>
+</tr>
+<tr class="even">
+<td>0.34539518</td>
+<td>0.64242716</td>
+<td>0.11863363</td>
+<td>0.33736427</td>
+<td>-0.21018735</td>
+<td>0.37629186</td>
+<td>0.03888227</td>
+</tr>
+<tr class="odd">
+<td>0.64242716</td>
+<td>0.11863363</td>
+<td>0.33736427</td>
+<td>-0.21018735</td>
+<td>0.37629186</td>
+<td>0.03888227</td>
+<td>0.41321172</td>
+</tr>
+<tr class="even">
+<td>0.11863363</td>
+<td>0.33736427</td>
+<td>-0.21018735</td>
+<td>0.37629186</td>
+<td>0.03888227</td>
+<td>0.41321172</td>
+<td>0.90934324</td>
+</tr>
+<tr class="odd">
+<td>0.33736427</td>
+<td>-0.21018735</td>
+<td>0.37629186</td>
+<td>0.03888227</td>
+<td>0.41321172</td>
+<td>0.90934324</td>
+<td>0.18767711</td>
+</tr>
+<tr class="even">
+<td>-0.21018735</td>
+<td>0.37629186</td>
+<td>0.03888227</td>
+<td>0.41321172</td>
+<td>0.90934324</td>
+<td>0.18767711</td>
+<td>-0.2269184</td>
+</tr>
+<tr class="odd">
+<td>0.37629186</td>
+<td>0.03888227</td>
+<td>0.41321172</td>
+<td>0.90934324</td>
+<td>0.18767711</td>
+<td>-0.2269184</td>
+<td>1.0695152</td>
+</tr>
+<tr class="even">
+<td>0.03888227</td>
+<td>0.41321172</td>
+<td>0.90934324</td>
+<td>0.18767711</td>
+<td>-0.2269184</td>
+<td>1.0695152</td>
+<td>0.7622215</td>
+</tr>
+<tr class="odd">
+<td>0.41321172</td>
+<td>0.90934324</td>
+<td>0.18767711</td>
+<td>-0.2269184</td>
+<td>1.0695152</td>
+<td>0.7622215</td>
+<td>-0.28491939</td>
+</tr>
+<tr class="even">
+<td>0.90934324</td>
+<td>0.18767711</td>
+<td>-0.2269184</td>
+<td>1.0695152</td>
+<td>0.7622215</td>
+<td>-0.28491939</td>
+<td>-2.38656285</td>
+</tr>
+<tr class="odd">
+<td>0.18767711</td>
+<td>-0.2269184</td>
+<td>1.0695152</td>
+<td>0.7622215</td>
+<td>-0.28491939</td>
+<td>-2.38656285</td>
+<td>-2.00866411</td>
+</tr>
+<tr class="even">
+<td>-0.2269184</td>
+<td>1.0695152</td>
+<td>0.7622215</td>
+<td>-0.28491939</td>
+<td>-2.38656285</td>
+<td>-2.00866411</td>
+<td>-1.22944316</td>
+</tr>
+<tr class="odd">
+<td>1.0695152</td>
+<td>0.7622215</td>
+<td>-0.28491939</td>
+<td>-2.38656285</td>
+<td>-2.00866411</td>
+<td>-1.22944316</td>
+<td>-1.26859382</td>
+</tr>
+<tr class="even">
+<td>0.7622215</td>
+<td>-0.28491939</td>
+<td>-2.38656285</td>
+<td>-2.00866411</td>
+<td>-1.22944316</td>
+<td>-1.26859382</td>
+<td>-1.62329217</td>
+</tr>
+<tr class="odd">
+<td>-0.28491939</td>
+<td>-2.38656285</td>
+<td>-2.00866411</td>
+<td>-1.22944316</td>
+<td>-1.26859382</td>
+<td>-1.62329217</td>
+<td>-1.41292705</td>
+</tr>
+<tr class="even">
+<td>-2.38656285</td>
+<td>-2.00866411</td>
+<td>-1.22944316</td>
+<td>-1.26859382</td>
+<td>-1.62329217</td>
+<td>-1.41292705</td>
+<td>-1.39351903</td>
+</tr>
+<tr class="odd">
+<td>-2.00866411</td>
+<td>-1.22944316</td>
+<td>-1.26859382</td>
+<td>-1.62329217</td>
+<td>-1.41292705</td>
+<td>-1.39351903</td>
+<td>-1.59540708</td>
+</tr>
+<tr class="even">
+<td>-1.22944316</td>
+<td>-1.26859382</td>
+<td>-1.62329217</td>
+<td>-1.41292705</td>
+<td>-1.39351903</td>
+<td>-1.59540708</td>
+<td>-1.51777499</td>
+</tr>
+<tr class="odd">
+<td>-1.26859382</td>
+<td>-1.62329217</td>
+<td>-1.41292705</td>
+<td>-1.39351903</td>
+<td>-1.59540708</td>
+<td>-1.51777499</td>
+<td>-0.80413977</td>
+</tr>
+<tr class="even">
+<td>-1.62329217</td>
+<td>-1.41292705</td>
+<td>-1.39351903</td>
+<td>-1.59540708</td>
+<td>-1.51777499</td>
+<td>-0.80413977</td>
+<td>-0.7696738</td>
+</tr>
+<tr class="odd">
+<td>-1.41292705</td>
+<td>-1.39351903</td>
+<td>-1.59540708</td>
+<td>-1.51777499</td>
+<td>-0.80413977</td>
+<td>-0.7696738</td>
+<td>-0.23372237</td>
+</tr>
+<tr class="even">
+<td>-1.39351903</td>
+<td>-1.59540708</td>
+<td>-1.51777499</td>
+<td>-0.80413977</td>
+<td>-0.7696738</td>
+<td>-0.23372237</td>
+<td>-1.11076422</td>
+</tr>
+<tr class="odd">
+<td>-1.59540708</td>
+<td>-1.51777499</td>
+<td>-0.80413977</td>
+<td>-0.7696738</td>
+<td>-0.23372237</td>
+<td>-1.11076422</td>
+<td>-0.96821564</td>
+</tr>
+<tr class="even">
+<td>-1.51777499</td>
+<td>-0.80413977</td>
+<td>-0.7696738</td>
+<td>-0.23372237</td>
+<td>-1.11076422</td>
+<td>-0.96821564</td>
+<td>-0.67397217</td>
+</tr>
+<tr class="odd">
+<td>-0.80413977</td>
+<td>-0.7696738</td>
+<td>-0.23372237</td>
+<td>-1.11076422</td>
+<td>-0.96821564</td>
+<td>-0.67397217</td>
+<td>-0.3009812</td>
+</tr>
+<tr class="even">
+<td>-0.7696738</td>
+<td>-0.23372237</td>
+<td>-1.11076422</td>
+<td>-0.96821564</td>
+<td>-0.67397217</td>
+<td>-0.3009812</td>
+<td>-0.41910244</td>
+</tr>
+<tr class="odd">
+<td>-0.23372237</td>
+<td>-1.11076422</td>
+<td>-0.96821564</td>
+<td>-0.67397217</td>
+<td>-0.3009812</td>
+<td>-0.41910244</td>
+<td>-0.58117059</td>
+</tr>
+<tr class="even">
+<td>-1.11076422</td>
+<td>-0.96821564</td>
+<td>-0.67397217</td>
+<td>-0.3009812</td>
+<td>-0.41910244</td>
+<td>-0.58117059</td>
+<td>-0.33288175</td>
+</tr>
+<tr class="odd">
+<td>-0.96821564</td>
+<td>-0.67397217</td>
+<td>-0.3009812</td>
+<td>-0.41910244</td>
+<td>-0.58117059</td>
+<td>-0.33288175</td>
+<td>-0.162225</td>
+</tr>
+<tr class="even">
+<td>-0.67397217</td>
+<td>-0.3009812</td>
+<td>-0.41910244</td>
+<td>-0.58117059</td>
+<td>-0.33288175</td>
+<td>-0.162225</td>
+<td>-0.41185232</td>
+</tr>
+<tr class="odd">
+<td>-0.3009812</td>
+<td>-0.41910244</td>
+<td>-0.58117059</td>
+<td>-0.33288175</td>
+<td>-0.162225</td>
+<td>-0.41185232</td>
+<td>-0.18085224</td>
+</tr>
+<tr class="even">
+<td>-0.41910244</td>
+<td>-0.58117059</td>
+<td>-0.33288175</td>
+<td>-0.162225</td>
+<td>-0.41185232</td>
+<td>-0.18085224</td>
+<td>0.1641421</td>
+</tr>
+<tr class="odd">
+<td>-0.58117059</td>
+<td>-0.33288175</td>
+<td>-0.162225</td>
+<td>-0.41185232</td>
+<td>-0.18085224</td>
+<td>0.1641421</td>
+<td>1.27820721</td>
+</tr>
+<tr class="even">
+<td>-0.33288175</td>
+<td>-0.162225</td>
+<td>-0.41185232</td>
+<td>-0.18085224</td>
+<td>0.1641421</td>
+<td>1.27820721</td>
+<td>-0.08303134</td>
+</tr>
+<tr class="odd">
+<td>-0.162225</td>
+<td>-0.41185232</td>
+<td>-0.18085224</td>
+<td>0.1641421</td>
+<td>1.27820721</td>
+<td>-0.08303134</td>
+<td>0.53836</td>
+</tr>
+<tr class="even">
+<td>-0.41185232</td>
+<td>-0.18085224</td>
+<td>0.1641421</td>
+<td>1.27820721</td>
+<td>-0.08303134</td>
+<td>0.53836</td>
+<td>0.70366282</td>
+</tr>
+<tr class="odd">
+<td>-0.18085224</td>
+<td>0.1641421</td>
+<td>1.27820721</td>
+<td>-0.08303134</td>
+<td>0.53836</td>
+<td>0.70366282</td>
+<td>0.51147878</td>
+</tr>
+<tr class="even">
+<td>0.1641421</td>
+<td>1.27820721</td>
+<td>-0.08303134</td>
+<td>0.53836</td>
+<td>0.70366282</td>
+<td>0.51147878</td>
+<td>1.04843407</td>
+</tr>
+<tr class="odd">
+<td>1.27820721</td>
+<td>-0.08303134</td>
+<td>0.53836</td>
+<td>0.70366282</td>
+<td>0.51147878</td>
+<td>1.04843407</td>
+<td>1.83590901</td>
+</tr>
+<tr class="even">
+<td>-0.08303134</td>
+<td>0.53836</td>
+<td>0.70366282</td>
+<td>0.51147878</td>
+<td>1.04843407</td>
+<td>1.83590901</td>
+<td>0.41365788</td>
+</tr>
+<tr class="odd">
+<td>0.53836</td>
+<td>0.70366282</td>
+<td>0.51147878</td>
+<td>1.04843407</td>
+<td>1.83590901</td>
+<td>0.41365788</td>
+<td>1.18585179</td>
+</tr>
+<tr class="even">
+<td>0.70366282</td>
+<td>0.51147878</td>
+<td>1.04843407</td>
+<td>1.83590901</td>
+<td>0.41365788</td>
+<td>1.18585179</td>
+<td>-0.22479914</td>
+</tr>
+<tr class="odd">
+<td>0.51147878</td>
+<td>1.04843407</td>
+<td>1.83590901</td>
+<td>0.41365788</td>
+<td>1.18585179</td>
+<td>-0.22479914</td>
+<td>1.41361721</td>
+</tr>
+<tr class="even">
+<td>1.04843407</td>
+<td>1.83590901</td>
+<td>0.41365788</td>
+<td>1.18585179</td>
+<td>-0.22479914</td>
+<td>1.41361721</td>
+<td>2.03065848</td>
+</tr>
+<tr class="odd">
+<td>1.83590901</td>
+<td>0.41365788</td>
+<td>1.18585179</td>
+<td>-0.22479914</td>
+<td>1.41361721</td>
+<td>2.03065848</td>
+<td>3.00853281</td>
+</tr>
+<tr class="even">
+<td>0.41365788</td>
+<td>1.18585179</td>
+<td>-0.22479914</td>
+<td>1.41361721</td>
+<td>2.03065848</td>
+<td>3.00853281</td>
+<td>1.15963981</td>
+</tr>
+<tr class="odd">
+<td>1.18585179</td>
+<td>-0.22479914</td>
+<td>1.41361721</td>
+<td>2.03065848</td>
+<td>3.00853281</td>
+<td>1.15963981</td>
+<td>2.2479391</td>
+</tr>
+<tr class="even">
+<td>-0.22479914</td>
+<td>1.41361721</td>
+<td>2.03065848</td>
+<td>3.00853281</td>
+<td>1.15963981</td>
+<td>2.2479391</td>
+<td>1.78370812</td>
+</tr>
+<tr class="odd">
+<td>1.41361721</td>
+<td>2.03065848</td>
+<td>3.00853281</td>
+<td>1.15963981</td>
+<td>2.2479391</td>
+<td>1.78370812</td>
+<td>1.97265749</td>
+</tr>
+<tr class="even">
+<td>2.03065848</td>
+<td>3.00853281</td>
+<td>1.15963981</td>
+<td>2.2479391</td>
+<td>1.78370812</td>
+<td>1.97265749</td>
+<td>2.31820952</td>
+</tr>
+<tr class="odd">
+<td>3.00853281</td>
+<td>1.15963981</td>
+<td>2.2479391</td>
+<td>1.78370812</td>
+<td>1.97265749</td>
+<td>2.31820952</td>
+<td>1.95570335</td>
+</tr>
+<tr class="even">
+<td>1.15963981</td>
+<td>2.2479391</td>
+<td>1.78370812</td>
+<td>1.97265749</td>
+<td>2.31820952</td>
+<td>1.95570335</td>
+<td>1.84371683</td>
+</tr>
+<tr class="odd">
+<td>2.2479391</td>
+<td>1.78370812</td>
+<td>1.97265749</td>
+<td>2.31820952</td>
+<td>1.95570335</td>
+<td>1.84371683</td>
+<td>1.60446276</td>
+</tr>
+<tr class="even">
+<td>1.78370812</td>
+<td>1.97265749</td>
+<td>2.31820952</td>
+<td>1.95570335</td>
+<td>1.84371683</td>
+<td>1.60446276</td>
+<td>0.77125627</td>
+</tr>
+</tbody>
+</table></div></div><section class="paper-cite"><h2>How to cite</h2><p>Sardido, M. L. (2026). ChronoFusion: A novel hybridization of Takens’ embedding theorem for phase space reconstruction and long short-term memory networks with grid search optimization for enhanced time series forecasting: A case study on tuberculosis in the Philippines (2016-2023). <i>Tanglaw: Philippine Journal of Student and Teacher Research, 1</i>, Article 0010. <a href="https://padadanhs.github.io/tanglaw/articles/volume-1/chronofusion-tuberculosis-forecasting/">https://padadanhs.github.io/tanglaw/articles/volume-1/chronofusion-tuberculosis-forecasting/</a></p></section></article></main><footer class="journal-footer" id="footer"><div class="container footer-columns"><section><h2>Publisher</h2><p><a href="https://padadanhs.github.io/">Padada National High School</a><br/>Northern Paligue, Padada<br/>Davao del Sur 8007, Philippines</p><p><a href="mailto:samueljohn.parreno@deped.gov.ph">samueljohn.parreno@deped.gov.ph</a></p></section><section><h2>Journal</h2><ul><li><a href="/tanglaw/about/">About the Journal</a></li><li><a href="/tanglaw/editorial-board/">Editorial Board</a></li><li><a href="/tanglaw/archive/">Archives</a></li><li><a href="/tanglaw/for-authors/">Author Guidelines</a></li></ul></section><section><h2>Information</h2><ul><li><a href="/tanglaw/for-readers/">For Readers</a></li><li><a href="/tanglaw/for-librarians/">For Librarians</a></li><li><a href="/tanglaw/ethics-policy/">Publication Ethics</a></li><li><a href="/tanglaw/privacy-statement/">Privacy Statement</a></li></ul></section></div><div class="container footer-small">© 2026 Tanglaw. All articles are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>.</div></footer></body></html>
